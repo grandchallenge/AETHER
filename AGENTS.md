@@ -127,3 +127,7 @@ Do not:
 ## 10. Definition of done for v1 core
 
 The v1 core is done when a Rust library can deterministically reproduce recursive derivations from a journal prefix and explain the provenance of each derived tuple.
+
+## Bounded-turn continuity
+
+Apply [GCL-AGENT-CONTINUITY-001@1.0.0](https://github.com/grandchallenge/INTELLECT/blob/99b645f08888220e7d5f72186c79e94a99a983c9/governance/agent_execution/GCL-AGENT-CONTINUITY-001.md) to authorized multi-step operations. Checkpoint exact heads, completed evidence, native lease and custody identities where applicable, and the next obligation. Recover interruptions without inventing a lease or transferring custody implicitly. Production-semantic activation and autonomous permission escalation remain reserved. The local adoption record is .gcl/agent-continuity.json.
