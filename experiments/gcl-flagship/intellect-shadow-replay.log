@@ -1,0 +1,12 @@
+capture_sha256 62f7b3f9853f6766c19398a52bc3e58673d7362cf87ab7179d76629a848d8404
+intellect_head cc10041a105a8d37db315bff154e863e49564977
+aether_binary_sha256 f9d2fc56d4144473586287b277a462220ebe6f5607f76e9f5b9f54ea6ad8f71b
+registered_schema_version intellect_v0
+append_attempt 3 events
+append_cut 24 replayed False
+journal_prefix_digest 7171ba1d6a211f8663fc6a08a1ee12583efd877893c670643068179cbe392ec4
+idempotent_replay True
+history_exact 3
+query_rows 3 verified_trace_handles 3
+restart_history_exact 3 original_trace_handles_verified 3
+PASS: isolated AETHER + actual INTELLECT adapter; no operational authority effect

@@ -24,3 +24,18 @@ Expected result: 12 event cuts, 32 positive derived-row comparisons, 12 historic
 ## Next discriminating test
 
 Compare real timestamped current-state observations against existing GitHub/CONTROL reconstruction on a bounded live workload, with exact observed candidate identity and explicit missingness; then exercise INTELLECT's existing adapter and explain disagreement. Keep the projection disposable, read-only and off the operative path; no new persistent service or scheduler. Measure correctness, explanation quality, acquisition cost and operator burden before considering migration. This first result is feasibility, not superiority, production deployment or a release claim.
+
+## Second tranche: contemporaneous observation through INTELLECT
+
+At 12:51:41.989073–12:51:46.176045 UTC on December 5, the public HC-001 publication candidate MATH-PROGRAMME #4082 (head 980989a3164e6226682615fe0b81f01ac6609ef6) remained open in bookended observations. Its body referenced the actual MATHSOLVE #1456 merge 1cdcfd52339282913b7572faa7a9e42d6ef4e695. The capture contains 27 exact-head checks (19 successful, 8 skipped). This is an observed interval, not an atomic snapshot or an admission or certification decision. Source bodies and checks are public. Capture SHA-256: 62f7b3f9853f6766c19398a52bc3e58673d7362cf87ab7179d76629a848d8404.
+
+Protected INTELLECT 0a8fef7455382585bd6ba20e25e1e5771aca8c2b rejected its first real append against protected AETHER 1415d5f4a326011dea4fd219bc873a456dc122eb: HTTP 400 append_validation_failed (schema provenance intellect-v0 differs from registered intellect_v0); zero journal datoms. Source inspection also found stale receipt/replay decoding. INTELLECT #143 tracks repair; PR #144 exact candidate cc10041a105a8d37db315bff154e863e49564977 repairs the contract, passes 498 tests, and passes the actual service probe. This is candidate evidence, not protected INTELLECT integration or production admission. Local captures f8b4bcf437f2433da6b5416a192f3d43 (failure) and afda28353ae14357acd70b80adf210cb (exact candidate replay), not independently attested.
+
+Reproduce with a clean checkout of that exact INTELLECT candidate, Python >=3.11, and AETHER service built from protected 1415d5f4a326011dea4fd219bc873a456dc122eb:
+
+```sh
+cargo build --locked -p aether_api --bin aether_pilot_service
+python3.11 experiments/gcl-flagship/intellect_shadow.py /path/to/intellect
+```
+
+The probe creates an isolated loopback process, temporary SQLite storage and ephemeral credential; appends three observation-only events; verifies 24 datoms, identical native prefix on idempotent replay, exact history, three derived rows and their three proof handles; restarts the process and resolves the original handles again with digest and replay verification. All data and process state are disposed afterward. No operational writer, persistent service, scheduler, production credential or authority change. See intellect-shadow-replay.log. Next: protected INTELLECT admission, repeat at protected head, then compare actual decision/explanation and operator cost against the existing native workflow. No claim of operational superiority.
