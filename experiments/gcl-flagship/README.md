@@ -21,9 +21,9 @@ cargo run --locked -p aether_explain --example gcl_research_shadow
 
 Expected result: 12 event cuts, 32 positive derived-row comparisons, 12 historical replays. Two pending-source proofs (4067 -> 4066 and 4085 -> 4084) vanish at their source merge events. The latest cut has six transitive references and no explicitly open referenced source. See replay.log. Local execution on base 4cffcb78d066536970ab36d33771e8dd26b2ef0d plus experiment sources, Rust 1.94.0; initial offline dependency miss recovered using unchanged lockfile. No independent execution attestation.
 
-## Next discriminating test
+## Next discriminating test (superseding migration-oriented framing)
 
-Compare real timestamped current-state observations against existing GitHub/CONTROL reconstruction on a bounded live workload, with exact observed candidate identity and explicit missingness; then exercise INTELLECT's existing adapter and explain disagreement. Keep the projection disposable, read-only and off the operative path; no new persistent service or scheduler. Measure correctness, explanation quality, acquisition cost and operator burden before considering migration. This first result is feasibility, not superiority, production deployment or a release claim.
+The Founder approved [Federated Institutional Intelligence](../../docs/ADR/0035-federated-institutional-intelligence.md) on December 5. Compare GitHub + CONTROL + existing agent procedures against the same infrastructure augmented by AETHER. Prioritize matched context-acquisition and evidence-invalidation questions, not workflow reproduction. Freeze real workload, common evidence cut, rubric, repetitions and total-cost accounting before the cohort. Preserve native authority and keep experimental projection disposable; no new service or scheduler. The evidence below establishes feasibility, not superiority.
 
 ## Second tranche: contemporaneous observation through INTELLECT
 

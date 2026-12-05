@@ -4,6 +4,10 @@ AETHER is built as a semantic kernel, not as a pile of useful subsystems.
 
 That distinction matters. The journal, resolver, compiler, runtime, explainer, and service boundary are not adjacent conveniences. They form one semantic path. AETHER is only coherent when those pieces line up.
 
+## Institutional integration
+
+The GCL flagship adopts [Federated Institutional Intelligence](ADR/0035-federated-institutional-intelligence.md): integrate with existing systems through narrow, provenance-preserving adapters; retain native custody and execution authority; derive relational and temporal consequences in the kernel. This is not a GitHub replacement or an operative authority transfer.
+
 ## System Shape
 
 The current implementation is easiest to understand as two flows that meet in the compiler and runtime:
