@@ -1,0 +1,53 @@
+[
+  {
+    "number": 4066,
+    "title": "CSM G2 WP47: frequency-aware strip damping and enclosed binary-bin corrections",
+    "created_at": "2026-12-05T08:57:01Z",
+    "merged_at": "2026-12-05T09:03:20Z",
+    "merge_commit_sha": "6b78e37dcc83f4f73c5607ea5c7bc8e0ea2e9a2e",
+    "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/pull/4066",
+    "body": "Continues WP46 #4059 merged and reconciled public #4061 merged; WP43 and WP46 live verified at final replay. Half-strip analytic alias bound using D^2=2 sum normalized frequencies^2, with admissible beta grid and prior fallback. First/second cosine zero-cut pair: exact canonical cubic tensor variances in terms of S_1...S_6, explicit Gaussian derivative boundary bounds for actual four smoothed bins, including covariance of hidden shifts with signed tensors and a separate outside signed-correction allowance. At N384 same matched weakly interacting reference: sensor 0.033361 ->0.020578 (strip only 0.023043); T0 665.108 ->1346.083; full mean conditional upper 0.107147 ->0.081579 with unchanged transport. N768 sensor <=0.006515. Other mode lists use earlier aggregate leading correction; half reveal, stationary, fixed dimension. First combined sweep timed out after tests; modular cosine caching recovered. Exact numerical capture 5a939071dc914b09863f6c62b3135405; markup defect repaired, exact head 4ab6132528ae398c4fb0521435048aecadefdc1e 8/8 scoped tests and math gate PASS capture cf752145aaba4d4bac0faa68beb44a4a. Calculated upper bounds, not measured errors or independent certification. No promotion or workflow/protection changes. Public companion separately routed.",
+    "head_sha": "4ab6132528ae398c4fb0521435048aecadefdc1e",
+    "references": []
+  },
+  {
+    "number": 4067,
+    "title": "CSM public pedagogy: frequency-aware cutoff and enclosed binary corrections",
+    "created_at": "2026-12-05T08:59:49Z",
+    "merged_at": "2026-12-05T09:04:52Z",
+    "merge_commit_sha": "45a55e57b0abb0000be9f956e752fdec15fa8b53",
+    "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/pull/4067",
+    "body": "WP47 #4066 companion. Reconciles WP46 protected research and publication, preserves WP43 adaptive transport and prior sections. Full derivation of frequency-aware contour, actual spin-spectrum cubic tensor variances, bin-boundary derivative estimates including dependent shifts, signed outside allowance, annotated cutoff/boundary figure, matched and symbolic finite comparisons. Exact head 87d581e33023334773713f21f996859e50aa1581: mathematical source gate and strict isolated MkDocs preview PASS 19 figures/1162 math elements; all local SVG references parsed, WP43/WP46 preserved, capture 2fba9f8e19d540b8a51c3005126ca53c. No measured errors, independent certification, promotion or workflow/protection edits. Protected admission and live deployment require readback.",
+    "head_sha": "87d581e33023334773713f21f996859e50aa1581",
+    "references": [
+      4066
+    ]
+  },
+  {
+    "number": 4084,
+    "title": "CSM G2 WP48: realized-path sensor phase and direct adaptive likelihood transport",
+    "created_at": "2026-12-05T11:57:10Z",
+    "merged_at": "2026-12-05T12:05:42Z",
+    "merge_commit_sha": "f6a7ec3b47fc373160765ac8172d70001175a765",
+    "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/pull/4084",
+    "body": "Continues WP47 #4066/#4067 merged and live verified. Half-reveal scalar cubic phase exactly 3Z_k ± Z_3k, conditional Esseen envelope, reversible forward/reverse martingale physical path maxima, actual-law sequential coupling, explicit cut-count sensor cost O(B/N) without selection-independence or menu count. N384 weak interaction K=1,H=0.1,B=4 sensor-only WP43 0.485988 -> WP48 0.036679. Separately direct likelihood derivative Hermite tensor recurrence yields ||D^p F||_F <= sqrt(p!)(a sqrt(L)/sqrt(v))^p for entire adaptive Gaussian test, eliminates auxiliary grid smoothing for every fixed positive reveal; inherited WP43 transport gives mean conditional TV O(N^{-(1-4ell)/6}sqrt(log N)) for L=O(N^ell), ell<1/4, improved fixed-depth exponent 1/10 ->1/6. Physical transport constants remain uncalibrated, no numerical full prediction error claim. Fresh scalar slots, fixed horizon/bandwidth, autonomous dynamics; not shared simultaneous noise or uniform rare-word guarantee. Corrected symbolic uniform mean activity to exact N/[4(N-1)] from conservative active-bond probability upper; interacting results unchanged. Numerical captures 9db0d7dd8492446d88ded38b5bdd96a8, 1132af18b340476aa1c10ed6819f77cd. Exact head 30963197de209b1ae548eb74d0d64b417f163722 11/11 tests and math gate PASS capture 574702bf71e2463a9a20ef72d2d5d809 (local not independently attested). No promotion, independent certification or workflow/protection edits. Public companion separately routed.",
+    "head_sha": "30963197de209b1ae548eb74d0d64b417f163722",
+    "references": [
+      4066,
+      4067
+    ]
+  },
+  {
+    "number": 4085,
+    "title": "CSM public pedagogy: realized-path sensor phase and direct adaptive likelihood transport",
+    "created_at": "2026-12-05T12:02:25Z",
+    "merged_at": "2026-12-05T12:07:26Z",
+    "merge_commit_sha": "afdb25100db3ef6b03090e8564231a2766512b4b",
+    "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/pull/4085",
+    "body": "WP48 #4084 companion. Preserves WP43/WP43C and WP47; reconciles WP47 protected integration. Complete cubic harmonic, reversible path maximum, actual-law selection coupling, Gaussian likelihood/Hermite derivative recurrence and improved sufficient adaptive transport rate derivation; explanatory realized-branch figure and matched finite sensor comparisons. Explicitly distinguishes calibrated sensor-only error from uncalibrated full transport constants, fresh scalar versus shared simultaneous readouts and autonomous versus controlled dynamics. Exact head 3f05d0781cd2b07365584823b45baf790470df61: mathematical source gate and strict isolated MkDocs preview PASS, 21 figures/1229 math elements; SVG references checked, earlier material preserved, capture 272bb478d5c4472788153577290f8da0. No independent certification, promotion, measured prediction error or workflow/protection changes. Protected admission and live publication require readback.",
+    "head_sha": "3f05d0781cd2b07365584823b45baf790470df61",
+    "references": [
+      4084
+    ]
+  }
+]

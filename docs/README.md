@@ -1,5 +1,9 @@
 # Documentation Center
 
+## GCL as AETHER’s reference user
+
+[First real research-history experiment](../experiments/gcl-flagship/README.md): reconstruct the temporal relationships between GCL research and public exposition, with source-linked explanations and an independent baseline. Follow [#176](https://github.com/grandchallenge/AETHER/issues/176) for the bounded flagship programme.
+
 This directory is the operating manual for the AETHER repository.
 
 The root documents still matter. `SPEC.md`, `RULES.md`, `INTERFACES.md`, and `REPO_LAYOUT.md` remain governing texts. What lives here is the connective tissue around them: the guides that help people understand the current implementation, operate the demonstrations, contribute safely, and keep the documentation itself honest.

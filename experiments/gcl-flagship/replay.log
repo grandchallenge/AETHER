@@ -1,0 +1,15 @@
+cut=1 2026-12-05T08:57:01Z #4066 open 0: ancestors=0 pending={}
+cut=2 2026-12-05T08:59:49Z #4067 open 0: ancestors=0 pending={}
+proof cut=3 tuple=[Entity(EntityId(4067)), Entity(EntityId(4066))] datoms={1, 3}
+cut=3 2026-12-05T08:59:49Z #4067 ref 4066: ancestors=1 pending={(4067, 4066)}
+cut=4 2026-12-05T09:03:20Z #4066 merged 0: ancestors=1 pending={}
+cut=5 2026-12-05T09:04:52Z #4067 merged 0: ancestors=1 pending={}
+cut=6 2026-12-05T11:57:10Z #4084 open 0: ancestors=1 pending={}
+cut=7 2026-12-05T11:57:10Z #4084 ref 4066: ancestors=2 pending={}
+cut=8 2026-12-05T11:57:10Z #4084 ref 4067: ancestors=3 pending={}
+cut=9 2026-12-05T12:02:25Z #4085 open 0: ancestors=3 pending={}
+proof cut=10 tuple=[Entity(EntityId(4085)), Entity(EntityId(4084))] datoms={6, 10}
+cut=10 2026-12-05T12:02:25Z #4085 ref 4084: ancestors=6 pending={(4085, 4084)}
+cut=11 2026-12-05T12:05:42Z #4084 merged 0: ancestors=6 pending={}
+cut=12 2026-12-05T12:07:26Z #4085 merged 0: ancestors=6 pending={}
+PASS: 12 cuts, 32 positive derived-row comparisons, 12 historical replays; no authority effect
