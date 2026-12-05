@@ -66,7 +66,7 @@ def main():
         cfg.write_text(json.dumps(config))
         cfg.chmod(0o600)
         url = f"http://127.0.0.1:{port}"
-        client = AetherClient(url, bearer_token=token, namespace=NS, timeout_seconds=2)
+        client = AetherClient(url, bearer_token=token, namespace=NS, timeout_seconds=15)
         log = root / "service.log"
         proc = None
 
