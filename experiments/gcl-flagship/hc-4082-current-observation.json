@@ -1,0 +1,285 @@
+{
+  "bookended_identity_stable": true,
+  "end_utc": "2026-12-05T12:51:46.176045+00:00",
+  "exact_head_checks": [
+    {
+      "completed_at": "2026-12-05T11:34:23Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044645/job/145658905826",
+      "id": 145658905826,
+      "name": "validate-json",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:37Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/runs/145658714276",
+      "id": 145658714276,
+      "name": "CodeQL",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:38Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044616/job/145658701539",
+      "id": 145658701539,
+      "name": "formal-validation / formal-validation",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:30Z",
+      "conclusion": "skipped",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044910/job/145658696880",
+      "id": 145658696880,
+      "name": "GCL DISCLOSE PR synthetic release gate",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:30Z",
+      "conclusion": "skipped",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044910/job/145658696791",
+      "id": 145658696791,
+      "name": "GCL ASSURE PR synthetic dossier",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:26Z",
+      "conclusion": "skipped",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044616/job/145658677707",
+      "id": 145658677707,
+      "name": "matrix.lane",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:32Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044616/job/145658676659",
+      "id": 145658676659,
+      "name": "formal-validation",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:22Z",
+      "conclusion": "skipped",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044645/job/145658661777",
+      "id": 145658661777,
+      "name": "Queue class cutover positive and hostile tests",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:53Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044645/job/145658659253",
+      "id": 145658659253,
+      "name": "Policy shard / core",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:34:19Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044645/job/145658659220",
+      "id": 145658659220,
+      "name": "Policy shard / docs",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:06Z",
+      "conclusion": "skipped",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044532/job/145658627106",
+      "id": 145658627106,
+      "name": "admit",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:06Z",
+      "conclusion": "skipped",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044532/job/145658586603",
+      "id": 145658586603,
+      "name": "qualify",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:26Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044910/job/145658586325",
+      "id": 145658586325,
+      "name": "security / action-policy",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:17Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044910/job/145658586161",
+      "id": 145658586161,
+      "name": "policy / policy",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:30Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044910/job/145658586103",
+      "id": 145658586103,
+      "name": "Classify optional synthetic-pilot impact",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:06Z",
+      "conclusion": "skipped",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044496/job/145658586051",
+      "id": 145658586051,
+      "name": "GH-OS merge-group admission controller",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:06Z",
+      "conclusion": "skipped",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044496/job/145658585766",
+      "id": 145658585766,
+      "name": "GH-OS protected-base revalidation dispatcher",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:25Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044643/job/145658585142",
+      "id": 145658585142,
+      "name": "Evaluate protected maintenance triggers",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:22Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044645/job/145658585078",
+      "id": 145658585078,
+      "name": "Classify policy impact",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:27Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044576/job/145658584820",
+      "id": 145658584820,
+      "name": "Observe material closure (no admission authority)",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:26Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044616/job/145658584784",
+      "id": 145658584784,
+      "name": "Classify material formal closure",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:23Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044542/job/145658584727",
+      "id": 145658584727,
+      "name": "advisory-report",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:43Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515044496/job/145658584431",
+      "id": 145658584431,
+      "name": "GH-OS pre-queue effective candidate controller",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:34:34Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515041168/job/145658577120",
+      "id": 145658577120,
+      "name": "Analyze (c-cpp)",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:35:49Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515041168/job/145658577097",
+      "id": 145658577097,
+      "name": "Analyze (python)",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:33:44Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515041168/job/145658577016",
+      "id": 145658577016,
+      "name": "Analyze (actions)",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-05T11:34:01Z",
+      "conclusion": "success",
+      "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/actions/runs/47515041168/job/145658576889",
+      "id": 145658576889,
+      "name": "Analyze (javascript-typescript)",
+      "status": "completed"
+    }
+  ],
+  "limits": "Read-only, non-atomic observations; stable identity endpoints do not prove absence of intermediate changes; no eligibility, custody, or certification inference.",
+  "observed": {
+    "base_sha": "58d5b6ba3ff2e0cfb5d6eb268a5c3c37915dbbfb",
+    "body": "Routine full pedagogical reconciliation preserving earlier exposition and fixture. Derive reverse-map cup compatibility and trace radical, explain exact-character nonsplit graded construction and the entire family obstruction, state precise unresolved ordinary and full mixed classes. Protected source MATHSOLVE #1456 1cdcfd52339282913b7572faa7a9e42d6ef4e695; candidate 980989a3164e6226682615fe0b81f01ac6609ef6. No certification or Hodge-case claim.",
+    "created_at": "2026-12-05T11:33:02Z",
+    "draft": false,
+    "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+    "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/pull/4082",
+    "merge_commit_sha": "4c541a2432e3136f0b6c4fec1e82540e0d1b305e",
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "merged": false,
+    "merged_at": null,
+    "number": 4082,
+    "state": "open",
+    "title": "HC-001: reconcile public pedagogy through L033/L034",
+    "updated_at": "2026-12-05T11:33:02Z"
+  },
+  "source": {
+    "base_sha": "bfc80fde64ea4ad928a7ead33c106c2a3b7071f8",
+    "body": "L033 derives ell1 b2=ell2 b1 by Atiyah naturality and trace-radical condition, excludes common semisimple half-normal twists. L034 constructs actual simple nonsplit mixed-sign RM graded building blocks with exact secant character at integral q and excludes every nonzero contracted Hamiltonian direction for every e of this family. No six ordinary lift or full rank claim for L034; no all-extension exclusion. Exact arithmetic replay and active DAG/handoff, no certification. Base 65f32d165644a34c1d1a05d55bae73aeefa76daa, head 71761ae10704d3fabd6ef8f72ab97139b00aeb21, tree 550bdf8ff80bb01db7cfd6ed3baa917d3f4b89f9.",
+    "created_at": "2026-12-05T11:28:05Z",
+    "draft": false,
+    "head_sha": "71761ae10704d3fabd6ef8f72ab97139b00aeb21",
+    "html_url": "https://github.com/grandchallenge/MATHSOLVE/pull/1456",
+    "merge_commit_sha": "1cdcfd52339282913b7572faa7a9e42d6ef4e695",
+    "mergeable": null,
+    "mergeable_state": "unknown",
+    "merged": true,
+    "merged_at": "2026-12-05T11:30:41Z",
+    "number": 1456,
+    "state": "closed",
+    "title": "HC-R021: reverse-operator compatibility and target-character higher-rank test",
+    "updated_at": "2026-12-05T11:30:43Z"
+  },
+  "start_utc": "2026-12-05T12:51:41.989073+00:00"
+}
