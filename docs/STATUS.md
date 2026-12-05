@@ -4,6 +4,8 @@
 
 The Founder has designated GCL itself as AETHER’s next flagship ([#176](https://github.com/grandchallenge/AETHER/issues/176)). The first non-operative research shadow replays four actual public CSM research/publication PRs through the Rust resolver, DSL compiler, recursive runtime and explainer. All twelve retrospective event cuts agree with an independent graph-traversal comparator; all twelve historical replays reproduce. The [experiment and evidence](../experiments/gcl-flagship/README.md) describe the exact source, assumptions and limits. This does not change the controlled-alpha release, GitHub workflow custody, INTELLECT authority, or FABRIC activation boundary.
 
+The Founder approved [Federated Institutional Intelligence](ADR/0035-federated-institutional-intelligence.md) on 2026-12-05. PR #178 merged at `b803abba2798fee84aeeff29ce480c62ea983f88`, retaining contemporaneous HC-001 observation and isolated real-service candidate evidence (24 datoms, three proof handles recovered after restart). INTELLECT #144 remains pending native nonauthor approval; the protected cross-system replay and matched institutional-utility experiment remain open. No operational deployment or demonstrated cost advantage is claimed.
+
 Fresh 2026-10-20 cargo-audit found nine inherited vulnerabilities after the Go
 license repair. The successor pins quinn-proto 0.11.18, rustls 0.23.46 and its
 rustls-webpki dependency without changing API major versions. The local

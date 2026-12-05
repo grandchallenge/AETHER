@@ -5,6 +5,10 @@
 [![Rust 1.89+](https://img.shields.io/badge/rust-1.89%2B-93450a?logo=rust)](https://www.rust-lang.org/)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-4b5563)](./LICENSE-MIT)
 
+## GCL flagship: Federated Institutional Intelligence
+
+Grand Challenge Labs is AETHER’s first institutional reference user. The approved direction is [Federated Institutional Intelligence](docs/ADR/0035-federated-institutional-intelligence.md): augment existing systems with temporal, provenance-bearing relational reasoning rather than rebuild source control, CI, queues or execution infrastructure. The flagship tests whether this reduces the cost of maintaining institutional coherence on real research workloads. See [the evidence and experiment](experiments/gcl-flagship/README.md). This is a bounded research programme, not a production deployment claim.
+
 AETHER's current release boundary is:
 
 > Controlled single-node alpha with a real Rust semantic kernel, limited to one

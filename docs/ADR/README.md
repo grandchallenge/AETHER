@@ -70,3 +70,4 @@ The current numbered ADR set is:
 - `docs/ADR/0033-e3b-actual-source-worker-boundary.md`
 
 - `docs/ADR/0034-e3b-namespace-lifecycle-and-consumptive-transaction.md`
+- [0035: Federated Institutional Intelligence](0035-federated-institutional-intelligence.md)

@@ -2,6 +2,8 @@
 
 ## GCL as AETHER’s reference user
 
+[Approved architectural direction: Federated Institutional Intelligence](ADR/0035-federated-institutional-intelligence.md). AETHER augments established systems with semantic memory, inference and explanation; GitHub and CONTROL retain native responsibilities.
+
 [First real research-history experiment](../experiments/gcl-flagship/README.md): reconstruct the temporal relationships between GCL research and public exposition, with source-linked explanations and an independent baseline. Follow [#176](https://github.com/grandchallenge/AETHER/issues/176) for the bounded flagship programme.
 
 This directory is the operating manual for the AETHER repository.
