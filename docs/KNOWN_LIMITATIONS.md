@@ -1,5 +1,9 @@
 # KNOWN_LIMITATIONS
 
+## GCL reference-user experiment (2026-12-05)
+
+The [first shadow replay](../experiments/gcl-flagship/README.md) uses a four-PR retrospective projection. Current PR bodies and final heads are not contemporaneous historical observations; selected reference edges are modeled at creation time. This does not prove complete dependency, current eligibility, custody, certification, publication availability, operational superiority or an integrated live deployment. No authority changes.
+
 Fresh 2026-10-20 cargo-audit found nine inherited vulnerabilities after the Go
 license repair. The successor pins quinn-proto 0.11.18, rustls 0.23.46 and its
 rustls-webpki dependency without changing API major versions. The local

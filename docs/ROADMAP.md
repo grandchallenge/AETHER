@@ -1,5 +1,9 @@
 # ROADMAP
 
+## Institutional reference user (2026-12-05)
+
+Under [#176](https://github.com/grandchallenge/AETHER/issues/176), GCL is the next flagship reference user. After the bounded retrospective [CSM experiment](../experiments/gcl-flagship/README.md), acquire timestamped current-state observations of one existing research workflow and compare against its native GitHub/CONTROL reconstruction. Reuse the existing INTELLECT adapter in an isolated non-operative shadow only. Measure correctness, explanation, acquisition cost and operator burden before any migration proposal. No new scheduler, persistent service, duplicate queue or operative authority is authorized; existing operator-alpha and FABRIC gates remain intact.
+
 Fresh 2026-10-20 cargo-audit found nine inherited vulnerabilities after the Go
 license repair. The successor pins quinn-proto 0.11.18, rustls 0.23.46 and its
 rustls-webpki dependency without changing API major versions. The local
