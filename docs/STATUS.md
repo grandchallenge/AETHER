@@ -8,6 +8,8 @@ The Founder approved [Federated Institutional Intelligence](ADR/0035-federated-i
 
 First matched exact-evidence binding comparison [EB01](../experiments/gcl-flagship/evidence-binding/README.md) agrees on all 174 answer/support rows. The same-language diagnostic rejects a local cost advantage for simple identity lookup; native checks remain native. No institutional adoption gate evaluated.
 
+[KR01](../experiments/gcl-flagship/knowledge-reuse/README.md) verifies retained recursive obligation reachability and explanations on six protected HC-001 cuts, but does not establish a cost advantage over direct retained lookup. Native graph caching remains a strong comparator; the next focus is profiling closure/materialization and shared semantic reuse.
+
 Fresh 2026-10-20 cargo-audit found nine inherited vulnerabilities after the Go
 license repair. The successor pins quinn-proto 0.11.18, rustls 0.23.46 and its
 rustls-webpki dependency without changing API major versions. The local

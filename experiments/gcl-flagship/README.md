@@ -43,3 +43,7 @@ The probe creates an isolated loopback process, temporary SQLite storage and eph
 ## First matched exact-evidence comparison (EB01)
 
 [EB01 and same-language diagnostic](evidence-binding/README.md): 174/174 exact answer/support rows across six HC-001 snapshots. Primary Python comparison showed a 29.2% local reduction, but the optimized same-language control reversed it (9.4% slower AETHER full local path). Native identity checking should remain native; evaluate typed multi-hop dependency impact and amortized reuse next. No institutional adoption or protected INTELLECT claim.
+
+## Recursive knowledge reuse (KR01)
+
+[KR01](knowledge-reuse/README.md) uses six protected HC-001 proof-obligation DAG snapshots, 240 queries per arm and 21 rotating triples. All three arms produce identical source-linked outputs, including 2,720 downstream rows. Retained direct lookup saves 16.3% full local cost versus cold reconstruction; AETHER is 51.9% slower than cold and 79.1% slower than retained direct. The present runtime rematerializes closure each cut. Keep ordinary graph queries native where adequate; profile semantic reuse across multiple query families before extending infrastructure. No institutional adoption claim.
