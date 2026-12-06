@@ -1,0 +1,231 @@
+{
+  "answer_sha256": "9f3e35f51d8d30ebd8d77eba01a5b395ebc0ca04bbf1ea98b1222cb5f4dd15e3",
+  "control_binary_sha256": "b2942ad5ea072184495cffe1220026b06d568bea3556d7e1cd43bf73a4fe9a66",
+  "control_build_ns": 547365200,
+  "diagnostic_protocol_sha256": "b2d2b97c606091fc95271352836936268a1a887700ba60a65f032e0f12fa6084",
+  "implementation_commit": "b218529dc23b7900a6efee8322a1a16df69f86c5",
+  "institutional_adoption_gate": "NOT_EVALUATED",
+  "local_cost_signal": false,
+  "median_paired_ratio": 1.0939411533744563,
+  "primary_sha256": "ac130717841675fa9cb91d3cbe32bf52f3e50ba12bdaab811e60ebcbf3730205",
+  "projection_sha256": "1fb5fdce68eaf682749d24f623ac795678fe9f1e57a547be83a0d06a6edc3be7",
+  "raw": [
+    {
+      "aether_ns": 7519801,
+      "aether_total_ns": 75464501,
+      "direct_rust_ns": 1359900,
+      "direct_rust_total_ns": 69304600,
+      "first": "direct_rust",
+      "pair": 1,
+      "projection_ns": 67944700
+    },
+    {
+      "aether_ns": 7685300,
+      "aether_total_ns": 73350400,
+      "direct_rust_ns": 1452500,
+      "direct_rust_total_ns": 67117600,
+      "first": "aether",
+      "pair": 2,
+      "projection_ns": 65665100
+    },
+    {
+      "aether_ns": 7389500,
+      "aether_total_ns": 71025600,
+      "direct_rust_ns": 1418100,
+      "direct_rust_total_ns": 65054200,
+      "first": "direct_rust",
+      "pair": 3,
+      "projection_ns": 63636100
+    },
+    {
+      "aether_ns": 7552900,
+      "aether_total_ns": 73907600,
+      "direct_rust_ns": 1329800,
+      "direct_rust_total_ns": 67684500,
+      "first": "aether",
+      "pair": 4,
+      "projection_ns": 66354700
+    },
+    {
+      "aether_ns": 11246800,
+      "aether_total_ns": 72284700,
+      "direct_rust_ns": 1417800,
+      "direct_rust_total_ns": 62455700,
+      "first": "direct_rust",
+      "pair": 5,
+      "projection_ns": 61037900
+    },
+    {
+      "aether_ns": 7391600,
+      "aether_total_ns": 71246000,
+      "direct_rust_ns": 1308700,
+      "direct_rust_total_ns": 65163100,
+      "first": "aether",
+      "pair": 6,
+      "projection_ns": 63854400
+    },
+    {
+      "aether_ns": 7592100,
+      "aether_total_ns": 72161500,
+      "direct_rust_ns": 1395300,
+      "direct_rust_total_ns": 65964700,
+      "first": "direct_rust",
+      "pair": 7,
+      "projection_ns": 64569400
+    },
+    {
+      "aether_ns": 7467700,
+      "aether_total_ns": 72469500,
+      "direct_rust_ns": 1429900,
+      "direct_rust_total_ns": 66431700,
+      "first": "aether",
+      "pair": 8,
+      "projection_ns": 65001800
+    },
+    {
+      "aether_ns": 7754800,
+      "aether_total_ns": 68230700,
+      "direct_rust_ns": 1463500,
+      "direct_rust_total_ns": 61939400,
+      "first": "direct_rust",
+      "pair": 9,
+      "projection_ns": 60475900
+    },
+    {
+      "aether_ns": 7519300,
+      "aether_total_ns": 72781200,
+      "direct_rust_ns": 1358300,
+      "direct_rust_total_ns": 66620200,
+      "first": "aether",
+      "pair": 10,
+      "projection_ns": 65261900
+    },
+    {
+      "aether_ns": 7287900,
+      "aether_total_ns": 65383900,
+      "direct_rust_ns": 1349000,
+      "direct_rust_total_ns": 59445000,
+      "first": "direct_rust",
+      "pair": 11,
+      "projection_ns": 58096000
+    },
+    {
+      "aether_ns": 7670000,
+      "aether_total_ns": 68081700,
+      "direct_rust_ns": 1497200,
+      "direct_rust_total_ns": 61908900,
+      "first": "aether",
+      "pair": 12,
+      "projection_ns": 60411700
+    },
+    {
+      "aether_ns": 8325700,
+      "aether_total_ns": 74686200,
+      "direct_rust_ns": 1516800,
+      "direct_rust_total_ns": 67877300,
+      "first": "direct_rust",
+      "pair": 13,
+      "projection_ns": 66360500
+    },
+    {
+      "aether_ns": 8390700,
+      "aether_total_ns": 79919000,
+      "direct_rust_ns": 1550700,
+      "direct_rust_total_ns": 73079000,
+      "first": "aether",
+      "pair": 14,
+      "projection_ns": 71528300
+    },
+    {
+      "aether_ns": 7565300,
+      "aether_total_ns": 85847801,
+      "direct_rust_ns": 1406300,
+      "direct_rust_total_ns": 79688801,
+      "first": "direct_rust",
+      "pair": 15,
+      "projection_ns": 78282501
+    },
+    {
+      "aether_ns": 7729800,
+      "aether_total_ns": 70310000,
+      "direct_rust_ns": 1384200,
+      "direct_rust_total_ns": 63964400,
+      "first": "aether",
+      "pair": 16,
+      "projection_ns": 62580200
+    },
+    {
+      "aether_ns": 7808100,
+      "aether_total_ns": 72595300,
+      "direct_rust_ns": 1376700,
+      "direct_rust_total_ns": 66163900,
+      "first": "direct_rust",
+      "pair": 17,
+      "projection_ns": 64787200
+    },
+    {
+      "aether_ns": 7674000,
+      "aether_total_ns": 70218500,
+      "direct_rust_ns": 1281500,
+      "direct_rust_total_ns": 63826000,
+      "first": "aether",
+      "pair": 18,
+      "projection_ns": 62544500
+    },
+    {
+      "aether_ns": 11104300,
+      "aether_total_ns": 68243100,
+      "direct_rust_ns": 1357500,
+      "direct_rust_total_ns": 58496300,
+      "first": "direct_rust",
+      "pair": 19,
+      "projection_ns": 57138800
+    },
+    {
+      "aether_ns": 7871300,
+      "aether_total_ns": 70062100,
+      "direct_rust_ns": 1377000,
+      "direct_rust_total_ns": 63567800,
+      "first": "aether",
+      "pair": 20,
+      "projection_ns": 62190800
+    },
+    {
+      "aether_ns": 7563000,
+      "aether_total_ns": 73051300,
+      "direct_rust_ns": 1431700,
+      "direct_rust_total_ns": 66920000,
+      "first": "direct_rust",
+      "pair": 21,
+      "projection_ns": 65488300
+    }
+  ],
+  "stats": {
+    "aether_ns": {
+      "max": 11246800,
+      "median": 7670000,
+      "min": 7287900
+    },
+    "aether_total_ns": {
+      "max": 85847801,
+      "median": 72284700,
+      "min": 65383900
+    },
+    "direct_rust_ns": {
+      "max": 1550700,
+      "median": 1395300,
+      "min": 1281500
+    },
+    "direct_rust_total_ns": {
+      "max": 79688801,
+      "median": 65964700,
+      "min": 58496300
+    },
+    "projection_ns": {
+      "max": 78282501,
+      "median": 64569400,
+      "min": 57138800
+    }
+  },
+  "treatment_binary_sha256": "9535fea839304b07f8e5d96bfa355366fd312d2bc5bc1bd458c08cd404e1969a"
+}

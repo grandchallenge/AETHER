@@ -1,0 +1,283 @@
+{
+  "acquisition": 1221371230,
+  "acquisition_requests": 2,
+  "answer_rows": 174,
+  "answer_sha256": "9f3e35f51d8d30ebd8d77eba01a5b395ebc0ca04bbf1ea98b1222cb5f4dd15e3",
+  "architecture": "x86_64",
+  "binary_sha256": "9535fea839304b07f8e5d96bfa355366fd312d2bc5bc1bd458c08cd404e1969a",
+  "build_ns": 11116191776,
+  "implementation_commit": "54135f37b1a639b49cdcdfc53e1676c7103f5223",
+  "institutional_adoption_gate": "NOT_EVALUATED",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "local_cost_signal": true,
+  "median_paired_ratio": 0.7080833711485701,
+  "projection_bytes": 104956,
+  "projection_sha256": "1fb5fdce68eaf682749d24f623ac795678fe9f1e57a547be83a0d06a6edc3be7",
+  "protocol_sha256": "0b266468945832d9c3309cdc6cf989e0bd6529fd88f3776809cfa77f5ff18717",
+  "python": "3.10.12",
+  "raw": [
+    {
+      "aether_ns": 7613300,
+      "aether_total_ns": 71162701,
+      "control_ns": 35185800,
+      "control_total_ns": 98735201,
+      "first": "control",
+      "pair": 1,
+      "projection_ns": 63549401
+    },
+    {
+      "aether_ns": 7358600,
+      "aether_total_ns": 72108000,
+      "control_ns": 34604900,
+      "control_total_ns": 99354300,
+      "first": "aether",
+      "pair": 2,
+      "projection_ns": 64749400
+    },
+    {
+      "aether_ns": 7315300,
+      "aether_total_ns": 66542201,
+      "control_ns": 35818700,
+      "control_total_ns": 95045601,
+      "first": "control",
+      "pair": 3,
+      "projection_ns": 59226901
+    },
+    {
+      "aether_ns": 7349000,
+      "aether_total_ns": 68265600,
+      "control_ns": 35797600,
+      "control_total_ns": 96714200,
+      "first": "aether",
+      "pair": 4,
+      "projection_ns": 60916600
+    },
+    {
+      "aether_ns": 10934300,
+      "aether_total_ns": 70619001,
+      "control_ns": 35630700,
+      "control_total_ns": 95315401,
+      "first": "control",
+      "pair": 5,
+      "projection_ns": 59684701
+    },
+    {
+      "aether_ns": 7262900,
+      "aether_total_ns": 66948500,
+      "control_ns": 36495100,
+      "control_total_ns": 96180700,
+      "first": "aether",
+      "pair": 6,
+      "projection_ns": 59685600
+    },
+    {
+      "aether_ns": 6918600,
+      "aether_total_ns": 62056601,
+      "control_ns": 32865100,
+      "control_total_ns": 88003101,
+      "first": "control",
+      "pair": 7,
+      "projection_ns": 55138001
+    },
+    {
+      "aether_ns": 6933900,
+      "aether_total_ns": 62950100,
+      "control_ns": 35726400,
+      "control_total_ns": 91742600,
+      "first": "aether",
+      "pair": 8,
+      "projection_ns": 56016200
+    },
+    {
+      "aether_ns": 6989400,
+      "aether_total_ns": 67943001,
+      "control_ns": 38849400,
+      "control_total_ns": 99803001,
+      "first": "control",
+      "pair": 9,
+      "projection_ns": 60953601
+    },
+    {
+      "aether_ns": 7924900,
+      "aether_total_ns": 66188900,
+      "control_ns": 35752900,
+      "control_total_ns": 94016900,
+      "first": "aether",
+      "pair": 10,
+      "projection_ns": 58264000
+    },
+    {
+      "aether_ns": 6997400,
+      "aether_total_ns": 78725901,
+      "control_ns": 35636800,
+      "control_total_ns": 107365301,
+      "first": "control",
+      "pair": 11,
+      "projection_ns": 71728501
+    },
+    {
+      "aether_ns": 7014700,
+      "aether_total_ns": 65726600,
+      "control_ns": 34062701,
+      "control_total_ns": 92774601,
+      "first": "aether",
+      "pair": 12,
+      "projection_ns": 58711900
+    },
+    {
+      "aether_ns": 7099100,
+      "aether_total_ns": 62824100,
+      "control_ns": 33794600,
+      "control_total_ns": 89519600,
+      "first": "control",
+      "pair": 13,
+      "projection_ns": 55725000
+    },
+    {
+      "aether_ns": 7435600,
+      "aether_total_ns": 67177600,
+      "control_ns": 34982801,
+      "control_total_ns": 94724801,
+      "first": "aether",
+      "pair": 14,
+      "projection_ns": 59742000
+    },
+    {
+      "aether_ns": 7961900,
+      "aether_total_ns": 68033500,
+      "control_ns": 36009600,
+      "control_total_ns": 96081200,
+      "first": "control",
+      "pair": 15,
+      "projection_ns": 60071600
+    },
+    {
+      "aether_ns": 7211400,
+      "aether_total_ns": 53818500,
+      "control_ns": 37902701,
+      "control_total_ns": 84509801,
+      "first": "aether",
+      "pair": 16,
+      "projection_ns": 46607100
+    },
+    {
+      "aether_ns": 7524300,
+      "aether_total_ns": 75746500,
+      "control_ns": 36935100,
+      "control_total_ns": 105157300,
+      "first": "control",
+      "pair": 17,
+      "projection_ns": 68222200
+    },
+    {
+      "aether_ns": 7252500,
+      "aether_total_ns": 69699900,
+      "control_ns": 34692401,
+      "control_total_ns": 97139801,
+      "first": "aether",
+      "pair": 18,
+      "projection_ns": 62447400
+    },
+    {
+      "aether_ns": 7574300,
+      "aether_total_ns": 70409600,
+      "control_ns": 43465800,
+      "control_total_ns": 106301100,
+      "first": "control",
+      "pair": 19,
+      "projection_ns": 62835300
+    },
+    {
+      "aether_ns": 6978800,
+      "aether_total_ns": 68151701,
+      "control_ns": 33993600,
+      "control_total_ns": 95166501,
+      "first": "aether",
+      "pair": 20,
+      "projection_ns": 61172901
+    },
+    {
+      "aether_ns": 6934600,
+      "aether_total_ns": 66308100,
+      "control_ns": 34253200,
+      "control_total_ns": 93626700,
+      "first": "control",
+      "pair": 21,
+      "projection_ns": 59373500
+    }
+  ],
+  "readback_sha256": "1502a69df8d1570e7c0ce733ab29727461655e8d79c2127265f9d26528121b50",
+  "rustc": "rustc 1.94.0 (4a4ef493e 2026-03-02)",
+  "scenarios": {
+    "cf_head_changed": {
+      "check_stale": 27,
+      "context_state": 1,
+      "skipped": 8,
+      "source_match": 1,
+      "success": 19
+    },
+    "cf_head_unknown": {
+      "check_unknown": 27,
+      "context_state": 1,
+      "skipped": 8,
+      "source_match": 1,
+      "success": 19
+    },
+    "cf_source_changed": {
+      "check_bound": 27,
+      "context_state": 1,
+      "skipped": 8,
+      "source_mismatch": 1,
+      "success": 19
+    },
+    "cf_source_unknown": {
+      "check_bound": 27,
+      "context_state": 1,
+      "skipped": 8,
+      "source_unknown": 1,
+      "success": 19
+    },
+    "observed_merged": {
+      "check_bound": 27,
+      "context_state": 1,
+      "skipped": 8,
+      "source_match": 1,
+      "success": 19
+    },
+    "observed_open": {
+      "check_bound": 27,
+      "context_state": 1,
+      "skipped": 8,
+      "source_match": 1,
+      "success": 19
+    }
+  },
+  "source_rows": 510,
+  "stats": {
+    "aether_ns": {
+      "max": 10934300,
+      "median": 7262900,
+      "min": 6918600
+    },
+    "aether_total_ns": {
+      "max": 78725901,
+      "median": 67943001,
+      "min": 53818500
+    },
+    "control_ns": {
+      "max": 43465800,
+      "median": 35636800,
+      "min": 32865100
+    },
+    "control_total_ns": {
+      "max": 107365301,
+      "median": 95315401,
+      "min": 84509801
+    },
+    "projection_ns": {
+      "max": 71728501,
+      "median": 59742000,
+      "min": 46607100
+    }
+  }
+}

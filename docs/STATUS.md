@@ -6,6 +6,8 @@ The Founder has designated GCL itself as AETHER’s next flagship ([#176](https:
 
 The Founder approved [Federated Institutional Intelligence](ADR/0035-federated-institutional-intelligence.md) on 2026-12-05. PR #178 merged at `b803abba2798fee84aeeff29ce480c62ea983f88`, retaining contemporaneous HC-001 observation and isolated real-service candidate evidence (24 datoms, three proof handles recovered after restart). INTELLECT #144 remains pending native nonauthor approval; the protected cross-system replay and matched institutional-utility experiment remain open. No operational deployment or demonstrated cost advantage is claimed.
 
+First matched exact-evidence binding comparison [EB01](../experiments/gcl-flagship/evidence-binding/README.md) agrees on all 174 answer/support rows. The same-language diagnostic rejects a local cost advantage for simple identity lookup; native checks remain native. No institutional adoption gate evaluated.
+
 Fresh 2026-10-20 cargo-audit found nine inherited vulnerabilities after the Go
 license repair. The successor pins quinn-proto 0.11.18, rustls 0.23.46 and its
 rustls-webpki dependency without changing API major versions. The local
