@@ -1,0 +1,52 @@
+{
+  "bytes": 143915,
+  "elapsed_ns": 3239929310,
+  "end_utc": "2026-12-06T14:43:44.456914+00:00",
+  "files": [
+    {
+      "bytes": 17504,
+      "elapsed_ns": 518864100,
+      "merge": "8bd9f665da8176337593ebc5ffc75be2aa048cab",
+      "pr": "1414",
+      "sha256": "ad2f055929ed9e295f74bff808e606209b6adfaa5038f1cf0173001b0015283b"
+    },
+    {
+      "bytes": 18965,
+      "elapsed_ns": 569240100,
+      "merge": "38b83b5eefc04acd50d5d6b892d13b0f172048f1",
+      "pr": "1422",
+      "sha256": "04e1a9b5a2115b40f99ee21066e86ffaa4dc9baebc23ac8e01275beb12bd9b93"
+    },
+    {
+      "bytes": 22027,
+      "elapsed_ns": 543785300,
+      "merge": "229a76ee86899511974ed9d86ed7189d9995ecab",
+      "pr": "1433",
+      "sha256": "6c88a131ce496e2b4d2dea2a7838669774e2efe1fbba39a976f8986eea8a5ccc"
+    },
+    {
+      "bytes": 25216,
+      "elapsed_ns": 546869100,
+      "merge": "84ec82cbf40863c47938b53af373af81bf967cd8",
+      "pr": "1441",
+      "sha256": "c35ff3189270c05b79602ced683c679a265865b0a0d3ed5d678c67fe6890833b"
+    },
+    {
+      "bytes": 29267,
+      "elapsed_ns": 533645805,
+      "merge": "98f7932cbe8c240e9756585f5581978d8c5243d6",
+      "pr": "1453",
+      "sha256": "a63a02fb919d01fe0810d52c99f413e1013fb48d37d0bca6891840207d61b98a"
+    },
+    {
+      "bytes": 30936,
+      "elapsed_ns": 525590205,
+      "merge": "1cdcfd52339282913b7572faa7a9e42d6ef4e695",
+      "pr": "1456",
+      "sha256": "a44e4f38410d6ad55ba0c0c47f9ca1b6faf8e2dd64a78d502474df04cf9e54ff"
+    }
+  ],
+  "limits": "Application response bytes only; six immutable reads; no live polling or per-arm network savings. Scouting excluded.",
+  "requests": 6,
+  "start_utc": "2026-12-06T14:43:41.216974+00:00"
+}
