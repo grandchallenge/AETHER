@@ -39,3 +39,7 @@ python3.11 experiments/gcl-flagship/intellect_shadow.py /path/to/intellect
 ```
 
 The probe creates an isolated loopback process, temporary SQLite storage and ephemeral credential; appends three observation-only events; verifies 24 datoms, identical native prefix on idempotent replay, exact history, three derived rows and their three proof handles; restarts the process and resolves the original handles again with digest and replay verification. All data and process state are disposed afterward. No operational writer, persistent service, scheduler, production credential or authority change. See intellect-shadow-replay.log. Next: protected INTELLECT admission, repeat at protected head, then compare actual decision/explanation and operator cost against the existing native workflow. No claim of operational superiority.
+
+## First matched exact-evidence comparison (EB01)
+
+[EB01 and same-language diagnostic](evidence-binding/README.md): 174/174 exact answer/support rows across six HC-001 snapshots. Primary Python comparison showed a 29.2% local reduction, but the optimized same-language control reversed it (9.4% slower AETHER full local path). Native identity checking should remain native; evaluate typed multi-hop dependency impact and amortized reuse next. No institutional adoption or protected INTELLECT claim.
