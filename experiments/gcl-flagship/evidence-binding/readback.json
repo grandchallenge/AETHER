@@ -1,0 +1,27 @@
+{
+  "elapsed_ns": 1221371230,
+  "end_utc": "2026-12-06T12:58:54.448500+00:00",
+  "limits": "Two sequential public PR identity reads; not atomic or a fresh check census.",
+  "publication": {
+    "body": "Routine full pedagogical reconciliation preserving earlier exposition and fixture. Derive reverse-map cup compatibility and trace radical, explain exact-character nonsplit graded construction and the entire family obstruction, state precise unresolved ordinary and full mixed classes. Protected source MATHSOLVE #1456 1cdcfd52339282913b7572faa7a9e42d6ef4e695; candidate 980989a3164e6226682615fe0b81f01ac6609ef6. No certification or Hodge-case claim.",
+    "head_sha": "980989a3164e6226682615fe0b81f01ac6609ef6",
+    "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/pull/4082",
+    "merge_commit_sha": "c2210f86c5527bfc81eefb830e6a4137853b232c",
+    "merged": true,
+    "merged_at": "2026-12-05T14:04:04Z",
+    "number": 4082,
+    "state": "closed"
+  },
+  "requests": 2,
+  "source": {
+    "body": "L033 derives ell1 b2=ell2 b1 by Atiyah naturality and trace-radical condition, excludes common semisimple half-normal twists. L034 constructs actual simple nonsplit mixed-sign RM graded building blocks with exact secant character at integral q and excludes every nonzero contracted Hamiltonian direction for every e of this family. No six ordinary lift or full rank claim for L034; no all-extension exclusion. Exact arithmetic replay and active DAG/handoff, no certification. Base 65f32d165644a34c1d1a05d55bae73aeefa76daa, head 71761ae10704d3fabd6ef8f72ab97139b00aeb21, tree 550bdf8ff80bb01db7cfd6ed3baa917d3f4b89f9.",
+    "head_sha": "71761ae10704d3fabd6ef8f72ab97139b00aeb21",
+    "html_url": "https://github.com/grandchallenge/MATHSOLVE/pull/1456",
+    "merge_commit_sha": "1cdcfd52339282913b7572faa7a9e42d6ef4e695",
+    "merged": true,
+    "merged_at": "2026-12-05T11:30:41Z",
+    "number": 1456,
+    "state": "closed"
+  },
+  "start_utc": "2026-12-06T12:58:53.227079+00:00"
+}
