@@ -1,0 +1,828 @@
+{
+  "architectural_cost_signal": false,
+  "architecture": "x86_64",
+  "binary_sha256": "dafd8159e2b306e1c3fe90f9fae5a6c012f51ed8fce84c58743418189d280880",
+  "build_ns": 2067094315,
+  "capture_sha256": "d6c2380a0fce831223aa88a4106cf89a97fcd695456465ff5d2cc8a86c974de7",
+  "counts": {
+    "actual": {
+      "applicable": 651,
+      "coverage": 7,
+      "impact": 21
+    },
+    "mismatch_head": {
+      "applicable": 403,
+      "coverage": 7,
+      "impact": 21
+    },
+    "omitted_public": {
+      "applicable": 403,
+      "coverage": 5,
+      "impact": 13
+    },
+    "restricted_permitted": {
+      "applicable": 651,
+      "coverage": 7,
+      "impact": 21
+    },
+    "restricted_public": {
+      "applicable": 403,
+      "coverage": 5,
+      "impact": 13
+    },
+    "unknown_head": {
+      "applicable": 403,
+      "coverage": 7,
+      "impact": 21,
+      "unknown_evidence": 8
+    }
+  },
+  "implementation_commit": "bb856e440bd38a53c7329fff8fa67a72c537972a",
+  "institutional_adoption_gate": "NOT_EVALUATED",
+  "internal_gate": false,
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "outputs": {
+    "direct-shared": {
+      "first_round_sha256": "1910b80b2edd847fed91095ab0c0ac91383b85acea9bbc82b4ce33a1840f55b2",
+      "rows": 15350,
+      "sha256": "4e8a6d39ae546ed1b4a89fbb92c5fbe507a69ff9a88054be92427c8fe2d00f9e"
+    },
+    "native-separate": {
+      "first_round_sha256": "1910b80b2edd847fed91095ab0c0ac91383b85acea9bbc82b4ce33a1840f55b2",
+      "rows": 15350,
+      "sha256": "4e8a6d39ae546ed1b4a89fbb92c5fbe507a69ff9a88054be92427c8fe2d00f9e"
+    },
+    "native-shared": {
+      "first_round_sha256": "1910b80b2edd847fed91095ab0c0ac91383b85acea9bbc82b4ce33a1840f55b2",
+      "rows": 15350,
+      "sha256": "4e8a6d39ae546ed1b4a89fbb92c5fbe507a69ff9a88054be92427c8fe2d00f9e"
+    }
+  },
+  "projection_bytes": 457503,
+  "projection_median_ns": 68302901,
+  "projection_sha256": "5d56e0f00db758d0762f5e9fe7062e88250d468b6c364afeae6c7e9235f0be27",
+  "protocol_sha256": "4b1cad22ec4b0b666487519bee24dceb61575d6246bfd3a52d018327be58b6b9",
+  "python": "3.10.12",
+  "ratios": {
+    "direct-shared": 2.7592185605918593,
+    "native-separate": 0.9327230613000951
+  },
+  "raw": [
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 18389300,
+          "rows": 0,
+          "total_ns": 104894301
+        },
+        "native-separate": {
+          "eval_ns": 155926600,
+          "evals": 18,
+          "process_ns": 205754700,
+          "rows": 5248,
+          "total_ns": 292259701
+        },
+        "native-shared": {
+          "eval_ns": 150182800,
+          "evals": 6,
+          "process_ns": 192802200,
+          "rows": 4066,
+          "total_ns": 279307201
+        }
+      },
+      "order": [
+        "native-separate",
+        "native-shared",
+        "direct-shared"
+      ],
+      "projection_ns": 86505001,
+      "trial": 1
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 17288000,
+          "rows": 0,
+          "total_ns": 80202500
+        },
+        "native-separate": {
+          "eval_ns": 138712601,
+          "evals": 18,
+          "process_ns": 175597701,
+          "rows": 5248,
+          "total_ns": 238512201
+        },
+        "native-shared": {
+          "eval_ns": 119801100,
+          "evals": 6,
+          "process_ns": 150773600,
+          "rows": 4066,
+          "total_ns": 213688100
+        }
+      },
+      "order": [
+        "native-shared",
+        "direct-shared",
+        "native-separate"
+      ],
+      "projection_ns": 62914500,
+      "trial": 2
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 16493300,
+          "rows": 0,
+          "total_ns": 80469400
+        },
+        "native-separate": {
+          "eval_ns": 142087600,
+          "evals": 18,
+          "process_ns": 182779700,
+          "rows": 5248,
+          "total_ns": 246755800
+        },
+        "native-shared": {
+          "eval_ns": 166201300,
+          "evals": 6,
+          "process_ns": 205119500,
+          "rows": 4066,
+          "total_ns": 269095600
+        }
+      },
+      "order": [
+        "direct-shared",
+        "native-separate",
+        "native-shared"
+      ],
+      "projection_ns": 63976100,
+      "trial": 3
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 16588400,
+          "rows": 0,
+          "total_ns": 95756800
+        },
+        "native-separate": {
+          "eval_ns": 153782501,
+          "evals": 18,
+          "process_ns": 193380301,
+          "rows": 5248,
+          "total_ns": 272548701
+        },
+        "native-shared": {
+          "eval_ns": 113038500,
+          "evals": 6,
+          "process_ns": 143991000,
+          "rows": 4066,
+          "total_ns": 223159400
+        }
+      },
+      "order": [
+        "native-separate",
+        "native-shared",
+        "direct-shared"
+      ],
+      "projection_ns": 79168400,
+      "trial": 4
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 21905600,
+          "rows": 0,
+          "total_ns": 87363300
+        },
+        "native-separate": {
+          "eval_ns": 163196500,
+          "evals": 18,
+          "process_ns": 201120500,
+          "rows": 5248,
+          "total_ns": 266578200
+        },
+        "native-shared": {
+          "eval_ns": 146946200,
+          "evals": 6,
+          "process_ns": 184684900,
+          "rows": 4066,
+          "total_ns": 250142600
+        }
+      },
+      "order": [
+        "native-shared",
+        "direct-shared",
+        "native-separate"
+      ],
+      "projection_ns": 65457700,
+      "trial": 5
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 17268800,
+          "rows": 0,
+          "total_ns": 81597900
+        },
+        "native-separate": {
+          "eval_ns": 136159900,
+          "evals": 18,
+          "process_ns": 172823501,
+          "rows": 5248,
+          "total_ns": 237152601
+        },
+        "native-shared": {
+          "eval_ns": 120938500,
+          "evals": 6,
+          "process_ns": 156868600,
+          "rows": 4066,
+          "total_ns": 221197700
+        }
+      },
+      "order": [
+        "direct-shared",
+        "native-separate",
+        "native-shared"
+      ],
+      "projection_ns": 64329100,
+      "trial": 6
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 16387100,
+          "rows": 0,
+          "total_ns": 80534100
+        },
+        "native-separate": {
+          "eval_ns": 141188300,
+          "evals": 18,
+          "process_ns": 182690600,
+          "rows": 5248,
+          "total_ns": 246837600
+        },
+        "native-shared": {
+          "eval_ns": 129823500,
+          "evals": 6,
+          "process_ns": 166577700,
+          "rows": 4066,
+          "total_ns": 230724700
+        }
+      },
+      "order": [
+        "native-separate",
+        "native-shared",
+        "direct-shared"
+      ],
+      "projection_ns": 64147000,
+      "trial": 7
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 17901100,
+          "rows": 0,
+          "total_ns": 88020900
+        },
+        "native-separate": {
+          "eval_ns": 154529600,
+          "evals": 18,
+          "process_ns": 194176100,
+          "rows": 5248,
+          "total_ns": 264295900
+        },
+        "native-shared": {
+          "eval_ns": 134966701,
+          "evals": 6,
+          "process_ns": 172749101,
+          "rows": 4066,
+          "total_ns": 242868901
+        }
+      },
+      "order": [
+        "native-shared",
+        "direct-shared",
+        "native-separate"
+      ],
+      "projection_ns": 70119800,
+      "trial": 8
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 18362600,
+          "rows": 0,
+          "total_ns": 90813200
+        },
+        "native-separate": {
+          "eval_ns": 185599500,
+          "evals": 18,
+          "process_ns": 233786500,
+          "rows": 5248,
+          "total_ns": 306237100
+        },
+        "native-shared": {
+          "eval_ns": 152575301,
+          "evals": 6,
+          "process_ns": 191740501,
+          "rows": 4066,
+          "total_ns": 264191101
+        }
+      },
+      "order": [
+        "direct-shared",
+        "native-separate",
+        "native-shared"
+      ],
+      "projection_ns": 72450600,
+      "trial": 9
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 23739400,
+          "rows": 0,
+          "total_ns": 92870900
+        },
+        "native-separate": {
+          "eval_ns": 179491100,
+          "evals": 18,
+          "process_ns": 226384000,
+          "rows": 5248,
+          "total_ns": 295515500
+        },
+        "native-shared": {
+          "eval_ns": 164167700,
+          "evals": 6,
+          "process_ns": 210311000,
+          "rows": 4066,
+          "total_ns": 279442500
+        }
+      },
+      "order": [
+        "native-separate",
+        "native-shared",
+        "direct-shared"
+      ],
+      "projection_ns": 69131500,
+      "trial": 10
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 17104401,
+          "rows": 0,
+          "total_ns": 89439701
+        },
+        "native-separate": {
+          "eval_ns": 139843000,
+          "evals": 18,
+          "process_ns": 177648600,
+          "rows": 5248,
+          "total_ns": 249983900
+        },
+        "native-shared": {
+          "eval_ns": 128018000,
+          "evals": 6,
+          "process_ns": 161441500,
+          "rows": 4066,
+          "total_ns": 233776800
+        }
+      },
+      "order": [
+        "native-shared",
+        "direct-shared",
+        "native-separate"
+      ],
+      "projection_ns": 72335300,
+      "trial": 11
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 17399100,
+          "rows": 0,
+          "total_ns": 88156000
+        },
+        "native-separate": {
+          "eval_ns": 141972600,
+          "evals": 18,
+          "process_ns": 177852800,
+          "rows": 5248,
+          "total_ns": 248609700
+        },
+        "native-shared": {
+          "eval_ns": 136668400,
+          "evals": 6,
+          "process_ns": 173076700,
+          "rows": 4066,
+          "total_ns": 243833600
+        }
+      },
+      "order": [
+        "direct-shared",
+        "native-separate",
+        "native-shared"
+      ],
+      "projection_ns": 70756900,
+      "trial": 12
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 17720300,
+          "rows": 0,
+          "total_ns": 83356000
+        },
+        "native-separate": {
+          "eval_ns": 158312601,
+          "evals": 18,
+          "process_ns": 201689301,
+          "rows": 5248,
+          "total_ns": 267325001
+        },
+        "native-shared": {
+          "eval_ns": 125389600,
+          "evals": 6,
+          "process_ns": 161487600,
+          "rows": 4066,
+          "total_ns": 227123300
+        }
+      },
+      "order": [
+        "native-separate",
+        "native-shared",
+        "direct-shared"
+      ],
+      "projection_ns": 65635700,
+      "trial": 13
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 18520200,
+          "rows": 0,
+          "total_ns": 84196500
+        },
+        "native-separate": {
+          "eval_ns": 141916400,
+          "evals": 18,
+          "process_ns": 183153800,
+          "rows": 5248,
+          "total_ns": 248830100
+        },
+        "native-shared": {
+          "eval_ns": 124566600,
+          "evals": 6,
+          "process_ns": 156892100,
+          "rows": 4066,
+          "total_ns": 222568400
+        }
+      },
+      "order": [
+        "native-shared",
+        "direct-shared",
+        "native-separate"
+      ],
+      "projection_ns": 65676300,
+      "trial": 14
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 17941000,
+          "rows": 0,
+          "total_ns": 87487900
+        },
+        "native-separate": {
+          "eval_ns": 138968401,
+          "evals": 18,
+          "process_ns": 181432101,
+          "rows": 5248,
+          "total_ns": 250979001
+        },
+        "native-shared": {
+          "eval_ns": 147033700,
+          "evals": 6,
+          "process_ns": 185374500,
+          "rows": 4066,
+          "total_ns": 254921400
+        }
+      },
+      "order": [
+        "direct-shared",
+        "native-separate",
+        "native-shared"
+      ],
+      "projection_ns": 69546900,
+      "trial": 15
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 17434900,
+          "rows": 0,
+          "total_ns": 84611100
+        },
+        "native-separate": {
+          "eval_ns": 153520000,
+          "evals": 18,
+          "process_ns": 193916600,
+          "rows": 5248,
+          "total_ns": 261092800
+        },
+        "native-shared": {
+          "eval_ns": 136258100,
+          "evals": 6,
+          "process_ns": 168730300,
+          "rows": 4066,
+          "total_ns": 235906500
+        }
+      },
+      "order": [
+        "native-separate",
+        "native-shared",
+        "direct-shared"
+      ],
+      "projection_ns": 67176200,
+      "trial": 16
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 28887500,
+          "rows": 0,
+          "total_ns": 97190401
+        },
+        "native-separate": {
+          "eval_ns": 166301400,
+          "evals": 18,
+          "process_ns": 209155000,
+          "rows": 5248,
+          "total_ns": 277457901
+        },
+        "native-shared": {
+          "eval_ns": 153400900,
+          "evals": 6,
+          "process_ns": 193005800,
+          "rows": 4066,
+          "total_ns": 261308701
+        }
+      },
+      "order": [
+        "native-shared",
+        "direct-shared",
+        "native-separate"
+      ],
+      "projection_ns": 68302901,
+      "trial": 17
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 18019300,
+          "rows": 0,
+          "total_ns": 89017701
+        },
+        "native-separate": {
+          "eval_ns": 168058000,
+          "evals": 18,
+          "process_ns": 214008000,
+          "rows": 5248,
+          "total_ns": 285006401
+        },
+        "native-shared": {
+          "eval_ns": 155114701,
+          "evals": 6,
+          "process_ns": 193129101,
+          "rows": 4066,
+          "total_ns": 264127502
+        }
+      },
+      "order": [
+        "direct-shared",
+        "native-separate",
+        "native-shared"
+      ],
+      "projection_ns": 70998401,
+      "trial": 18
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 21414300,
+          "rows": 0,
+          "total_ns": 89158900
+        },
+        "native-separate": {
+          "eval_ns": 153718600,
+          "evals": 18,
+          "process_ns": 193784900,
+          "rows": 5248,
+          "total_ns": 261529500
+        },
+        "native-shared": {
+          "eval_ns": 145275301,
+          "evals": 6,
+          "process_ns": 179746101,
+          "rows": 4066,
+          "total_ns": 247490701
+        }
+      },
+      "order": [
+        "native-separate",
+        "native-shared",
+        "direct-shared"
+      ],
+      "projection_ns": 67744600,
+      "trial": 19
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 23957200,
+          "rows": 0,
+          "total_ns": 90957900
+        },
+        "native-separate": {
+          "eval_ns": 148249401,
+          "evals": 18,
+          "process_ns": 187938701,
+          "rows": 5248,
+          "total_ns": 254939401
+        },
+        "native-shared": {
+          "eval_ns": 121950500,
+          "evals": 6,
+          "process_ns": 153843500,
+          "rows": 4066,
+          "total_ns": 220844200
+        }
+      },
+      "order": [
+        "native-shared",
+        "direct-shared",
+        "native-separate"
+      ],
+      "projection_ns": 67000700,
+      "trial": 20
+    },
+    {
+      "modes": {
+        "direct-shared": {
+          "eval_ns": 0,
+          "evals": 0,
+          "process_ns": 17221500,
+          "rows": 0,
+          "total_ns": 86045000
+        },
+        "native-separate": {
+          "eval_ns": 141299800,
+          "evals": 18,
+          "process_ns": 183027200,
+          "rows": 5248,
+          "total_ns": 251850700
+        },
+        "native-shared": {
+          "eval_ns": 128941701,
+          "evals": 6,
+          "process_ns": 161234901,
+          "rows": 4066,
+          "total_ns": 230058401
+        }
+      },
+      "order": [
+        "direct-shared",
+        "native-separate",
+        "native-shared"
+      ],
+      "projection_ns": 68823500,
+      "trial": 21
+    }
+  ],
+  "rustc": "rustc 1.94.0 (4a4ef493e 2026-03-02)",
+  "stats": {
+    "direct-shared": {
+      "eval_ns": {
+        "max": 0,
+        "median": 0,
+        "min": 0
+      },
+      "evals": {
+        "max": 0,
+        "median": 0,
+        "min": 0
+      },
+      "process_ns": {
+        "max": 28887500,
+        "median": 17901100,
+        "min": 16387100
+      },
+      "rows": {
+        "max": 0,
+        "median": 0,
+        "min": 0
+      },
+      "total_ns": {
+        "max": 104894301,
+        "median": 88020900,
+        "min": 80202500
+      }
+    },
+    "native-separate": {
+      "eval_ns": {
+        "max": 185599500,
+        "median": 153520000,
+        "min": 136159900
+      },
+      "evals": {
+        "max": 18,
+        "median": 18,
+        "min": 18
+      },
+      "process_ns": {
+        "max": 233786500,
+        "median": 193380301,
+        "min": 172823501
+      },
+      "rows": {
+        "max": 5248,
+        "median": 5248,
+        "min": 5248
+      },
+      "total_ns": {
+        "max": 306237100,
+        "median": 261092800,
+        "min": 237152601
+      }
+    },
+    "native-shared": {
+      "eval_ns": {
+        "max": 166201300,
+        "median": 136258100,
+        "min": 113038500
+      },
+      "evals": {
+        "max": 6,
+        "median": 6,
+        "min": 6
+      },
+      "process_ns": {
+        "max": 210311000,
+        "median": 172749101,
+        "min": 143991000
+      },
+      "rows": {
+        "max": 4066,
+        "median": 4066,
+        "min": 4066
+      },
+      "total_ns": {
+        "max": 279442500,
+        "median": 242868901,
+        "min": 213688100
+      }
+    }
+  }
+}

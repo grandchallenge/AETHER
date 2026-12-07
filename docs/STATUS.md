@@ -12,6 +12,8 @@ First matched exact-evidence binding comparison [EB01](../experiments/gcl-flagsh
 
 [KR02](../experiments/gcl-flagship/incremental-knowledge/README.md) passes the internal demand-scoped optimization gate (52.5% reduction against full native computation), retains valid witnesses under withdrawal and restoration, but remains 24.0% costlier than direct retained lookup. No operational adoption claim.
 
+[FR01](../experiments/gcl-flagship/federated-reasoning/README.md) verifies scoped heterogeneous source joins and explanation support; both local cost gates fail. Direct shared reasoning remains the stronger local comparator. No adoption claim.
+
 Fresh 2026-10-20 cargo-audit found nine inherited vulnerabilities after the Go
 license repair. The successor pins quinn-proto 0.11.18, rustls 0.23.46 and its
 rustls-webpki dependency without changing API major versions. The local
