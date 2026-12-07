@@ -47,3 +47,7 @@ The probe creates an isolated loopback process, temporary SQLite storage and eph
 ## Recursive knowledge reuse (KR01)
 
 [KR01](knowledge-reuse/README.md) uses six protected HC-001 proof-obligation DAG snapshots, 240 queries per arm and 21 rotating triples. All three arms produce identical source-linked outputs, including 2,720 downstream rows. Retained direct lookup saves 16.3% full local cost versus cold reconstruction; AETHER is 51.9% slower than cold and 79.1% slower than retained direct. The present runtime rematerializes closure each cut. Keep ordinary graph queries native where adequate; profile semantic reuse across multiple query families before extending infrastructure. No institutional adoption claim.
+
+## Demand-scoped reasoning reuse (KR02)
+
+[KR02](incremental-knowledge/README.md) verifies native demand-root reuse across six protected HC-001 cuts and five counterfactual cuts with alternate routes, withdrawals, restorations and unknown status. All 11,570 output rows agree across three modes; demand scope reduces paired full-local cost by 52.5% versus full native, but is 24.0% more costly than direct retained computation. No architectural adoption gate passes. Next test materially distinct rule families and cross-source semantic joins with visibility and exact provenance boundaries.

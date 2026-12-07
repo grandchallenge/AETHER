@@ -1,0 +1,1454 @@
+{
+  "architectural_cost_signal": false,
+  "architecture": "x86_64",
+  "binary_sha256": "db63f9fabde1361491af068f3b9d53c8c1a2c6fd6f46dac82c98eb2db5438964",
+  "build_ns": 1998596397,
+  "implementation_commit": "505f2768ab432abf0c148686ddeea6e27022eb50",
+  "institutional_adoption_gate": "NOT_EVALUATED",
+  "internal_gate": true,
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "outputs": {
+    "demand-reuse": {
+      "counts": {
+        "absent_root_queries": 225,
+        "all_rows": 6660,
+        "answer_rows": 8930,
+        "known_root_queries": 1095,
+        "max_witness_length": 11,
+        "open_rows": 2190,
+        "queries": 1320,
+        "unknown_rows": 80,
+        "witness_edges": 42385
+      },
+      "rows": 11570,
+      "sha256": "19e904aaa7a6d8f8c3b54b2c6e4d80c7e0b5de6e2c04a197630d0a6e4cbc5939"
+    },
+    "direct-reuse": {
+      "counts": {
+        "absent_root_queries": 225,
+        "all_rows": 6660,
+        "answer_rows": 8930,
+        "known_root_queries": 1095,
+        "max_witness_length": 11,
+        "open_rows": 2190,
+        "queries": 1320,
+        "unknown_rows": 80,
+        "witness_edges": 42385
+      },
+      "rows": 11570,
+      "sha256": "19e904aaa7a6d8f8c3b54b2c6e4d80c7e0b5de6e2c04a197630d0a6e4cbc5939"
+    },
+    "full-native": {
+      "counts": {
+        "absent_root_queries": 225,
+        "all_rows": 6660,
+        "answer_rows": 8930,
+        "known_root_queries": 1095,
+        "max_witness_length": 11,
+        "open_rows": 2190,
+        "queries": 1320,
+        "unknown_rows": 80,
+        "witness_edges": 42385
+      },
+      "rows": 11570,
+      "sha256": "19e904aaa7a6d8f8c3b54b2c6e4d80c7e0b5de6e2c04a197630d0a6e4cbc5939"
+    }
+  },
+  "projection_bytes": 52707,
+  "projection_ns": {
+    "max": 70172200,
+    "median": 63376800,
+    "min": 57789501
+  },
+  "projection_sha256": "fb128050c25f73c5929f8e53a6aec9ae3db2c6ca48da446f5252583072e7ac20",
+  "protocol_sha256": "105d2b28e913f7ec521968f922f768e81d466c4b3b066e81fc167e8dc8b045d4",
+  "python": "3.10.12",
+  "ratios": {
+    "direct-reuse": 1.2398833266204996,
+    "full-native": 0.47460529028969445
+  },
+  "raw": [
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 17693900,
+          "evaluations": 9,
+          "explain_ns": 9095400,
+          "maintenance_ns": 1265600,
+          "output_ns": 21929500,
+          "process_ns": 52855900,
+          "removes": 2,
+          "resolve_ns": 676400,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 116197100
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 554500,
+          "maintenance_ns": 725300,
+          "output_ns": 14378100,
+          "process_ns": 16985100,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 80326300
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 119951499,
+          "evaluations": 11,
+          "explain_ns": 12246100,
+          "maintenance_ns": 1120500,
+          "output_ns": 16923300,
+          "process_ns": 154940799,
+          "removes": 2,
+          "resolve_ns": 655900,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 218281999
+        }
+      },
+      "order": [
+        "full-native",
+        "demand-reuse",
+        "direct-reuse"
+      ],
+      "projection_ns": 63341200,
+      "trial": 1
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 18273800,
+          "evaluations": 9,
+          "explain_ns": 8831200,
+          "maintenance_ns": 1111500,
+          "output_ns": 21293100,
+          "process_ns": 52080300,
+          "removes": 2,
+          "resolve_ns": 628100,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 111163200
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 552800,
+          "maintenance_ns": 798300,
+          "output_ns": 17420300,
+          "process_ns": 20255700,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 79338600
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 109897600,
+          "evaluations": 11,
+          "explain_ns": 11320300,
+          "maintenance_ns": 1040800,
+          "output_ns": 16921400,
+          "process_ns": 143106000,
+          "removes": 2,
+          "resolve_ns": 617500,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 202188900
+        }
+      },
+      "order": [
+        "demand-reuse",
+        "direct-reuse",
+        "full-native"
+      ],
+      "projection_ns": 59082900,
+      "trial": 2
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 12133200,
+          "evaluations": 9,
+          "explain_ns": 6500500,
+          "maintenance_ns": 863400,
+          "output_ns": 13936500,
+          "process_ns": 35714800,
+          "removes": 2,
+          "resolve_ns": 518300,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 95430100
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 534900,
+          "maintenance_ns": 700100,
+          "output_ns": 14609400,
+          "process_ns": 17251700,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 76967000
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 113684200,
+          "evaluations": 11,
+          "explain_ns": 11298300,
+          "maintenance_ns": 1069900,
+          "output_ns": 14618200,
+          "process_ns": 145235200,
+          "removes": 2,
+          "resolve_ns": 657200,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 204950500
+        }
+      },
+      "order": [
+        "direct-reuse",
+        "full-native",
+        "demand-reuse"
+      ],
+      "projection_ns": 59715300,
+      "trial": 3
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 12546500,
+          "evaluations": 9,
+          "explain_ns": 6865200,
+          "maintenance_ns": 913400,
+          "output_ns": 13917300,
+          "process_ns": 36626700,
+          "removes": 2,
+          "resolve_ns": 540700,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 94563400
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 527800,
+          "maintenance_ns": 789500,
+          "output_ns": 14719199,
+          "process_ns": 17635199,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 75571899
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 127641100,
+          "evaluations": 11,
+          "explain_ns": 13628700,
+          "maintenance_ns": 1096600,
+          "output_ns": 17032600,
+          "process_ns": 164177400,
+          "removes": 2,
+          "resolve_ns": 678700,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 222114100
+        }
+      },
+      "order": [
+        "full-native",
+        "demand-reuse",
+        "direct-reuse"
+      ],
+      "projection_ns": 57936700,
+      "trial": 4
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 12779800,
+          "evaluations": 9,
+          "explain_ns": 6875200,
+          "maintenance_ns": 930300,
+          "output_ns": 14196700,
+          "process_ns": 37178800,
+          "removes": 2,
+          "resolve_ns": 552700,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 103871100
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 566900,
+          "maintenance_ns": 701500,
+          "output_ns": 14581400,
+          "process_ns": 17449400,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 84141700
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 104634500,
+          "evaluations": 11,
+          "explain_ns": 10583300,
+          "maintenance_ns": 1002700,
+          "output_ns": 13931200,
+          "process_ns": 134553600,
+          "removes": 2,
+          "resolve_ns": 614400,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 201245900
+        }
+      },
+      "order": [
+        "demand-reuse",
+        "direct-reuse",
+        "full-native"
+      ],
+      "projection_ns": 66692300,
+      "trial": 5
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 13410200,
+          "evaluations": 9,
+          "explain_ns": 7111300,
+          "maintenance_ns": 964000,
+          "output_ns": 15688200,
+          "process_ns": 40145300,
+          "removes": 2,
+          "resolve_ns": 558900,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 106537300
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 597800,
+          "maintenance_ns": 768000,
+          "output_ns": 15892600,
+          "process_ns": 18921600,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 85313600
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 109611300,
+          "evaluations": 11,
+          "explain_ns": 10946800,
+          "maintenance_ns": 1081200,
+          "output_ns": 14638500,
+          "process_ns": 140547600,
+          "removes": 2,
+          "resolve_ns": 640100,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 206939600
+        }
+      },
+      "order": [
+        "direct-reuse",
+        "full-native",
+        "demand-reuse"
+      ],
+      "projection_ns": 66392000,
+      "trial": 6
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 12560400,
+          "evaluations": 9,
+          "explain_ns": 6800000,
+          "maintenance_ns": 894300,
+          "output_ns": 14313000,
+          "process_ns": 36984200,
+          "removes": 2,
+          "resolve_ns": 550600,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 99190100
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 528000,
+          "maintenance_ns": 734000,
+          "output_ns": 14621000,
+          "process_ns": 17346300,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 79552200
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 115212000,
+          "evaluations": 11,
+          "explain_ns": 10843400,
+          "maintenance_ns": 1077500,
+          "output_ns": 15128700,
+          "process_ns": 146440000,
+          "removes": 2,
+          "resolve_ns": 649100,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 208645900
+        }
+      },
+      "order": [
+        "full-native",
+        "demand-reuse",
+        "direct-reuse"
+      ],
+      "projection_ns": 62205900,
+      "trial": 7
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 13491100,
+          "evaluations": 9,
+          "explain_ns": 7313100,
+          "maintenance_ns": 984900,
+          "output_ns": 15300300,
+          "process_ns": 39751000,
+          "removes": 2,
+          "resolve_ns": 589900,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 104490900
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 930900,
+          "maintenance_ns": 1265200,
+          "output_ns": 26330800,
+          "process_ns": 30974000,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 95713900
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 134845000,
+          "evaluations": 11,
+          "explain_ns": 13263400,
+          "maintenance_ns": 1317100,
+          "output_ns": 18977600,
+          "process_ns": 173328700,
+          "removes": 2,
+          "resolve_ns": 753700,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 238068600
+        }
+      },
+      "order": [
+        "demand-reuse",
+        "direct-reuse",
+        "full-native"
+      ],
+      "projection_ns": 64739900,
+      "trial": 8
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 16360500,
+          "evaluations": 9,
+          "explain_ns": 8104600,
+          "maintenance_ns": 1148500,
+          "output_ns": 16810400,
+          "process_ns": 45291100,
+          "removes": 2,
+          "resolve_ns": 727900,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 107327900
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 568100,
+          "maintenance_ns": 757000,
+          "output_ns": 16225700,
+          "process_ns": 19238500,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 81275300
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 114866800,
+          "evaluations": 11,
+          "explain_ns": 12472500,
+          "maintenance_ns": 1128900,
+          "output_ns": 15928700,
+          "process_ns": 148931100,
+          "removes": 2,
+          "resolve_ns": 662400,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 210967900
+        }
+      },
+      "order": [
+        "direct-reuse",
+        "full-native",
+        "demand-reuse"
+      ],
+      "projection_ns": 62036800,
+      "trial": 9
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 12316900,
+          "evaluations": 9,
+          "explain_ns": 6816900,
+          "maintenance_ns": 878700,
+          "output_ns": 14370200,
+          "process_ns": 36780200,
+          "removes": 2,
+          "resolve_ns": 517400,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 106753100
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 594200,
+          "maintenance_ns": 860000,
+          "output_ns": 16144000,
+          "process_ns": 19214600,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 89187500
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 124371600,
+          "evaluations": 11,
+          "explain_ns": 13323300,
+          "maintenance_ns": 1123800,
+          "output_ns": 17635200,
+          "process_ns": 161564300,
+          "removes": 2,
+          "resolve_ns": 669300,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 231537200
+        }
+      },
+      "order": [
+        "full-native",
+        "demand-reuse",
+        "direct-reuse"
+      ],
+      "projection_ns": 69972900,
+      "trial": 10
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 13060400,
+          "evaluations": 9,
+          "explain_ns": 7064800,
+          "maintenance_ns": 955700,
+          "output_ns": 15620300,
+          "process_ns": 39079200,
+          "removes": 2,
+          "resolve_ns": 572200,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 109251400
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 576000,
+          "maintenance_ns": 717700,
+          "output_ns": 17470400,
+          "process_ns": 20364000,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 90536200
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 133981799,
+          "evaluations": 11,
+          "explain_ns": 12958600,
+          "maintenance_ns": 1109400,
+          "output_ns": 17803500,
+          "process_ns": 170618599,
+          "removes": 2,
+          "resolve_ns": 697700,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 240790799
+        }
+      },
+      "order": [
+        "demand-reuse",
+        "direct-reuse",
+        "full-native"
+      ],
+      "projection_ns": 70172200,
+      "trial": 11
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 13026800,
+          "evaluations": 9,
+          "explain_ns": 7147800,
+          "maintenance_ns": 926600,
+          "output_ns": 15086600,
+          "process_ns": 38697500,
+          "removes": 2,
+          "resolve_ns": 548400,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 103205800
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 575000,
+          "maintenance_ns": 740800,
+          "output_ns": 15590000,
+          "process_ns": 18455400,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 82963700
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 111432200,
+          "evaluations": 11,
+          "explain_ns": 11085700,
+          "maintenance_ns": 1013500,
+          "output_ns": 14663900,
+          "process_ns": 142263400,
+          "removes": 2,
+          "resolve_ns": 629700,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 206771700
+        }
+      },
+      "order": [
+        "direct-reuse",
+        "full-native",
+        "demand-reuse"
+      ],
+      "projection_ns": 64508300,
+      "trial": 12
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 16257300,
+          "evaluations": 9,
+          "explain_ns": 8539800,
+          "maintenance_ns": 1186200,
+          "output_ns": 19528500,
+          "process_ns": 48526200,
+          "removes": 2,
+          "resolve_ns": 695900,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 110064500
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 903300,
+          "maintenance_ns": 1194600,
+          "output_ns": 25872100,
+          "process_ns": 30317900,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 91856200
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 142590000,
+          "evaluations": 11,
+          "explain_ns": 12915000,
+          "maintenance_ns": 1338500,
+          "output_ns": 17283600,
+          "process_ns": 178910500,
+          "removes": 2,
+          "resolve_ns": 729000,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 240448800
+        }
+      },
+      "order": [
+        "full-native",
+        "demand-reuse",
+        "direct-reuse"
+      ],
+      "projection_ns": 61538300,
+      "trial": 13
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 13361000,
+          "evaluations": 9,
+          "explain_ns": 7475800,
+          "maintenance_ns": 994500,
+          "output_ns": 15479700,
+          "process_ns": 39912600,
+          "removes": 2,
+          "resolve_ns": 593600,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 103289400
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 699000,
+          "maintenance_ns": 867200,
+          "output_ns": 18207400,
+          "process_ns": 21761700,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 85138500
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 134170102,
+          "evaluations": 11,
+          "explain_ns": 13932400,
+          "maintenance_ns": 1259700,
+          "output_ns": 18366600,
+          "process_ns": 173053802,
+          "removes": 2,
+          "resolve_ns": 733100,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 236430602
+        }
+      },
+      "order": [
+        "demand-reuse",
+        "direct-reuse",
+        "full-native"
+      ],
+      "projection_ns": 63376800,
+      "trial": 14
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 12407100,
+          "evaluations": 9,
+          "explain_ns": 6656000,
+          "maintenance_ns": 858300,
+          "output_ns": 13844700,
+          "process_ns": 36111900,
+          "removes": 2,
+          "resolve_ns": 513100,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 100486801
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 597000,
+          "maintenance_ns": 745100,
+          "output_ns": 15640600,
+          "process_ns": 18440100,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 82815001
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 123007302,
+          "evaluations": 11,
+          "explain_ns": 12007000,
+          "maintenance_ns": 1146400,
+          "output_ns": 15559901,
+          "process_ns": 156354803,
+          "removes": 2,
+          "resolve_ns": 680000,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 220729704
+        }
+      },
+      "order": [
+        "direct-reuse",
+        "full-native",
+        "demand-reuse"
+      ],
+      "projection_ns": 64374901,
+      "trial": 15
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 12338000,
+          "evaluations": 9,
+          "explain_ns": 6674500,
+          "maintenance_ns": 856200,
+          "output_ns": 13734300,
+          "process_ns": 35912801,
+          "removes": 2,
+          "resolve_ns": 509100,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 103047003
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 831700,
+          "maintenance_ns": 1043400,
+          "output_ns": 24219001,
+          "process_ns": 27765201,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 94899403
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 117272503,
+          "evaluations": 11,
+          "explain_ns": 11090600,
+          "maintenance_ns": 1122000,
+          "output_ns": 14830100,
+          "process_ns": 148673503,
+          "removes": 2,
+          "resolve_ns": 655700,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 215807705
+        }
+      },
+      "order": [
+        "full-native",
+        "demand-reuse",
+        "direct-reuse"
+      ],
+      "projection_ns": 67134202,
+      "trial": 16
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 12390700,
+          "evaluations": 9,
+          "explain_ns": 6624100,
+          "maintenance_ns": 850000,
+          "output_ns": 13665700,
+          "process_ns": 35793200,
+          "removes": 2,
+          "resolve_ns": 506800,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 97155302
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 553800,
+          "maintenance_ns": 699800,
+          "output_ns": 14665901,
+          "process_ns": 17485901,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 78848003
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 105625101,
+          "evaluations": 11,
+          "explain_ns": 10652201,
+          "maintenance_ns": 1034600,
+          "output_ns": 13814100,
+          "process_ns": 135123402,
+          "removes": 2,
+          "resolve_ns": 608100,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 196485504
+        }
+      },
+      "order": [
+        "demand-reuse",
+        "direct-reuse",
+        "full-native"
+      ],
+      "projection_ns": 61362102,
+      "trial": 17
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 15791701,
+          "evaluations": 9,
+          "explain_ns": 8122400,
+          "maintenance_ns": 1066000,
+          "output_ns": 16061900,
+          "process_ns": 43791001,
+          "removes": 2,
+          "resolve_ns": 642400,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 107176603
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 523600,
+          "maintenance_ns": 706400,
+          "output_ns": 14474100,
+          "process_ns": 17098000,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 80483602
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 127144502,
+          "evaluations": 11,
+          "explain_ns": 12678600,
+          "maintenance_ns": 1067100,
+          "output_ns": 17374301,
+          "process_ns": 162437003,
+          "removes": 2,
+          "resolve_ns": 640100,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 225822605
+        }
+      },
+      "order": [
+        "direct-reuse",
+        "full-native",
+        "demand-reuse"
+      ],
+      "projection_ns": 63385602,
+      "trial": 18
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 12327101,
+          "evaluations": 9,
+          "explain_ns": 6604000,
+          "maintenance_ns": 899300,
+          "output_ns": 13887400,
+          "process_ns": 35900801,
+          "removes": 2,
+          "resolve_ns": 493700,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 96939502
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 542000,
+          "maintenance_ns": 697900,
+          "output_ns": 14462800,
+          "process_ns": 17123200,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 78161901
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 151403904,
+          "evaluations": 11,
+          "explain_ns": 13968900,
+          "maintenance_ns": 1197100,
+          "output_ns": 19418200,
+          "process_ns": 190574804,
+          "removes": 2,
+          "resolve_ns": 747600,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 251613505
+        }
+      },
+      "order": [
+        "full-native",
+        "demand-reuse",
+        "direct-reuse"
+      ],
+      "projection_ns": 61038701,
+      "trial": 19
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 13162700,
+          "evaluations": 9,
+          "explain_ns": 6760000,
+          "maintenance_ns": 985600,
+          "output_ns": 15875101,
+          "process_ns": 39520901,
+          "removes": 2,
+          "resolve_ns": 527800,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 97310402
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 633400,
+          "maintenance_ns": 852300,
+          "output_ns": 17112100,
+          "process_ns": 20363400,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 78152901
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 134123803,
+          "evaluations": 11,
+          "explain_ns": 12074000,
+          "maintenance_ns": 1081300,
+          "output_ns": 15246900,
+          "process_ns": 167111803,
+          "removes": 2,
+          "resolve_ns": 649400,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 224901304
+        }
+      },
+      "order": [
+        "demand-reuse",
+        "direct-reuse",
+        "full-native"
+      ],
+      "projection_ns": 57789501,
+      "trial": 20
+    },
+    {
+      "modes": {
+        "demand-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 12766900,
+          "evaluations": 9,
+          "explain_ns": 6883800,
+          "maintenance_ns": 909300,
+          "output_ns": 14726800,
+          "process_ns": 37745700,
+          "removes": 2,
+          "resolve_ns": 535100,
+          "reused": 19,
+          "rows": 992,
+          "total_ns": 104871402
+        },
+        "direct-reuse": {
+          "adds": 88,
+          "dirty": 54,
+          "eval_ns": 0,
+          "evaluations": 0,
+          "explain_ns": 573600,
+          "maintenance_ns": 745800,
+          "output_ns": 15942200,
+          "process_ns": 18691600,
+          "removes": 2,
+          "resolve_ns": 0,
+          "reused": 19,
+          "rows": 0,
+          "total_ns": 85817302
+        },
+        "full-native": {
+          "adds": 88,
+          "dirty": 73,
+          "eval_ns": 107617003,
+          "evaluations": 11,
+          "explain_ns": 11051800,
+          "maintenance_ns": 1019100,
+          "output_ns": 14001700,
+          "process_ns": 137696103,
+          "removes": 2,
+          "resolve_ns": 594200,
+          "reused": 0,
+          "rows": 9533,
+          "total_ns": 204821805
+        }
+      },
+      "order": [
+        "direct-reuse",
+        "full-native",
+        "demand-reuse"
+      ],
+      "projection_ns": 67125702,
+      "trial": 21
+    }
+  ],
+  "rustc": "rustc 1.94.0 (4a4ef493e 2026-03-02)",
+  "source_acquisition_sha256": "ffe450716ab95a3dbed5304e97f24adab11f40fc788772dab64d0bac0cf483cf",
+  "source_requests_this_cohort": 0,
+  "stats": {
+    "demand-reuse": {
+      "adds": {
+        "max": 88,
+        "median": 88,
+        "min": 88
+      },
+      "dirty": {
+        "max": 54,
+        "median": 54,
+        "min": 54
+      },
+      "eval_ns": {
+        "max": 18273800,
+        "median": 13026800,
+        "min": 12133200
+      },
+      "evaluations": {
+        "max": 9,
+        "median": 9,
+        "min": 9
+      },
+      "explain_ns": {
+        "max": 9095400,
+        "median": 6883800,
+        "min": 6500500
+      },
+      "maintenance_ns": {
+        "max": 1265600,
+        "median": 930300,
+        "min": 850000
+      },
+      "output_ns": {
+        "max": 21929500,
+        "median": 15086600,
+        "min": 13665700
+      },
+      "process_ns": {
+        "max": 52855900,
+        "median": 38697500,
+        "min": 35714800
+      },
+      "removes": {
+        "max": 2,
+        "median": 2,
+        "min": 2
+      },
+      "resolve_ns": {
+        "max": 727900,
+        "median": 550600,
+        "min": 493700
+      },
+      "reused": {
+        "max": 19,
+        "median": 19,
+        "min": 19
+      },
+      "rows": {
+        "max": 992,
+        "median": 992,
+        "min": 992
+      },
+      "total_ns": {
+        "max": 116197100,
+        "median": 103871100,
+        "min": 94563400
+      }
+    },
+    "direct-reuse": {
+      "adds": {
+        "max": 88,
+        "median": 88,
+        "min": 88
+      },
+      "dirty": {
+        "max": 54,
+        "median": 54,
+        "min": 54
+      },
+      "eval_ns": {
+        "max": 0,
+        "median": 0,
+        "min": 0
+      },
+      "evaluations": {
+        "max": 0,
+        "median": 0,
+        "min": 0
+      },
+      "explain_ns": {
+        "max": 930900,
+        "median": 573600,
+        "min": 523600
+      },
+      "maintenance_ns": {
+        "max": 1265200,
+        "median": 745800,
+        "min": 697900
+      },
+      "output_ns": {
+        "max": 26330800,
+        "median": 15892600,
+        "min": 14378100
+      },
+      "process_ns": {
+        "max": 30974000,
+        "median": 18691600,
+        "min": 16985100
+      },
+      "removes": {
+        "max": 2,
+        "median": 2,
+        "min": 2
+      },
+      "resolve_ns": {
+        "max": 0,
+        "median": 0,
+        "min": 0
+      },
+      "reused": {
+        "max": 19,
+        "median": 19,
+        "min": 19
+      },
+      "rows": {
+        "max": 0,
+        "median": 0,
+        "min": 0
+      },
+      "total_ns": {
+        "max": 95713900,
+        "median": 82815001,
+        "min": 75571899
+      }
+    },
+    "full-native": {
+      "adds": {
+        "max": 88,
+        "median": 88,
+        "min": 88
+      },
+      "dirty": {
+        "max": 73,
+        "median": 73,
+        "min": 73
+      },
+      "eval_ns": {
+        "max": 151403904,
+        "median": 119951499,
+        "min": 104634500
+      },
+      "evaluations": {
+        "max": 11,
+        "median": 11,
+        "min": 11
+      },
+      "explain_ns": {
+        "max": 13968900,
+        "median": 12074000,
+        "min": 10583300
+      },
+      "maintenance_ns": {
+        "max": 1338500,
+        "median": 1096600,
+        "min": 1002700
+      },
+      "output_ns": {
+        "max": 19418200,
+        "median": 15928700,
+        "min": 13814100
+      },
+      "process_ns": {
+        "max": 190574804,
+        "median": 154940799,
+        "min": 134553600
+      },
+      "removes": {
+        "max": 2,
+        "median": 2,
+        "min": 2
+      },
+      "resolve_ns": {
+        "max": 753700,
+        "median": 655900,
+        "min": 594200
+      },
+      "reused": {
+        "max": 0,
+        "median": 0,
+        "min": 0
+      },
+      "rows": {
+        "max": 9533,
+        "median": 9533,
+        "min": 9533
+      },
+      "total_ns": {
+        "max": 251613505,
+        "median": 218281999,
+        "min": 196485504
+      }
+    }
+  }
+}

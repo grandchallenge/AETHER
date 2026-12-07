@@ -10,6 +10,8 @@ First matched exact-evidence binding comparison [EB01](../experiments/gcl-flagsh
 
 [KR01](../experiments/gcl-flagship/knowledge-reuse/README.md) verifies retained recursive obligation reachability and explanations on six protected HC-001 cuts, but does not establish a cost advantage over direct retained lookup. Native graph caching remains a strong comparator; the next focus is profiling closure/materialization and shared semantic reuse.
 
+[KR02](../experiments/gcl-flagship/incremental-knowledge/README.md) passes the internal demand-scoped optimization gate (52.5% reduction against full native computation), retains valid witnesses under withdrawal and restoration, but remains 24.0% costlier than direct retained lookup. No operational adoption claim.
+
 Fresh 2026-10-20 cargo-audit found nine inherited vulnerabilities after the Go
 license repair. The successor pins quinn-proto 0.11.18, rustls 0.23.46 and its
 rustls-webpki dependency without changing API major versions. The local
