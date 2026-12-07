@@ -51,3 +51,7 @@ The probe creates an isolated loopback process, temporary SQLite storage and eph
 ## Demand-scoped reasoning reuse (KR02)
 
 [KR02](incremental-knowledge/README.md) verifies native demand-root reuse across six protected HC-001 cuts and five counterfactual cuts with alternate routes, withdrawals, restorations and unknown status. All 11,570 output rows agree across three modes; demand scope reduces paired full-local cost by 52.5% versus full native, but is 24.0% more costly than direct retained computation. No architectural adoption gate passes. Next test materially distinct rule families and cross-source semantic joins with visibility and exact provenance boundaries.
+
+## Federated reasoning (FR01)
+
+[FR01](federated-reasoning/README.md) combines actual proof, publication and exact-head CI data with native scoped recursive joins. All 15,350 rows agree across three modes; public/omitted control and witness sufficiency pass. Combined native evaluation reduces local cost 6.7% versus separate native, but remains 175.9% costlier than direct shared computation; neither cost gate passes. Next test real reasoning-contract acquisition and maintenance costs rather than another small query benchmark.
