@@ -1,0 +1,197 @@
+[
+  {
+    "id": 1,
+    "role": "NEED",
+    "capability": "stale-version-test",
+    "kind": "method",
+    "known_link": false,
+    "projection_note": "Adversarial queue/reload race fixture design only; real source tests still required.",
+    "source": {
+      "html_url": "https://github.com/grandchallenge/AETHER/issues/140",
+      "number": 140,
+      "title": "E3B source-current-control witness — revocation, reload and replay contract (non-operative)",
+      "state": "open",
+      "updated_at": "2026-10-09T11:27:13Z",
+      "body": "## Bounded successor to #136 (NOT activation)\n\n**STATE:** READY_FOR_AUTHENTICATED_SOURCE_RECONNAISSANCE; no worker claim/lease or operative implementation approval implied.\n**PROTECTED START:** `3b66cfc9125ee84cca1c2c998f1849299b5b04e0` (verify current main on pickup).\n**Basis:** protected #136 implementation PR #138, readback PR #139 and [receipt](https://github.com/grandchallenge/AETHER/blob/3b66cfc9125ee84cca1c2c998f1849299b5b04e0/handoffs/AETHER-FABRIC/E3B_SOURCE_BOUND_ADMISSION_001_RECEIPT.md). Parent #110; practical acceptance #133; C3 interpretation #130.\n\n**Problem:** The now protected AETHER-owned run_document observation is accurate after successful source semantic work, but has no reliable per-request auth/config/control revision (`source_revision=None`) and no *fresh governed current control-state witness*. A historical readback must not be replayed into a new FABRIC mechanical attempt. Late token revocation, supersession/expiry, auth reload while queued, worker cancellation and attempt deduplication are not proved.\n\n**Work, no operator approval needed for these non-reserved analysis stages:**\n1. Read `AGENTS.md`, C0 contract, ADR 0025 and protected receipt; examine `HttpAuth` token revocation, `reload_auth_from_config`, namespace/rate and global worker semaphores, `execute` and `run_document`, C1 `OperationAdmissionInput`, and control registry. Bind all results to exact protected main.\n2. Specify a **narrow typed AETHER-owned** current-source-control witness / generation interface with explicit lifetime, atomic freshness and same-request identity, including revoked/superseded/expired/config-reload outcomes, queue cancellation before start vs completed work after start, attempt identity and concurrency lock ordering. No invented revision, magic serialized flag, C2 shadow or FABRIC authority.\n3. Add non-operative adversarial fixture(s) for stale/tampered payload/policy, cross-principal/namespace/request, revocation/supersession/expiry, reload races, queue wait, cancellation, replay and loss. Reference path continues to execute unchanged.\n4. Produce an exact-source authority-classification ADR, Article IX/XI disposition and audit of what would constitute an operative mechanical permit; if reserved Article IX/XI changes are needed, stop at the protected contract/hostile proof boundary and prepare separate authority packet. Do NOT alter production semantics.\n5. Apply real CI, protected Formalist/Adversary/Referee logical passes, permitted protected admission/readback and an honest RESULT/1 return with blocker boundaries.\n\n**Strict prohibitions:** No live_fabric, E3B-A activation, new resource class, magic `source_operation_admitted: true`, C2-derived issuer, Article IX/XI bypass, or closure of #130/#133. The existing protected historical source observer cannot itself issue a dispatch permit. Denials and missing trustworthy revision always fail closed on *claims*, never block ordinary reference execution. Separate C3 #130 decision is not inferred here.\n\n**Failure return:** PARTIAL/BLOCKED with exact source, tested subset, genuine missing authority or replay guarantee, next permitted action; never imply production cutover.",
+      "merged_at": null,
+      "merge_commit_sha": null
+    },
+    "source_sha256": "633241b8b934bb71df54de660912a3bdd0605ba321fb1f961f808f249575b1d1"
+  },
+  {
+    "id": 2,
+    "role": "NEED",
+    "capability": "source-owner-revision",
+    "kind": "implementation",
+    "known_link": false,
+    "projection_note": "Actual source-owned revision API, not simulated state.",
+    "source": {
+      "html_url": "https://github.com/grandchallenge/AETHER/issues/148",
+      "number": 148,
+      "title": "E3B C4-prep — genuine source-owner revision APIs and atomic-start lock graph (default-OFF)",
+      "state": "open",
+      "updated_at": "2026-11-24T11:09:58Z",
+      "body": "## Successor to #146 — actual-source authority, not activation\n\n**STATE:** READY_FOR_AUTHENTICATED_AGENT_PICKUP; no operative authority or worker lease. **PROTECTED_START:** `a2a4465538abb69c74e50ac3d20ebbbee1eb3529` (reverify on pickup). Predecessor #146 / PR #147; governing [ADR 0029](https://github.com/grandchallenge/AETHER/blob/a2a4465538abb69c74e50ac3d20ebbbee1eb3529/docs/ADR/0029-e3b-source-owner-lock-order.md). Parent #110; #130 C3 and #133 practical acceptance remain open.\n\n**Problem:** The test-only source-owner prototype uses REAL C1 registry operations, but **simulated** auth, effective-policy, namespace and process-incarnation revisions. Production HttpAuth, policy/namespace and the executor are not atomically owned with C1; a historical read-only witness cannot authorize a mechanical start.\n\n**Bounded permitted next work:**\n1. Read AGENTS.md and exact source at new main; design typed, genuinely source-owned version/revocation interfaces for current token/scope/principal, effective policy/namespace state and process incarnation. Document whether these revisions exist or require an Article IX/XI semantic API change. No fabricated epochs.\n2. Define a lock-order/actor migration proving that existing `status -> auth` config reload, actual namespace/policy mutation, C1 revoke/supersede/expire, and executor start cannot cross or deadlock; include no-await/no-semantic-work-under-lock invariant.\n3. Implement **only approved non-operative probes/fixtures**, using real AETHER auth reload, real C1 registry transitions and real worker semaphores wherever available. Run deterministic barriers at admission, queue, worker acquired and hypothetical start. Distinguish true source tests from model-only results; fail closed on missing APIs and poisoned sources.\n4. Specify nonreplayable issuer-bound RouteRealized attempt identity and process-crash/restart policy (authenticated durable ledger or deny-all old attempts), trusted expiry/clock rollback, cancellation/finish and no duplicative semantic attempt. Do not connect a mere preview receipt to FABRIC.\n5. Publish exact-head evidence, three logical review passes, Rust/GCL/Supply Chain/GH-OS checks; admit only non-operative changes through ordinary protected controls. Any operative source owner/route start requires a **separate exact-delta Article IX/X/XI classification and reserved approval where applicable**, plus eventual E3B-A.\n\n**Invariant:** default ReferenceOnly and one aether-local-blocking-pool only; no second resource, no excluded mutations, no C2 shadow permission, no semantics or journal changes, no 409-as-positive from #130. #133 practical acceptance and E3B-A still unapproved.\n\n**Return:** GCL-CONTRIBUTION-RESULT/1 with source/head/run/PR readback, actual-source vs modeled properties, missing atomicity, and next reserved boundary. Routine tests/contract work do not require new human gates.",
+      "merged_at": null,
+      "merge_commit_sha": null
+    },
+    "source_sha256": "0391c3704b055b3ac3d19aae296ae22cff148a882eda73047be3bdde178b3d84"
+  },
+  {
+    "id": 3,
+    "role": "NEED",
+    "capability": "intellect-append-contract",
+    "kind": "implementation",
+    "known_link": false,
+    "projection_note": "Repair real native adapter wire schema and receipt.",
+    "source": {
+      "html_url": "https://github.com/grandchallenge/INTELLECT/issues/143",
+      "number": 143,
+      "title": "GCL flagship: repair real AETHER HTTP adapter schema and receipt contract",
+      "state": "open",
+      "updated_at": "2026-12-05T13:01:52Z",
+      "body": "Refs grandchallenge/AETHER#176. Exact protected INTELLECT 0a8fef7455382585bd6ba20e25e1e5771aca8c2b and AETHER 1415d5f4a326011dea4fd219bc873a456dc122eb; actual isolated loopback append failed HTTP 400 append_validation_failed: adapter provenance uses intellect-v0, registered schema intellect_v0; readback 0 journal datoms. Capture f8b4bcf437f2433da6b5416a192f3d43. Source inspection also shows current AETHER receipt uses committed_cut.entry_count, prefix_digest, last_element, idempotent_replay; prior fake fixture used integer cut and replayed. Bounded repair: bind active schema_ref.version, decode actual exact receipt (preserve immutable cut identity and compatibility count), honor idempotent replay, reject malformed/foreign receipts, preserve policy and authority. Verify realistic wire tests plus repeat actual AETHER service with contemporaneous public HC-001 observation, restart and proof replay. No constitutional, production deployment, workflow/protection, credential or permission change.",
+      "merged_at": null,
+      "merge_commit_sha": null
+    },
+    "source_sha256": "b5bdc6ac200d48119e645a663d9fdef28be04465630d802be6112442f7a700b4"
+  },
+  {
+    "id": 4,
+    "role": "NEED",
+    "capability": "openspiel-challenge-cli",
+    "kind": "implementation",
+    "known_link": false,
+    "projection_note": "Runnable pinned OpenSpiel challenge interface; not complete WP06.",
+    "source": {
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4166",
+      "number": 4166,
+      "title": "DUG-WP06 — competitive engine and live challenge evaluation",
+      "state": "open",
+      "updated_at": "2026-12-08T10:09:09Z",
+      "body": "Steward authorization 2026-12-07: establish runnable competitive engine now, in parallel with WP05. Council #129 mandates OpenSpiel/Hanabi update-equivalence replication and PGLib competitive evaluation. Start with pinned OpenSpiel real game, independently acting player policies, sealed challenge seeds, matched action/query budget, competitive/cooperative metrics, explicit baselines and reproducible scoreboard, executable challenge interface. No public service activation, ongoing monitoring, or claim of full Hanabi replication before evidence. Reuse existing infrastructure; distinguish local runnable engine from continuously hosted competition.",
+      "merged_at": null,
+      "merge_commit_sha": null
+    },
+    "source_sha256": "553d6757f8f7af3cb774de2fc6e634220fe506295df28ebecbb9d21194673fd8"
+  },
+  {
+    "id": 5,
+    "role": "NEED",
+    "capability": "inflight-rollback",
+    "kind": "operational-evidence",
+    "known_link": false,
+    "projection_note": "Real in-flight rollback evidence, not laboratory routing.",
+    "source": {
+      "html_url": "https://github.com/grandchallenge/AETHER/issues/133",
+      "number": 133,
+      "title": "E3B practical-workload and reversible-control acceptance experiment",
+      "state": "open",
+      "updated_at": "2026-10-12T06:44:13Z",
+      "body": "## Objective\nAnswer the practical question, not merely pass formal tests: **Can FABRIC direct a representative authorized AETHER workload, deliver a measured benefit over the AETHER reference route, and return control safely?**\n\n### Evidence already established\n[Non-production lab experiment PR #132](https://github.com/grandchallenge/AETHER/pull/132) exercised genuine authenticated `GET /v1/history` requests against two isolated in-process AETHER routers. The protected F1B selector chose the less congested *modelled* local pool and the pure realization verifier rejected a late revocation and resource loss; a newly authenticated request on original router succeeded. An artificially injected 65 ms wait produced median 78.8356 ms reference vs 7.5346 ms candidate. **These are laboratory metrics, not live benefit, production cutover, or in-flight rollback.** Exact code/receipt heads are in #132.\n\n### Deferred genuine acceptance (NOT a launch order)\n1. Close the substantive C3 first-lane classification question in #130 without treating the legacy 409 denial as a successful FABRIC request; reconcile #127 evidence as appropriate.\n2. Implement/test a source-bound AETHER admission and fresh realization mechanism in a governed *default-OFF* non-production execution environment, without using the C2 shadow issuer as production authority.\n3. Execute a representative **nontrivial** real AETHER read/evaluation workload (not just empty history), with immutable input and response digests and repeated baseline/candidate trials.\n4. Observe actual resource queue depths/capacity, rather than introducing a fixed artificial queue wait. Record p50/p95/p99 latency, throughput, failures and selector overhead. Do not assume an advantage.\n5. Withdraw permission and selected-resource availability between placement and realization; require no unauthorized execution. Exercise rollback *while work is in flight* and specify which attempts finish, fail, or retry; preserve exact attempt/result identities.\n6. Recheck unmodified semantics, isolation, replay/idempotence, audit/provenance, default-OFF behavior and explicit zero unintended live side effects. Make results replayable and independently reviewed against exact source/runs.\n7. Distinguish a successful non-production canary from the entirely separate **E3B-A reserved production activation**, which requires its explicit authority and cannot be fabricated or inferred.\n\n### State and prohibition\n**PLANNED / BLOCKED BY GOVERNANCE AND EVIDENCE — not running, not approved for C4 or E3B-A.**\nNo live FABRIC routing, operative permits, unapproved dispatcher hook or authority widening. Do not characterize #132's laboratory router choice as production routing or its simulated delay as measured real-world efficiency.\n\nParent #110; controlling C3 #127/#130.",
+      "merged_at": null,
+      "merge_commit_sha": null
+    },
+    "source_sha256": "6850b133399c6478b1e224a1516494a930c2080272dfedc86a53168e9f0263a9"
+  },
+  {
+    "id": 101,
+    "role": "OFFER",
+    "capability": "stale-version-test",
+    "kind": "method",
+    "known_link": false,
+    "projection_note": "Frozen four-agent versioned async stale proposal method; only test-design transfer, not auth or lock proof.",
+    "source": {
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/pull/4117",
+      "number": 4117,
+      "title": "DUG-WP04: frozen nonlinear composition cohort and negative economic result",
+      "state": "open",
+      "updated_at": "2026-12-07T05:53:22Z",
+      "body": "Execution #4115, Council #129. Protocol and executable frozen before first run at 7701cea8c471203c4939367a1592ae55dd7fa356. 72 trajectories, four agents, nonlinear objective, independent hard constraints, asynchronous proposal delivery with serialized commits, stale versions. DUG mean improvement .94139 vs central .95449 and sequential .92260; higher modeled payload than both. Observation-only audit confirms local-only stalled, geometry selected zero groups, hard constraint envelope bottleneck; all 7486 evaluated >=3-agent groups had nonzero higher remainder and no observed bound violations. Original source unchanged, both full report replays byte-identical at candidate head, math source gate PASS. No certification, economic win, operational safety or WP04 closure claimed. Next bounded research target signed grouped feasibility and state dissemination.",
+      "merged_at": null,
+      "merge_commit_sha": "f9a606e979db8d11aec9761a2090a87247e13a06",
+      "head_sha": "1354c0282623417d8be12f0f3ce8fb02b3669e05"
+    },
+    "source_sha256": "9e40cf1a4d23d0261065a83f0decbd231bd9fd9946b9ed3180ea2a4d2846969e"
+  },
+  {
+    "id": 102,
+    "role": "OFFER",
+    "capability": "intellect-append-contract",
+    "kind": "implementation",
+    "known_link": true,
+    "projection_note": "Explicitly fixes #143; candidate, not protected integration.",
+    "source": {
+      "html_url": "https://github.com/grandchallenge/INTELLECT/pull/144",
+      "number": 144,
+      "title": "Repair native AETHER append contract for GCL reference-user integration",
+      "state": "open",
+      "updated_at": "2026-12-05T13:02:07Z",
+      "body": "Fixes #143. Real loopback baseline rejected hard-coded schema provenance (HTTP 400, zero committed datoms). Bind returned schema version, validate native structured cut and counts, preserve immutable prefix identity, decode native idempotent replay. No production deployment or authority change. Exact candidate cc10041a105a8d37db315bff154e863e49564977: 498 local tests passed; actual isolated protected AETHER 1415d5f4a326011dea4fd219bc873a456dc122eb accepted 3 real public HC-001 observations / 24 datoms, replayed idempotently, recovered 3 original proof handles after restart. GCL AETHER #176. Existing native reviewer and CI gates remain binding.",
+      "merged_at": null,
+      "merge_commit_sha": "b8d8e5e6839ea217648113e7667d5f3366c0dd9d",
+      "head_sha": "cc10041a105a8d37db315bff154e863e49564977"
+    },
+    "source_sha256": "a8a41abf95e1b29526b3147f37ecc5aba7c6099ce8ecefc97631b00a3ab80ce2"
+  },
+  {
+    "id": 103,
+    "role": "OFFER",
+    "capability": "openspiel-challenge-cli",
+    "kind": "implementation",
+    "known_link": true,
+    "projection_note": "Explicitly addresses #4166, runnable candidate, no deployment.",
+    "source": {
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/pull/4167",
+      "number": 4167,
+      "title": "DUG WP05/WP06: intrinsic update contracts and executable Arena 001",
+      "state": "open",
+      "updated_at": "2026-12-08T10:07:38Z",
+      "body": "Execution dockets #4165 and #4166. Steward-authorized frozen launch: OpenSpiel Hanabi and Kuhn, matched episode-level learner comparison, 480 training and 11,760 evaluation episodes, full compressed evidence, clean challenge CLI and seed-sharded replay. Negative first geometry result retained. No decision-time replication, live deployment, independent certification or PGLib result claimed. Frozen source 0ab4ce5b7cc342b1633eb07369320be43ab71b15; evidence head 4e9138a6849fad6e86b14ceabd999055a550d78c. Local verification and byte readback passed; protected admission remains required.",
+      "merged_at": null,
+      "merge_commit_sha": "787d010f36315489f1e61537247c9517a19c8949",
+      "head_sha": "babb037f8842ce62d3b3fd42944a366de70dff93"
+    },
+    "source_sha256": "a85392c88dbb2afa15864920e0007f9954ca4525173e991a8d57268fcc1d925b"
+  },
+  {
+    "id": 104,
+    "role": "OFFER",
+    "capability": "active-witness-invalidation",
+    "kind": "method",
+    "known_link": false,
+    "projection_note": "KR02 exact-cut witness invalidation; not source-owned atomic control.",
+    "source": {
+      "html_url": "https://github.com/grandchallenge/AETHER/pull/182",
+      "number": 182,
+      "title": "FII KR02: demand-scoped provenance reuse with withdrawals and alternative paths (#176)",
+      "state": "closed",
+      "updated_at": "2026-12-07T06:18:30Z",
+      "body": "Refs #176, ADR 0035. Frozen at f86e0c6 before execution. Six real protected HC-001 cuts plus five hypothetical cuts. 1320 queries per arm, 21 rotated triples, 11570 identical rows, 8930 positive answers, exact active witnesses including removal and restored identities. Demand/full paired ratio 0.474605, demand/direct 1.239883. 9533 -> 992 native materialized rows; 19/73 known root-cut pairs reused. Internal optimization gate passes; architectural cost signal fails. No core, CI, production or authority changes. Local exact replay, fmt, clippy and targeted tests pass.",
+      "merged_at": "2026-12-07T06:18:28Z",
+      "merge_commit_sha": "0c9c4266fd5248eae95441b922965cfe2aae237a",
+      "head_sha": "1c2474709514b880f65020909234e785b4c70e62"
+    },
+    "source_sha256": "21c8299123727a94beb13ab0b4db38f08e3c5edf27b8ba78f2c14ba91340f20f"
+  },
+  {
+    "id": 105,
+    "role": "OFFER",
+    "capability": "inflight-rollback",
+    "kind": "laboratory-evidence",
+    "known_link": false,
+    "projection_note": "Isolated lab router choice; NOT real in-flight rollback.",
+    "source": {
+      "html_url": "https://github.com/grandchallenge/AETHER/pull/132",
+      "number": 132,
+      "title": "Non-production FABRIC workload-choice, rejection, and fallback canary",
+      "state": "closed",
+      "updated_at": "2026-10-09T07:26:00Z",
+      "body": "## Scope\nThis is a disposable **non-production** workload canary. It adds an ignored, explicitly opt-in integration test using two independent in-memory AETHER HTTP routers. The test calls the real C1 shadow issuer, protected F1B resource selector, and fresh realization validator, then the test harness (not production routing) chooses which authenticated real AETHER HTTP router receives a fresh `GET /v1/history`.\n\nNo production FABRIC cutover, authority widening, new routing mode, production permit, dispatch, journal mutation, or activation disposition is introduced.\n\n## Exact execution and measured results\nProtected predecessor: `460892c0c956da87c747b1ef84a2bdf682de85ff`.\nCode/test commit: `64466d0e1cd2647aa4161ffd66b5efa2bf0a72f9`.\nReceipt-bearing candidate: `023257622b12da53ff57619eb25d6bfc4fec66a9`.\nReproducible create-new receipt: `experiments/aether-fabric-nonproduction/receipt-002.json`; record embeds code HEAD, test-source SHA-256, and explicit no-production-claim fields.\n\nSix original-route requests were measured at median **78.8356 ms** under a deliberately injected **65 ms queue wait**. Six candidate-route requests were measured at median **7.5346 ms**. This advantage is entirely a controlled *queue-delay model*, not a claim about real operational throughput or production acceleration.\n\nAll responses matched. A revoked authority witness and a lost selected resource independently prevented candidate realization. Fresh-request return to the original AETHER router passed. Unauthenticated real HTTP was denied. No claim about in-flight recovery.\n\nThe isolated opt-in test passed **1/1**, existing `aether_http` library suite passed **60/60**, formatter passed, targeted Clippy with warnings denied passed. Tests are ignored by default.\n\n## Remaining boundaries\n- The test harness supplies `source_operation_admitted: true` as an explicit **laboratory assumption**, not a real production authorization. C1 `for_c2_shadow` does *not* authorize live dispatch.\n- Routers are two in-process test instances; not production multi-resource or multi-machine capability.\n- It does not test real queue depth measurement or in-flight rollback.\n- C3 issue #130 remains unadjudicated, C4 cannot be declared ready, and E3B-A stays reserved/unapproved.\n- Successful PR merge would protect the **test and evidence only**, not enable or certify live FABRIC routing.\n\n## Review guidance\nVerify exact code/receipt binding, the difference between test-harness routing and AETHER production control, no false production performance claim, no mutation of C0/C1 authority, and absence of hidden live activation.",
+      "merged_at": "2026-10-09T07:25:58Z",
+      "merge_commit_sha": "169b5d1475b22a835996d478f1967a0c5a10cfd1",
+      "head_sha": "023257622b12da53ff57619eb25d6bfc4fec66a9"
+    },
+    "source_sha256": "e5862a46c384d5e8d5e135c682cfec581e6d340a6a41edc519a17e42603fa8ac"
+  }
+]
