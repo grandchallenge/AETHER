@@ -1,0 +1,17 @@
+actual	rendezvous_candidate	1	101	11,12,13,14,1011,1012,1013,1014
+actual	rendezvous_candidate	3	102	31,32,33,34,1021,1022,1023,1024
+actual	rendezvous_candidate	4	103	41,42,43,44,1031,1032,1033,1034
+withdraw	rendezvous_candidate	3	102	31,32,33,34,1021,1022,1023,1024
+withdraw	rendezvous_candidate	4	103	41,42,43,44,1031,1032,1033,1034
+restricted-public	rendezvous_candidate	3	102	31,32,33,34,1021,1022,1023,1024
+restricted-public	rendezvous_candidate	4	103	41,42,43,44,1031,1032,1033,1034
+physical-omission	rendezvous_candidate	3	102	31,32,33,34,1021,1022,1023,1024
+physical-omission	rendezvous_candidate	4	103	41,42,43,44,1031,1032,1033,1034
+restricted-permitted	rendezvous_candidate	1	101	11,12,13,14,1011,1012,1013,1014
+restricted-permitted	rendezvous_candidate	3	102	31,32,33,34,1021,1022,1023,1024
+restricted-permitted	rendezvous_candidate	4	103	41,42,43,44,1031,1032,1033,1034
+restored	rendezvous_candidate	1	101	11,12,13,14,1011,1012,1013,1014
+restored	rendezvous_candidate	3	102	31,32,33,34,1021,1022,1023,1024
+restored	rendezvous_candidate	4	103	41,42,43,44,1031,1032,1033,1034
+PASS: 6 scenarios, 15 candidate rows, exact visible witnesses, matched direct equality
+sha256: a4b4ae258a13bf6ba021ac62b3074745529b5708afa6da854d4d17de960d5ed0

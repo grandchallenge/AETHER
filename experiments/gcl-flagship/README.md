@@ -55,3 +55,7 @@ The probe creates an isolated loopback process, temporary SQLite storage and eph
 ## Federated reasoning (FR01)
 
 [FR01](federated-reasoning/README.md) combines actual proof, publication and exact-head CI data with native scoped recursive joins. All 15,350 rows agree across three modes; public/omitted control and witness sufficiency pass. Combined native evaluation reduces local cost 6.7% versus separate native, but remains 175.9% costlier than direct shared computation; neither cost gate passes. Next test real reasoning-contract acquisition and maintenance costs rather than another small query benchmark.
+
+## Semantic rendezvous (SR01)
+
+[SR01](semantic-rendezvous/README.md) freezes five actual open GCL requests and five candidate findings, projected manually into role/capability/kind/availability facts. Native AETHER and direct indexed matching agree on 15 candidate rows and exact visible support across six cases. Actual projection contains two known links, one unadjudicated methodological lead (DUG async stale-version fixtures for AETHER #140), and two unmatched needs. No novel productive collaboration or cost advantage demonstrated. Next: independent agent publication and matched lifecycle evaluation, not another curated join or operative writer.
