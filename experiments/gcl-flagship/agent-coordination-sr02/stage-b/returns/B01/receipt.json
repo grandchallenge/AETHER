@@ -1,0 +1,36 @@
+{
+  "session": "B01",
+  "need": "N4",
+  "arm": "direct",
+  "started_utc": "2026-12-09T08:32:22.938813+00:00",
+  "elapsed_s": 80.412,
+  "exit": 0,
+  "thread_ids": [
+    "01a259ee-ac77-7223-a099-b15409ad6672"
+  ],
+  "usage": [
+    {
+      "input_tokens": 97577,
+      "cached_input_tokens": 76928,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 3963,
+      "reasoning_output_tokens": 1663
+    }
+  ],
+  "total_tokens": 101540,
+  "valid_return": true,
+  "reported_status": "partial",
+  "artifact_kind": "python",
+  "eligible_budget": false,
+  "prompt_sha256": "5c1f9505a952014f04e61a0e43a34b3acfc5fc595a5e9117580816c562dddad7",
+  "return_sha256": "4080a7725ecb23b9e36675a65297f3f607d383b0958434d3aed9d8e340551710",
+  "events_sha256": "9b6e3456f4bf48a045ed343b81f2f058e8e9ed93d566224e03cdc5ba84acf297",
+  "tools": [
+    "command_execution",
+    "command_execution",
+    "command_execution"
+  ],
+  "errors": [],
+  "connector_timeout_s": 110,
+  "timeout_is_infrastructure_deficit": false
+}
