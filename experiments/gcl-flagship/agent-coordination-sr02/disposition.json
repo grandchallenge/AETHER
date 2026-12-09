@@ -1,0 +1,9 @@
+{
+  "status": "AUTHENTICATION_HELD",
+  "attempted": 8,
+  "valid_contracts": 0,
+  "successful_inference": 0,
+  "distinct_threads": 8,
+  "cause": "workspace routing discovery unauthorized (401); stored Codex ChatGPT credential refresh failed",
+  "next": "Reauthenticate existing WSL Codex runner; verify a harmless fresh session; repeat frozen Stage A with new attempt IDs only after legitimate remediation. Revalidate changed source before launch, retain original packets and failures. No Stage B/C or scientific outcome."
+}

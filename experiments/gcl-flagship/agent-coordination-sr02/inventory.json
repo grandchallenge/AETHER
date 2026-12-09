@@ -1,0 +1,104 @@
+{
+  "protocol": "AETHER#188",
+  "registration_cut": "2026-12-08T11:29:50Z",
+  "capture_utc": "2026-12-09T01:26:51.811961+00:00",
+  "selection": "First distinct substantive research/engineering programme merges after registration: QTR #423, SCC #1529, RH #722, RCT #59. Skip same-programme duplicate, catalogue synchronization and pedagogy-only returns. No offer selected by matching outcome. Need source anchors fixed by issue #188. Native open status not lease/authority.",
+  "workers": [
+    {
+      "slot": "N1",
+      "role": "NEED",
+      "repo": "AETHER",
+      "number": 140,
+      "head": "1a07981188dd923da7471422f4a0a06cfeb48b06",
+      "eligible": true,
+      "source_url": "https://github.com/grandchallenge/AETHER/issues/140",
+      "source_sha256": "c4c08442e65549aad6c4f40c35c417f1896b6c3ed127a27f1c2320a0a4e60cee",
+      "packet_sha256": "1af44b8f95180aac67f2826a729f19b121e5b6195bef5c29ec8b2a586516e543",
+      "merge_sha": null
+    },
+    {
+      "slot": "N2",
+      "role": "NEED",
+      "repo": "MATHSOLVE",
+      "number": 59,
+      "head": "bba249212312bd952b2d178ad9c67ed97b2c0f5e",
+      "eligible": true,
+      "source_url": "https://github.com/grandchallenge/MATHSOLVE/issues/59",
+      "source_sha256": "4796bf720efebb4cbfe1fb5672615f1df96c8a00460327874ae401e61ab4a084",
+      "packet_sha256": "da2715c6c3972c7c8515a0ac6f69123349f1607dda09660a9fc249ac6d98afc6",
+      "merge_sha": null
+    },
+    {
+      "slot": "N3",
+      "role": "NEED",
+      "repo": "MATHSOLVE",
+      "number": 1396,
+      "head": "bba249212312bd952b2d178ad9c67ed97b2c0f5e",
+      "eligible": true,
+      "source_url": "https://github.com/grandchallenge/MATHSOLVE/issues/1396",
+      "source_sha256": "145beb77b53858729df792dbdb824e1cd3c7a4bed38038e8a11ac3fc84b46c00",
+      "packet_sha256": "35c3d40b6cc5fdd9ebca71a7da384358c30e0c0167bf6a25bd583bd7265e53d0",
+      "merge_sha": null
+    },
+    {
+      "slot": "N4",
+      "role": "NEED",
+      "repo": "MATH-PROGRAMME",
+      "number": 4115,
+      "head": "8b5310c07e7ffae1f77cf2a06f2336a75b5524ef",
+      "eligible": true,
+      "source_url": "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4115",
+      "source_sha256": "e8cf51a7d31663543f9f7dace331f647cb1eed717f2d15a70556c0ecaf837ca6",
+      "packet_sha256": "d3cf1fc0d23957b4ea0632a334b5edfd546c5e6099f796f56e71e6b27339057f",
+      "merge_sha": null
+    },
+    {
+      "slot": "O1",
+      "role": "OFFER",
+      "repo": "QUANTUM-TECHNOLOGIES",
+      "number": 423,
+      "head": "079a63635dc7a149c3c9355f5d8222d403f259fb",
+      "eligible": true,
+      "source_url": "https://github.com/grandchallenge/QUANTUM-TECHNOLOGIES/pull/423",
+      "source_sha256": "5b10272db9750c5369c276dc26a6c64e79d0dd06d57121324dc2029dfb7325a0",
+      "packet_sha256": "9607c6cdad0614999e2a9850350c71bfc83e9bb3622a732f8a5413bef989ad21",
+      "merge_sha": "905487de779beec37391d15e4c16248d15fef019"
+    },
+    {
+      "slot": "O2",
+      "role": "OFFER",
+      "repo": "MATHSOLVE",
+      "number": 1529,
+      "head": "bba249212312bd952b2d178ad9c67ed97b2c0f5e",
+      "eligible": true,
+      "source_url": "https://github.com/grandchallenge/MATHSOLVE/pull/1529",
+      "source_sha256": "6d0a5bad3020a25122d21e4b6176ede2222bc051ddf0466a67c098150dd5f80a",
+      "packet_sha256": "02f8a39ec1a1cff82f44c013929e3bed6b6c3539b69327e5b923adbdf4fd6c43",
+      "merge_sha": "021e606708b2978aa4f04fb6d7e898de4c0093de"
+    },
+    {
+      "slot": "O3",
+      "role": "OFFER",
+      "repo": "MATHFORGE",
+      "number": 722,
+      "head": "59147f5bdf10ac2186fe5f8c8ae23d8af8addd7e",
+      "eligible": true,
+      "source_url": "https://github.com/grandchallenge/MATHFORGE/pull/722",
+      "source_sha256": "302cdb10398b062f7edca52e19ff17d08e9de96afa94bfd17eb56df88520a229",
+      "packet_sha256": "c2149fdb7f9afb6f88f231292e4b56cd058bbde27907c1f2a68e7860fc7ed1e1",
+      "merge_sha": "6f416b6bd0e9559b54d12fc60fc828aed4e5349a"
+    },
+    {
+      "slot": "O4",
+      "role": "OFFER",
+      "repo": "MODULUS",
+      "number": 59,
+      "head": "f168c5e0605af068e063a3e99959ceaa117fc645",
+      "eligible": true,
+      "source_url": "https://github.com/grandchallenge/MODULUS/pull/59",
+      "source_sha256": "e32b1a53b2a5b79d8748236661b380bcbb66efe94ad2c8caf2420eeb1e85ded8",
+      "packet_sha256": "021e5bea7b40f54d7a96282a49db811b3f874b5462c6e678f2421676426768df",
+      "merge_sha": "808ceed91d75d9cb12ad9328fed91ea2d5362fbc"
+    }
+  ]
+}

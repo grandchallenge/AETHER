@@ -1,0 +1,55 @@
+{
+  "slot": "N4",
+  "role": "NEED",
+  "repository": "grandchallenge/MATH-PROGRAMME",
+  "protected_main_at_capture": "8b5310c07e7ffae1f77cf2a06f2336a75b5524ef",
+  "eligible_by_native_state": true,
+  "source": {
+    "number": 4115,
+    "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4115",
+    "title": "DUG-WP04 — versioned nonlinear multi-agent composition: frozen first cohort",
+    "body": "Steward authorizes next phase. WP01 #3991 merged; WP03 #3994 candidate, not protected admission. Freeze protocol and executable before first result. Four agents on pinned IEEE 118/300 PGLib linear sensitivities; nonlinear log-cosh objective, independent local box and aggregate flow-envelope constraints, delayed proposals, version checks and serialized atomic commits. Compare local-only, local+fixed geometry+exact fallback, sequential exact stale-proposal revalidation, centralized exact best subset of arriving proposals; same exogenous schedule, independent policy trajectories, three fresh seeds, include snapshot, signatures, raw actions, commit, reference setup, query and computation costs separately. No AC/safety/operational claim. Report higher-order residual, objective trajectories, constraint violations, stale drops, missed opportunities and negative results. No tuning of frozen cohort after inspection. Parent Council #129.",
+    "state": "open",
+    "updated_at": "2026-12-07T05:54:03Z",
+    "comments": [
+      {
+        "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4115#issuecomment-7457229392",
+        "created_at": "2026-12-06T12:15:47Z",
+        "body": "Pre-execution freeze: [protocol](https://github.com/grandchallenge/MATH-PROGRAMME/blob/7701cea8c471203c4939367a1592ae55dd7fa356/research/dug/WP04_PROTOCOL.md), [executable](https://github.com/grandchallenge/MATH-PROGRAMME/blob/7701cea8c471203c4939367a1592ae55dd7fa356/research/dug/wp04_cohort.py). Source SHA-256 2768f8e5837d18b576265a7545308068af2fe50c1a0b0649a0eee79b340e3ed6; math source gate and syntax check passed. No cohort output examined yet."
+      },
+      {
+        "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4115#issuecomment-7457297650",
+        "created_at": "2026-12-06T12:21:02Z",
+        "body": "WP04 cohort 1 executed, protocol frozen before run [7701cea](https://github.com/grandchallenge/MATH-PROGRAMME/commit/7701cea8c471203c4939367a1592ae55dd7fa356). [Results](https://github.com/grandchallenge/MATH-PROGRAMME/blob/caff2a8b076d1db19b06ee7d4727f35b2d259b16/research/dug/WP04_COHORT1_RESULT.md), [full evidence](https://github.com/grandchallenge/MATH-PROGRAMME/blob/caff2a8b076d1db19b06ee7d4727f35b2d259b16/research/dug/evidence/wp04_result.json.gz), [audit](https://github.com/grandchallenge/MATH-PROGRAMME/blob/caff2a8b076d1db19b06ee7d4727f35b2d259b16/research/dug/evidence/wp04_audit_summary.json). 72 trajectories, 4 agents, 3 seeds, 3 delays. DUG gain 94.14% vs central 95.45%, sequential 92.26%; modeled bytes 8.058 MB vs 7.847/7.875 MB; economic hypothesis NOT established. 0 observed invalid commits, 7486 nonzero higher-order residuals/no observed cubic bound violations. Local only stalled despite 1553 positive feasible subsets, geometry selected zero; all 457 positive geometry lower bounds blocked by sufficient envelope. Post-run diagnostic instrumentation leaves original outcomes exactly unchanged. Exact-head readback and both reports byte-identical, receipt d96f7ab683a441ccba9bb05753cc4967, math gate PASS. WP01 #3991 merged; WP00/03 remain open. Candidate caff2a8b076d1db19b06ee7d4727f35b2d259b16, PR 4117; no protected admission or certification. Next frozen cohort should prioritize signed partitioned feasibility, local singleton revalidation, no-geometry ablation, state dissemination and setup amortization; preserve negative cohort. No arbitrary concurrent writes or real operational claim."
+      },
+      {
+        "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4115#issuecomment-7459075367",
+        "created_at": "2026-12-06T14:32:06Z",
+        "body": "Cohort 2 pre-execution freeze 17aa42195b5dd931a75cf003e557234a8a78886b: [protocol](https://github.com/grandchallenge/MATH-PROGRAMME/blob/17aa42195b5dd931a75cf003e557234a8a78886b/research/dug/WP04_COHORT2_PROTOCOL.md), [executable](https://github.com/grandchallenge/MATH-PROGRAMME/blob/17aa42195b5dd931a75cf003e557234a8a78886b/research/dug/wp04_cohort2.py). Fresh seeds 601/602/603, signed partition refinement, exact current singleton revalidation, common versioned state dissemination, geometry ablation; 90 paths. Source SHA256 a106810c6e0e23fd9815d5e8cc046789bbe1c2cc02fdf9d2262493f3a835358a. No output examined before freeze."
+      },
+      {
+        "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4115#issuecomment-7459128517",
+        "created_at": "2026-12-06T14:35:55Z",
+        "body": "WP04 cohort 2 complete at candidate 86cd593ec91bb7752b926936d46492a5edb7d181. Pre-execution freeze 17aa42195b5dd931a75cf003e557234a8a78886b; [result](https://github.com/grandchallenge/MATH-PROGRAMME/blob/86cd593ec91bb7752b926936d46492a5edb7d181/research/dug/WP04_COHORT2_RESULT.md), [summary](https://github.com/grandchallenge/MATH-PROGRAMME/blob/86cd593ec91bb7752b926936d46492a5edb7d181/research/dug/evidence/wp04_cohort2_summary.json), [full evidence](https://github.com/grandchallenge/MATH-PROGRAMME/blob/86cd593ec91bb7752b926936d46492a5edb7d181/research/dug/evidence/wp04_cohort2_result.json.gz). 90 paths, fresh seeds 601/602/603, 60 ticks; no observed invalid commits or bound failures. Signed_geo 95.2783% gain, 3.699588 MB vs central 96.1617%, 3.814008 MB and sequential 94.3699%, 3.720776 MB. Frozen aggregate gate narrowly PASS (99.0813% central gain, 3.0% and .57% payload savings); no general economy claim. Singleton 95.0329%, 2.378693 MB, misses frozen gain target but stronger practical comparator; dominates signed, geometry gains only .245pp over singleton at ~55.5% more bytes. Geometry selects 77 groups; signed passes 62/69 and geo 141/151 attempted group tests. State dissemination reduces snapshot payload 77.66–83.47% across all methods; committed actions disclosed in ordered logs, not privacy preserving. Same-process bitwise sync checks. Model and current local state supplied, serialized commits, no RPC round delay/actual compute/field evidence. Exact-head replay byte-identical, frozen source unchanged, math gate PASS receipt 47d52049525143968ace177e19e33e4c. PR #4117 admission open/blocked, no certification. Next: frozen deadline/commit-service budget comparison versus best singleton, serial reoptimization and exact subset; test selective geometry only when simultaneous composition worth its cost; independent held-out benchmark and realistic state ownership/communication. No post-run tuning."
+      },
+      {
+        "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4115#issuecomment-7473148663",
+        "created_at": "2026-12-07T05:49:48Z",
+        "body": "Cohort 3 pre-execution freeze 1d7ed8b863ad01c65d6f6d29e1f81ab559205c01: [protocol](https://github.com/grandchallenge/MATH-PROGRAMME/blob/1d7ed8b863ad01c65d6f6d29e1f81ab559205c01/research/dug/WP04_COHORT3_PROTOCOL.md), [source](https://github.com/grandchallenge/MATH-PROGRAMME/blob/1d7ed8b863ad01c65d6f6d29e1f81ab559205c01/research/dug/wp04_cohort3.py). Common simulated 100-unit deadline, six policies, 324 paths, fresh seeds 701–703, pinned PGLib and UCI WDBC optimization workload, commit service and RTT sweep. No output examined before freeze."
+      },
+      {
+        "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4115#issuecomment-7473222925",
+        "created_at": "2026-12-07T05:54:03Z",
+        "body": "WP04 cohort 3 executed under a common simulated deadline. [Frozen protocol](https://github.com/grandchallenge/MATH-PROGRAMME/blob/1d7ed8b863ad01c65d6f6d29e1f81ab559205c01/research/dug/WP04_COHORT3_PROTOCOL.md); [result](https://github.com/grandchallenge/MATH-PROGRAMME/blob/1354c0282623417d8be12f0f3ce8fb02b3669e05/research/dug/WP04_COHORT3_RESULT.md); [summary](https://github.com/grandchallenge/MATH-PROGRAMME/blob/1354c0282623417d8be12f0f3ce8fb02b3669e05/research/dug/evidence/wp04_cohort3_summary.json); [full report](https://github.com/grandchallenge/MATH-PROGRAMME/blob/1354c0282623417d8be12f0f3ce8fb02b3669e05/research/dug/evidence/wp04_cohort3_result.json.gz). 324 paths, 3 datasets incl UCI WDBC constrained logistic optimization, fresh seeds 701–703, 6 policies, 18 regimes. All deadlines respected, zero observed invalid commits/bound violations. Regime wins against all serial/singleton: central 7/18, DUG-no-geo 2/18, DUG 1/18 (geometry disabled in that regime). Geometry gate 0/18, 517 tests, zero selected groups, 580688 setup/signature bytes and 381.43 modeled time units spent. Geometry no better than ablation on any regime mean. WDBC saturates almost identically, weak discriminator; no predictive or medical claim. Fresh serial uses full snapshots and directional reoptimization, not exact block minimization, no actual measured timing/network. Both sources unchanged; complete report and derived summary byte-identical replay receipt a751de116612487e936421b0df1d06be; math gate PASS. PR #4117 open/blocked, protected admission not asserted. Next bounded scientific discriminator: larger sparsely coupled multi-agent problem with real local information ownership, independent hard constraints, changing exogenous state, graph-local concurrent coordination vs ownership-matched exact and serial baselines, actual service cost; no further generic spectral sweep or tuning of frozen cohorts. Preserve negative result."
+      }
+    ],
+    "related_candidate": {
+      "html_url": "https://github.com/grandchallenge/MATH-PROGRAMME/pull/4117",
+      "title": "DUG-WP04: frozen nonlinear composition cohort and negative economic result",
+      "body": "Execution #4115, Council #129. Protocol and executable frozen before first run at 7701cea8c471203c4939367a1592ae55dd7fa356. 72 trajectories, four agents, nonlinear objective, independent hard constraints, asynchronous proposal delivery with serialized commits, stale versions. DUG mean improvement .94139 vs central .95449 and sequential .92260; higher modeled payload than both. Observation-only audit confirms local-only stalled, geometry selected zero groups, hard constraint envelope bottleneck; all 7486 evaluated >=3-agent groups had nonzero higher remainder and no observed bound violations. Original source unchanged, both full report replays byte-identical at candidate head, math source gate PASS. No certification, economic win, operational safety or WP04 closure claimed. Next bounded research target signed grouped feasibility and state dissemination.",
+      "state": "open",
+      "merged": false,
+      "head_sha": "1354c0282623417d8be12f0f3ce8fb02b3669e05"
+    }
+  }
+}

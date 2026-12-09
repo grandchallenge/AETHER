@@ -1,0 +1,27 @@
+{
+  "slot": "N1",
+  "started_utc": "2026-12-09T01:27:57.274973+00:00",
+  "elapsed_s": 27.911,
+  "exit": 1,
+  "thread_ids": [
+    "01a2586a-3540-7491-a225-114323f613a1"
+  ],
+  "usage": [],
+  "valid_return": false,
+  "return_sha256": null,
+  "events_sha256": "b3e9603b10d7f20899f49ce90421e70042360c176488e59d254cf4c689476848",
+  "errors": [
+    "Reconnecting... 2/5 (workspace routing discovery unauthorized (401))",
+    "Reconnecting... 3/5 (workspace routing discovery unauthorized (401))",
+    "Reconnecting... 4/5 (workspace routing discovery unauthorized (401))",
+    "Reconnecting... 5/5 (workspace routing discovery unauthorized (401))",
+    "Reconnecting... 1/5 (workspace routing discovery unauthorized (401))",
+    "Reconnecting... 2/5 (workspace routing discovery unauthorized (401))",
+    "Reconnecting... 3/5 (workspace routing discovery unauthorized (401))",
+    "Reconnecting... 4/5 (workspace routing discovery unauthorized (401))",
+    "Reconnecting... 5/5 (workspace routing discovery unauthorized (401))",
+    "workspace routing discovery unauthorized (401)",
+    "{'message': 'workspace routing discovery unauthorized (401)'}"
+  ],
+  "stderr_tail": ":manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.\n2026-12-09T01:28:24.640338Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.\n2026-12-09T01:28:24.640380Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.\n2026-12-09T01:28:25.006598Z ERROR codex_login::auth::manager: Failed to refresh token: Your access token could not be refreshed. Please log out and sign in again.\n"
+}
