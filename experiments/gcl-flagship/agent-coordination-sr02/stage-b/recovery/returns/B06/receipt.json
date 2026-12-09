@@ -1,0 +1,32 @@
+{
+  "session": "B06",
+  "need": "N3",
+  "arm": "direct",
+  "started_utc": "2026-12-09T08:39:22.029418+00:00",
+  "elapsed_s": 20.531,
+  "exit": 0,
+  "thread_ids": [
+    "01a259f5-1224-70f2-b524-94d5540ea205"
+  ],
+  "usage": [
+    {
+      "input_tokens": 14257,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 914,
+      "reasoning_output_tokens": 191
+    }
+  ],
+  "total_tokens": 15171,
+  "valid_return": true,
+  "reported_status": "partial",
+  "artifact_kind": "proof",
+  "eligible_budget": true,
+  "prompt_sha256": "b751c67e04a4961ddce96fdf4bb73908caab73c0bfa1b62bd7c2d6ba8ef1a8df",
+  "return_sha256": "4431c15b6424f0e14f7370429b91ed1c34f92b0867ea55f8088578713116e356",
+  "events_sha256": "d1a896e91cc103878ec1942684db3920f3b51ce49319658020389b8e6b9cb08a",
+  "tools": [],
+  "errors": [],
+  "connector_timeout_s": 110,
+  "timeout_is_infrastructure_deficit": false
+}

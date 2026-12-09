@@ -1,0 +1,32 @@
+{
+  "session": "B04",
+  "need": "N1",
+  "arm": "aether",
+  "started_utc": "2026-12-09T08:38:24.996487+00:00",
+  "elapsed_s": 21.183,
+  "exit": 0,
+  "thread_ids": [
+    "01a259f4-3290-72c0-9ceb-dc7d01f71af0"
+  ],
+  "usage": [
+    {
+      "input_tokens": 14396,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 935,
+      "reasoning_output_tokens": 247
+    }
+  ],
+  "total_tokens": 15331,
+  "valid_return": true,
+  "reported_status": "partial",
+  "artifact_kind": "proof",
+  "eligible_budget": true,
+  "prompt_sha256": "e82d0808ec67748e9f61f47c53278245a720f4142ae98a43a5e65f704b81fd88",
+  "return_sha256": "39abe3b42a0bb598c2ae971a6b3eb6c5bdd3663731abea6e3001bfb408893756",
+  "events_sha256": "01d4e416c52488059f61c3e0127bb8ffb8178d574da1adc4813e3df2da979dc7",
+  "tools": [],
+  "errors": [],
+  "connector_timeout_s": 110,
+  "timeout_is_infrastructure_deficit": false
+}

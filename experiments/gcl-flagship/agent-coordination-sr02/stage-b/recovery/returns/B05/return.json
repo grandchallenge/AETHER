@@ -1,0 +1,23 @@
+{
+  "need": "N3",
+  "status": "partial",
+  "artifact_kind": "proof",
+  "artifact": "The acceptance test is not derivable from the supplied evidence. Let R be the unspecified coefficient ring, x the unspecified actual Kato class, s:R->Z_2 the unspecified specialization, and c the specified primitive integral class. The packet supplies neither x, s, the normalization map, nor the period, Euler, lattice, and adjunction factors. Therefore it is compatible with Model A, in which the normalized composite sends x to c, and Model B, in which the same named source data send x to 2c (or to u c with an unverified nonunit u in Q_2). Both models satisfy every stated available-evidence item, because those items explicitly leave material-source correspondence and integral denominator removal open. Since c is primitive, c and 2c are distinct in the integral target; hence the supplied evidence cannot prove the required equality or exact 2-adic valuation. Likewise, without the actual source-locked morphism and commutative specialization diagram, no assertion that the cited Colmez–Wang references provide this correspondence is independently checkable. Thus a valid adjudication is: source correspondence, analytic insertion, specialization, period/adjunction normalization, and integral 2-adic primitivity remain unverified; acceptance is unavailable.",
+  "counterpart_slots": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+  ],
+  "counterpart_transfer": "None. O1 supplies deterministic replay packaging only; O2 finite Boolean obstruction mathematics; O3 a nonrelevant-orbital proof outline; O4 a sampled gradient-correction estimator. None contains the actual Kato class, coefficient-ring map, specialization map, periods, lattices, Euler factors, adjunction formulas, or integral 2-adic comparison required by N3.",
+  "verification": "Logical non-identifiability check above is replayable from the supplied packet. No code was run, no external material was retrieved, and no source claim was independently certified.",
+  "acceptance_boundary": "Not accepted. Acceptance requires the actual source-locked Kato morphism and diagram, explicit normalized specialization at the selected weight-two point, complete period/Euler/lattice/adjunction factors, and an exact independently replayable 2-adic valuation proving the image is the specified primitive class rather than a multiple or rational reconstruction.",
+  "source_refs": [
+    "MATHSOLVE issue #1396, protected main ecf3448b4ad69acd8f27e786f16cafe8157de08f",
+    "Comments #7537676266 and #7536119967",
+    "Comments #7516026743 and #7513658832",
+    "Colmez–Wang printed pp.160–163 and 230; Lemma 15.25; Propositions 15.18, 15.26, 15.28; Remark 15.27",
+    "Pinned work package BSD_R5_CW_P2_CURVE at commit bba249212312bd952b2d178ad9c67ed97b2c0f5e",
+    "Source issue #239 shorthand explicitly excluded as a Kato-source identity"
+  ]
+}

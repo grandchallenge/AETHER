@@ -1,0 +1,20 @@
+{
+  "need": "N2",
+  "status": "partial",
+  "artifact_kind": "proof",
+  "artifact": "The supplied evidence cannot establish the requested theorem. Let N aligned shells have common amplitude a and let Q_N denote the integrated coherent quadratic heat/second-Picard contribution reported in L5-62. The pinned excerpt states that finite-energy scale ordering attains a sharp logarithmic accumulation and that the quadratic sensitivity is not bounded by a quantity homogeneous of degree two in the maximum shell amplitude. Thus, for any proposed shell-count-independent bound Q_N <= C a^2 with C independent of N, the reported construction supplies N for which Q_N/a^2 > C, contradicting that bound. This proves only an obstruction to the proposed heat/Picard majorant. It does not imply the same lower bound for the actual nonlinear Navier–Stokes solution: replacing the Picard term by the nonlinear evolution requires a signed, time-resolved comparison, and the packet supplies no estimate controlling transport, mixed-source, renewal, replenishment, near-active terms, or cancellation. Therefore no valid inference from the supplied data reaches an actual nonlinear Leray/Lambda budget. Since the acceptance test specifically excludes heat/Picard substitution and requires a uniform bound for every finite shell bank, the requested N2 acceptance result is not derivable from the source.",
+  "counterpart_slots": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+  ],
+  "counterpart_transfer": "None. O1 is deterministic replay packaging; O2 concerns finite Boolean linear algebra; O3 concerns a source-locked orbital proof outline; O4 concerns a sampled parameter estimator. None supplies an actual Navier–Stokes nonlinear estimate, a Leray/Lambda common budget, or the missing transfer from Picard accumulation to nonlinear survival.",
+  "verification": "No code was run and no external material was retrieved. The argument uses only the pinned need, limitations, and exact L5-62 excerpt supplied in the prompt. It intentionally does not claim an actual nonlinear counterexample or theorem.",
+  "acceptance_boundary": "Partial only. Acceptance would require an independently checkable estimate for the actual nonlinear integral or stock evolution, uniform in shell count and scale, explicitly covering transport, mixed-source, renewal, replenishment, and near-active terms, with no unproved correlation estimate or residual positive shell-frequency/product-of-L1 factor. That evidence is absent.",
+  "source_refs": [
+    "MATHSOLVE issue #59, NS-CI-R014-A2-L5",
+    "L5-62, PR #1539, merge 2330a690bc0fcc90e49df0cfb3257ebe1f21187b, reviewed head 1c9e1cde55d0d1b753bddd48a698bf73a266ed32, proof blob 5e8aa84e65dfc17cd3dbeff2ca9f5a145037cfa7",
+    "Pinned source excerpt work_packages/NS_CI_R014_A2_L5_62_C2_COHERENT_SHELL_ACCUMULATION.md at commit 2330a690bc0fcc90e49df0cfb3257ebe1f21187b"
+  ]
+}

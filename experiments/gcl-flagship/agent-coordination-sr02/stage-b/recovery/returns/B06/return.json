@@ -1,0 +1,22 @@
+{
+  "need": "N3",
+  "status": "partial",
+  "artifact_kind": "proof",
+  "artifact": "Let E be the supplied evidence packet. Acceptance requires establishing a source-locked morphism f from the actual Kato class κ to the selected-branch coefficient ring, a specialization map s at the weight-two point, and an explicit identity s(f(κ)) = u·e where e is the specified primitive integral class and v_2(u)=0 after all period, Euler, lattice, and adjunction factors. E contains none of f, κ, the coefficient-ring presentation, s, the factors, or the valuation calculation. Therefore the required identity is not derivable from E. More strongly, construct two completions E_1 and E_2 of the omitted data that agree on every supplied statement: in E_1 choose s(f(κ))=e; in E_2 choose s(f(κ))=2e, with all listed arithmetic/local-pairing evidence unchanged. Both completions satisfy the packet because the packet explicitly leaves analytic source correspondence and integral denominator removal open, but they yield different answers to the primitive-class question. Hence no independently checkable adjudication, exact 2-adic normalization, or source correspondence can be inferred from E. O1 is engineering replay evidence; O2 is finite Boolean algebra; O3 is a nonrelevant-orbital proof outline; O4 is a sampled estimator. None supplies the missing Kato morphism, specialization, periods, lattices, Euler factors, adjunction formula, or valuation computation. The correct material-source verdict from the supplied packet is therefore OPEN/UNVERIFIED, not acceptance.",
+  "counterpart_slots": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+  ],
+  "counterpart_transfer": "No verified transfer. All offers are type-incompatible with N3 or explicitly limited to incomplete, non-independent, or non-source-locked evidence. The validated method leads do not establish a bridge.",
+  "verification": "Logical verification is by the two-completion argument above. No code was run, no external material was retrieved, and no execution or certification is claimed.",
+  "acceptance_boundary": "N3 remains unaccepted unless a source-locked diagram for the actual Kato class and analytic maps is supplied, followed by replayable specialization at the selected weight-two point with every period, Euler, lattice, adjunction, denominator, and exact 2-adic valuation factor explicit, proving the resulting class is the specified primitive integral class.",
+  "source_refs": [
+    "MATHSOLVE issue #1396, protected main ecf3448b4ad69acd8f27e786f16cafe8157de08f",
+    "Comments #7537676266 and #7536119967",
+    "Comments #7516026743 and #7513658832",
+    "Colmez–Wang printed pp.160–163 and 230; Lemma 15.25; Propositions 15.18, 15.26, 15.28; Remark 15.27",
+    "Pinned source excerpt work_packages/BSD_R5_CW_P2_CURVE/22_53A1_DIRECT_HEIGHT_ONE_REPLAY_AND_R5_LIFT_CORRECTION.md at bba249212312bd952b2d178ad9c67ed97b2c0f5e"
+  ]
+}

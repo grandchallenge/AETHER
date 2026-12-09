@@ -1,0 +1,15 @@
+{
+  "need": "N1",
+  "status": "partial",
+  "artifact_kind": "proof",
+  "artifact": "Let A be the existing authorization predicate and S the source control state. The supplied receipt states that the implementation samples A and the source generation while holding a mutex, then releases that mutex before any future dispatch; it issues no one-time permit and no operation-attempt identity. Consider this admissible interleaving: (1) request r, principal p, namespace n, token t, and generation g satisfy A and S; (2) the diagnostic records witness w=(r,p,n,t,g) and releases the mutex; (3) the source revokes t, replaces policy, or supersedes g; (4) a mechanical executor consumes w and starts the operation. The start is therefore authorized by stale state. Conversely, if the executor rechecks S after step (3), the check and start are still separable: (5) it observes valid S; (6) S is revoked before the actual start; (7) the operation starts. Thus the stated evidence cannot prove revocation-safe mechanical authorization. Replay gives a second counterexample: two dispatches can consume identical diagnostic witness w because no consumptive state transition is specified. Cancellation and queue waiting add the same gap: cancellation may occur after observation but before start, with no rollback or attempt identity binding. Therefore the acceptance predicate—exactly one fresh, same-request, non-replayed witness atomically bound to current control state and one start attempt—is not derivable from the supplied implementation or tests. A source-owned linearizable permit must at minimum transition atomically from issued to consumed while binding request identity, attempt identity, current control revision, expiry, and cancellation/revocation state; no such transition is evidenced here.",
+  "counterpart_slots": [],
+  "counterpart_transfer": "None of O1-O4 transfers the missing authority. O1 and O2 provide replay or finite-algebra artifacts; O3 provides a proof outline; O4 provides an estimator. None is a source-owned, consumptive mechanical-start permit or supplies the missing concurrency proof and adversarial evidence.",
+  "verification": "This is a deduction from the supplied receipt and limitation statements only. No code was run, no external material was retrieved, and no independent certification is claimed.",
+  "acceptance_boundary": "N1 remains unaccepted. The artifact establishes insufficiency of the current evidence, not an operative design, authorization, deployment, Article IX/XI disposition, C1 closure, C4 closure, or E3B-A activation.",
+  "source_refs": [
+    "handoffs/AETHER-FABRIC/E3B_SOURCE_CURRENT_CONTROL_140_RECEIPT.md, protected commit 1a07981188dd923da7471422f4a0a06cfeb48b06",
+    "Need supplied in prompt: AETHER issue #140 and acceptance_test",
+    "Offers O1-O4 and their stated limitations, supplied in prompt"
+  ]
+}

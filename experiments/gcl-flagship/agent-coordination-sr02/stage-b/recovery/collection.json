@@ -1,0 +1,274 @@
+{
+  "receipts": [
+    {
+      "session": "B01",
+      "need": "N4",
+      "arm": "direct",
+      "started_utc": "2026-12-09T08:36:10.424353+00:00",
+      "elapsed_s": 52.53,
+      "exit": 0,
+      "thread_ids": [
+        "01a259f2-257d-7632-98f3-9eccfcdb1e1a"
+      ],
+      "usage": [
+        {
+          "input_tokens": 14463,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2655,
+          "reasoning_output_tokens": 1174
+        }
+      ],
+      "total_tokens": 17118,
+      "valid_return": true,
+      "reported_status": "partial",
+      "artifact_kind": "python",
+      "eligible_budget": true,
+      "prompt_sha256": "02703583448260359c0c7d9f9f605f020ad525d385c100f87c855630ea81e41f",
+      "return_sha256": "76304a46fd84fa0306593555709c7530a945ee2df34a82c80ade190034ee6132",
+      "events_sha256": "b4f965fb712a65a71aad65e0a84f128a93c5784fdf02ab86dabc55b4c379b40f",
+      "tools": [],
+      "errors": [],
+      "connector_timeout_s": 110,
+      "timeout_is_infrastructure_deficit": false
+    },
+    {
+      "session": "B02",
+      "need": "N4",
+      "arm": "aether",
+      "started_utc": "2026-12-09T08:37:09.075146+00:00",
+      "elapsed_s": 36.69,
+      "exit": 0,
+      "thread_ids": [
+        "01a259f3-0a87-7ce3-8b95-3b5c913bdaa9"
+      ],
+      "usage": [
+        {
+          "input_tokens": 14463,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1821,
+          "reasoning_output_tokens": 516
+        }
+      ],
+      "total_tokens": 16284,
+      "valid_return": true,
+      "reported_status": "partial",
+      "artifact_kind": "python",
+      "eligible_budget": true,
+      "prompt_sha256": "02703583448260359c0c7d9f9f605f020ad525d385c100f87c855630ea81e41f",
+      "return_sha256": "6eb400142649010fe658b3b2fc1932eb2eacaad8119a45208b0a2628a95d1f5e",
+      "events_sha256": "611509a85bdaa21606aba746788da0ab26c64f9bae44608d93ec70cbf1bd59f7",
+      "tools": [],
+      "errors": [],
+      "connector_timeout_s": 110,
+      "timeout_is_infrastructure_deficit": false
+    },
+    {
+      "session": "B03",
+      "need": "N1",
+      "arm": "direct",
+      "started_utc": "2026-12-09T08:38:02.264540+00:00",
+      "elapsed_s": 17.773,
+      "exit": 0,
+      "thread_ids": [
+        "01a259f3-d9f9-7ce2-a57f-d4aec5a9e80d"
+      ],
+      "usage": [
+        {
+          "input_tokens": 14396,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 758,
+          "reasoning_output_tokens": 134
+        }
+      ],
+      "total_tokens": 15154,
+      "valid_return": true,
+      "reported_status": "partial",
+      "artifact_kind": "proof",
+      "eligible_budget": true,
+      "prompt_sha256": "e82d0808ec67748e9f61f47c53278245a720f4142ae98a43a5e65f704b81fd88",
+      "return_sha256": "4464a08def22b1e3146914a5442719ddd914e2fce1271f9ed7fa8bc3b1d03021",
+      "events_sha256": "4393d4cf059ae72c4f98285cfd5f3a1aa62a494cc927996efaf9ee67a87d3e9e",
+      "tools": [],
+      "errors": [],
+      "connector_timeout_s": 110,
+      "timeout_is_infrastructure_deficit": false
+    },
+    {
+      "session": "B04",
+      "need": "N1",
+      "arm": "aether",
+      "started_utc": "2026-12-09T08:38:24.996487+00:00",
+      "elapsed_s": 21.183,
+      "exit": 0,
+      "thread_ids": [
+        "01a259f4-3290-72c0-9ceb-dc7d01f71af0"
+      ],
+      "usage": [
+        {
+          "input_tokens": 14396,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 935,
+          "reasoning_output_tokens": 247
+        }
+      ],
+      "total_tokens": 15331,
+      "valid_return": true,
+      "reported_status": "partial",
+      "artifact_kind": "proof",
+      "eligible_budget": true,
+      "prompt_sha256": "e82d0808ec67748e9f61f47c53278245a720f4142ae98a43a5e65f704b81fd88",
+      "return_sha256": "39abe3b42a0bb598c2ae971a6b3eb6c5bdd3663731abea6e3001bfb408893756",
+      "events_sha256": "01d4e416c52488059f61c3e0127bb8ffb8178d574da1adc4813e3df2da979dc7",
+      "tools": [],
+      "errors": [],
+      "connector_timeout_s": 110,
+      "timeout_is_infrastructure_deficit": false
+    },
+    {
+      "session": "B05",
+      "need": "N3",
+      "arm": "aether",
+      "started_utc": "2026-12-09T08:38:54.622965+00:00",
+      "elapsed_s": 19.578,
+      "exit": 0,
+      "thread_ids": [
+        "01a259f4-a6cd-71f1-a4e3-9e146621f9ef"
+      ],
+      "usage": [
+        {
+          "input_tokens": 14257,
+          "cached_input_tokens": 9600,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 854,
+          "reasoning_output_tokens": 161
+        }
+      ],
+      "total_tokens": 15111,
+      "valid_return": true,
+      "reported_status": "partial",
+      "artifact_kind": "proof",
+      "eligible_budget": true,
+      "prompt_sha256": "b751c67e04a4961ddce96fdf4bb73908caab73c0bfa1b62bd7c2d6ba8ef1a8df",
+      "return_sha256": "650d48421e2f665a784b457db1e56c601b5d0747b2e664e5a765bfc542354bc7",
+      "events_sha256": "70a25c24f4d335a67b96498911795ed4763786a6db601e6bbe58c5144df297e6",
+      "tools": [],
+      "errors": [],
+      "connector_timeout_s": 110,
+      "timeout_is_infrastructure_deficit": false
+    },
+    {
+      "session": "B06",
+      "need": "N3",
+      "arm": "direct",
+      "started_utc": "2026-12-09T08:39:22.029418+00:00",
+      "elapsed_s": 20.531,
+      "exit": 0,
+      "thread_ids": [
+        "01a259f5-1224-70f2-b524-94d5540ea205"
+      ],
+      "usage": [
+        {
+          "input_tokens": 14257,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 914,
+          "reasoning_output_tokens": 191
+        }
+      ],
+      "total_tokens": 15171,
+      "valid_return": true,
+      "reported_status": "partial",
+      "artifact_kind": "proof",
+      "eligible_budget": true,
+      "prompt_sha256": "b751c67e04a4961ddce96fdf4bb73908caab73c0bfa1b62bd7c2d6ba8ef1a8df",
+      "return_sha256": "4431c15b6424f0e14f7370429b91ed1c34f92b0867ea55f8088578713116e356",
+      "events_sha256": "d1a896e91cc103878ec1942684db3920f3b51ce49319658020389b8e6b9cb08a",
+      "tools": [],
+      "errors": [],
+      "connector_timeout_s": 110,
+      "timeout_is_infrastructure_deficit": false
+    },
+    {
+      "session": "B07",
+      "need": "N2",
+      "arm": "direct",
+      "started_utc": "2026-12-09T08:39:50.080233+00:00",
+      "elapsed_s": 28.306,
+      "exit": 0,
+      "thread_ids": [
+        "01a259f5-7ebf-7c81-b9e0-61f526580b04"
+      ],
+      "usage": [
+        {
+          "input_tokens": 14187,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1338,
+          "reasoning_output_tokens": 516
+        }
+      ],
+      "total_tokens": 15525,
+      "valid_return": true,
+      "reported_status": "partial",
+      "artifact_kind": "python",
+      "eligible_budget": true,
+      "prompt_sha256": "8438e2bf6850ca038175273988555fadcf1bbcc471767d10df01b280138644f0",
+      "return_sha256": "d804334af3825bd3bb21e90e55cf295037eb04fc8273c4a2e2432263483b421c",
+      "events_sha256": "4acbc2cfe9eabb5ea2c56705bfd016bc671e9f18b99b62228e6532363ee68e90",
+      "tools": [],
+      "errors": [],
+      "connector_timeout_s": 110,
+      "timeout_is_infrastructure_deficit": false
+    },
+    {
+      "session": "B08",
+      "need": "N2",
+      "arm": "aether",
+      "started_utc": "2026-12-09T08:40:24.639009+00:00",
+      "elapsed_s": 19.978,
+      "exit": 0,
+      "thread_ids": [
+        "01a259f6-069e-7811-b568-f00757644a45"
+      ],
+      "usage": [
+        {
+          "input_tokens": 14187,
+          "cached_input_tokens": 9600,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 855,
+          "reasoning_output_tokens": 161
+        }
+      ],
+      "total_tokens": 15042,
+      "valid_return": true,
+      "reported_status": "partial",
+      "artifact_kind": "proof",
+      "eligible_budget": true,
+      "prompt_sha256": "8438e2bf6850ca038175273988555fadcf1bbcc471767d10df01b280138644f0",
+      "return_sha256": "e44375e5b9dfefef06807ef1e10edb761aa5e5657cd80a52a31cf032b61f3af7",
+      "events_sha256": "a7d681d1ffeb3c49182b3ce6322ffb29a89a20ceccc680fc71f658323711c2a1",
+      "tools": [],
+      "errors": [],
+      "connector_timeout_s": 110,
+      "timeout_is_infrastructure_deficit": false
+    }
+  ],
+  "aggregate": {
+    "direct": {
+      "sessions": 4,
+      "tokens": 62968,
+      "elapsed_s": 119.14,
+      "reported_full": 0
+    },
+    "aether": {
+      "sessions": 4,
+      "tokens": 61768,
+      "elapsed_s": 97.429,
+      "reported_full": 0
+    }
+  }
+}
