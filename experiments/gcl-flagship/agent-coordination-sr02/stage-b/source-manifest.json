@@ -1,0 +1,159 @@
+{
+  "elapsed_ns": 4967154915,
+  "rows": [
+    {
+      "slot": "N1",
+      "repo": "AETHER",
+      "commit": "1a07981188dd923da7471422f4a0a06cfeb48b06",
+      "path": "handoffs/AETHER-FABRIC/E3B_SOURCE_CURRENT_CONTROL_140_RECEIPT.md",
+      "local_path": "source-lock/N1/handoffs/AETHER-FABRIC/E3B_SOURCE_CURRENT_CONTROL_140_RECEIPT.md",
+      "sha256": "4f0449d197d794f16eddfdb7409c2e35b7ef798d22d58586e013e65ead5b3b3e",
+      "bytes": 5371,
+      "git_blob": "0a7baa7c90854d8dec2aeb020cddf665836621ba",
+      "remote_requests": 0
+    },
+    {
+      "slot": "N1",
+      "repo": "AETHER",
+      "commit": "1a07981188dd923da7471422f4a0a06cfeb48b06",
+      "path": "crates/aether_http/src/http.rs",
+      "local_path": "source-lock/N1/crates/aether_http/src/http.rs",
+      "sha256": "8ae5759bb413f5c46ae299a644320d8b3856e2191393f0c869b12b56096128a3",
+      "bytes": 241149,
+      "git_blob": "1144b46cb71ee05be1024698e6683498155c9bf8",
+      "remote_requests": 0
+    },
+    {
+      "slot": "N2",
+      "repo": "MATHSOLVE",
+      "commit": "2330a690bc0fcc90e49df0cfb3257ebe1f21187b",
+      "path": "work_packages/NS_CI_R014_A2_L5_62_C2_COHERENT_SHELL_ACCUMULATION.md",
+      "local_path": "source-lock/N2/work_packages/NS_CI_R014_A2_L5_62_C2_COHERENT_SHELL_ACCUMULATION.md",
+      "sha256": "20ecfb95f7195872a947497c444cd0f2e4612ed171e20f732d9442e393ce6ecb",
+      "bytes": 15747,
+      "git_blob": "5e8aa84e65dfc17cd3dbeff2ca9f5a145037cfa7",
+      "remote_requests": 1
+    },
+    {
+      "slot": "N3",
+      "repo": "MATHSOLVE",
+      "commit": "bba249212312bd952b2d178ad9c67ed97b2c0f5e",
+      "path": "work_packages/BSD_R5_CW_P2_CURVE/22_53A1_DIRECT_HEIGHT_ONE_REPLAY_AND_R5_LIFT_CORRECTION.md",
+      "local_path": "source-lock/N3/work_packages/BSD_R5_CW_P2_CURVE/22_53A1_DIRECT_HEIGHT_ONE_REPLAY_AND_R5_LIFT_CORRECTION.md",
+      "sha256": "5fb9e1e226822c37cf4ba79c485a276735735ae2aeb8666432785387198e608c",
+      "bytes": 13621,
+      "git_blob": "293e9b6d6e9ce4203340239027fc9603865d2976",
+      "remote_requests": 1
+    },
+    {
+      "slot": "N4",
+      "repo": "MATH-PROGRAMME",
+      "commit": "1354c0282623417d8be12f0f3ce8fb02b3669e05",
+      "path": "research/dug/WP04_COHORT3_RESULT.md",
+      "local_path": "source-lock/N4/research/dug/WP04_COHORT3_RESULT.md",
+      "sha256": "b01ca71b5f5f5a34158409c1fccabc7d4c855232f7ba46f63ed3ca6327cd8454",
+      "bytes": 8486,
+      "git_blob": "ffb44220a62b26a025c3368cc5908941f7ac985f",
+      "remote_requests": 1
+    },
+    {
+      "slot": "N4",
+      "repo": "MATH-PROGRAMME",
+      "commit": "1354c0282623417d8be12f0f3ce8fb02b3669e05",
+      "path": "research/dug/wp04_cohort3.py",
+      "local_path": "source-lock/N4/research/dug/wp04_cohort3.py",
+      "sha256": "ca6cd9f824ca5222931638b4050fa4c7c72bfafc73f50a995b0261816184ca04",
+      "bytes": 10323,
+      "git_blob": "2878e2268d0977dd47f4d64928a8dbe838d45fd4",
+      "remote_requests": 1
+    },
+    {
+      "slot": "N4",
+      "repo": "MATH-PROGRAMME",
+      "commit": "1354c0282623417d8be12f0f3ce8fb02b3669e05",
+      "path": "research/dug/WP04_PROTOCOL.md",
+      "local_path": "source-lock/N4/research/dug/WP04_PROTOCOL.md",
+      "sha256": "b932626384ccebcaefdcfffb357e8fc85c60d22474d96ada965c101bbd9bf548",
+      "bytes": 7259,
+      "git_blob": "c16f6e29566776d164c1f118ce5bcd09a0d3d433",
+      "remote_requests": 1
+    },
+    {
+      "slot": "O1",
+      "repo": "QUANTUM-TECHNOLOGIES",
+      "commit": "905487de779beec37391d15e4c16248d15fef019",
+      "path": "evidence/c90-continuous-admissions/QTR-C90-CONTINUOUS-min_plus_hamming-CLASS074-ADMISSION.json",
+      "local_path": "source-lock/O1/evidence/c90-continuous-admissions/QTR-C90-CONTINUOUS-min_plus_hamming-CLASS074-ADMISSION.json",
+      "sha256": "c778752e2ea0e6a11011b46a90358a1b0495d5e9606bbcd0e53ab708746416e4",
+      "bytes": 12611,
+      "git_blob": "9f7af49c98818e8820a141a87a66ba9940359d98",
+      "remote_requests": 1
+    },
+    {
+      "slot": "O2",
+      "repo": "MATHSOLVE",
+      "commit": "021e606708b2978aa4f04fb6d7e898de4c0093de",
+      "path": "research/SCC-001/hidden_product_incidence_replay.py",
+      "local_path": "source-lock/O2/research/SCC-001/hidden_product_incidence_replay.py",
+      "sha256": "b1da618bb268c587abe607fa955efbc5ba99a08f90e775817be56b00fb1f20d9",
+      "bytes": 5029,
+      "git_blob": "39f38f551af0e9c2118bbd23d56f91addb8c53bb",
+      "remote_requests": 1
+    },
+    {
+      "slot": "O3",
+      "repo": "MATHFORGE",
+      "commit": "6f416b6bd0e9559b54d12fc60fc828aed4e5349a",
+      "path": "docs/handoffs/RH_A26_D05_NONRELEVANT_ORBITAL_VANISHING_2026_12_08.md",
+      "local_path": "source-lock/O3/docs/handoffs/RH_A26_D05_NONRELEVANT_ORBITAL_VANISHING_2026_12_08.md",
+      "sha256": "014821d843641c99bcb0e83d436e2454e31e214a30e06e4878ac3dbf6815b7be",
+      "bytes": 14699,
+      "git_blob": "675776be891c5470b1a855da15546ac7e7688161",
+      "remote_requests": 1
+    },
+    {
+      "slot": "O4",
+      "repo": "MODULUS",
+      "commit": "808ceed91d75d9cb12ad9328fed91ea2d5362fbc",
+      "path": "experiments/rct/projection_cost.py",
+      "local_path": "source-lock/O4/experiments/rct/projection_cost.py",
+      "sha256": "bbc0b57aa8aae5c6b7d0e954e730e0fadb170ef28ca2b2f9a9fc57830ceddf21",
+      "bytes": 2492,
+      "git_blob": "75f67765fb6a6b6d78f25a283c449667604b1ef3",
+      "remote_requests": 1
+    },
+    {
+      "slot": "N4",
+      "repo": "MATH-PROGRAMME",
+      "commit": "1354c0282623417d8be12f0f3ce8fb02b3669e05",
+      "path": "research/dug/wp04_cohort.py",
+      "local_path": "source-lock/N4/research/dug/wp04_cohort.py",
+      "sha256": "2768f8e5837d18b576265a7545308068af2fe50c1a0b0649a0eee79b340e3ed6",
+      "bytes": 9109,
+      "git_blob": "97dccab2b5111ab1718fb72a5c82f77a652a813d",
+      "remote_requests": 1
+    }
+  ],
+  "retained_data": [
+    {
+      "slot": "N4",
+      "provider": "PGLib-OPF",
+      "revision": "dc6be4b2f85ca0e776952ec22cbd4c22396ea5a3",
+      "name": "case118_ieee.m",
+      "local_path": "/tmp/gcl-dug-wp04.first/case118_ieee.m",
+      "sha256": "b1af0833849040c04babc3700631cff0d9afa66b79c5d3e13ae79bdf516cec78",
+      "bytes": 80336
+    },
+    {
+      "slot": "N4",
+      "provider": "PGLib-OPF",
+      "revision": "dc6be4b2f85ca0e776952ec22cbd4c22396ea5a3",
+      "name": "case300_ieee.m",
+      "local_path": "/tmp/gcl-dug-wp04.first/case300_ieee.m",
+      "sha256": "7ecf056d5942135765200ad7ae8791c28f0d35fb1dc888ba2c32dfc950f3c2f5",
+      "bytes": 154407
+    }
+  ],
+  "note": "Original eleven-file acquisition time measured; one later source fetch and cached dataset hash verification additional; no repeated remote reads.",
+  "source_reference_warning": "N3 refers to source issue #239; exact MATHSOLVE #239 is unrelated VGSE issue. Do not treat that shorthand link as Kato source identity. Actual Kato source and analytic maps remain unverified."
+}

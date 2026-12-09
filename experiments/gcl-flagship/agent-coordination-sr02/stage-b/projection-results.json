@@ -1,0 +1,1416 @@
+{
+  "results": {
+    "native": {
+      "N1": [
+        {
+          "kind": "method_lead",
+          "offer": "O1",
+          "method": "deterministic-replay",
+          "support_ids": [
+            1,
+            2,
+            7,
+            29,
+            30,
+            35
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O1",
+          "method": "source-identity",
+          "support_ids": [
+            1,
+            3,
+            7,
+            29,
+            31,
+            35
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O2",
+          "method": "deterministic-replay",
+          "support_ids": [
+            1,
+            2,
+            7,
+            36,
+            37,
+            41
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O3",
+          "method": "source-identity",
+          "support_ids": [
+            1,
+            3,
+            7,
+            42,
+            43,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            29,
+            34,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            36,
+            40,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            42,
+            46,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            48,
+            52,
+            53
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            29,
+            33,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            36,
+            39,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            42,
+            45,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            48,
+            51,
+            53
+          ]
+        }
+      ],
+      "N3": [
+        {
+          "kind": "method_lead",
+          "offer": "O1",
+          "method": "deterministic-replay",
+          "support_ids": [
+            15,
+            16,
+            21,
+            29,
+            30,
+            35
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O1",
+          "method": "source-identity",
+          "support_ids": [
+            15,
+            17,
+            21,
+            29,
+            31,
+            35
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O2",
+          "method": "deterministic-replay",
+          "support_ids": [
+            15,
+            16,
+            21,
+            36,
+            37,
+            41
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O3",
+          "method": "source-identity",
+          "support_ids": [
+            15,
+            17,
+            21,
+            42,
+            43,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            29,
+            34,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            36,
+            40,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            42,
+            46,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            48,
+            52,
+            53
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            29,
+            33,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            36,
+            39,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            42,
+            45,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            48,
+            51,
+            53
+          ]
+        }
+      ],
+      "N4": [
+        {
+          "kind": "method_lead",
+          "offer": "O1",
+          "method": "deterministic-replay",
+          "support_ids": [
+            22,
+            24,
+            28,
+            29,
+            30,
+            35
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O2",
+          "method": "deterministic-replay",
+          "support_ids": [
+            22,
+            24,
+            28,
+            36,
+            37,
+            41
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O4",
+          "method": "cost-measurement",
+          "support_ids": [
+            22,
+            23,
+            28,
+            48,
+            49,
+            53
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            29,
+            34,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            36,
+            40,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            42,
+            46,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            48,
+            52,
+            53
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            29,
+            33,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            36,
+            39,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            42,
+            45,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            48,
+            51,
+            53
+          ]
+        }
+      ],
+      "N2": [
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            29,
+            34,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            36,
+            40,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            42,
+            46,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            48,
+            52,
+            53
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            29,
+            33,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            36,
+            39,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            42,
+            45,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            48,
+            51,
+            53
+          ]
+        }
+      ]
+    },
+    "direct": {
+      "N1": [
+        {
+          "kind": "method_lead",
+          "offer": "O1",
+          "method": "deterministic-replay",
+          "support_ids": [
+            1,
+            2,
+            7,
+            29,
+            30,
+            35
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O1",
+          "method": "source-identity",
+          "support_ids": [
+            1,
+            3,
+            7,
+            29,
+            31,
+            35
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O2",
+          "method": "deterministic-replay",
+          "support_ids": [
+            1,
+            2,
+            7,
+            36,
+            37,
+            41
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O3",
+          "method": "source-identity",
+          "support_ids": [
+            1,
+            3,
+            7,
+            42,
+            43,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            29,
+            34,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            36,
+            40,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            42,
+            46,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            48,
+            52,
+            53
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            29,
+            33,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            36,
+            39,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            42,
+            45,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            1,
+            7,
+            48,
+            51,
+            53
+          ]
+        }
+      ],
+      "N3": [
+        {
+          "kind": "method_lead",
+          "offer": "O1",
+          "method": "deterministic-replay",
+          "support_ids": [
+            15,
+            16,
+            21,
+            29,
+            30,
+            35
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O1",
+          "method": "source-identity",
+          "support_ids": [
+            15,
+            17,
+            21,
+            29,
+            31,
+            35
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O2",
+          "method": "deterministic-replay",
+          "support_ids": [
+            15,
+            16,
+            21,
+            36,
+            37,
+            41
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O3",
+          "method": "source-identity",
+          "support_ids": [
+            15,
+            17,
+            21,
+            42,
+            43,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            29,
+            34,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            36,
+            40,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            42,
+            46,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            48,
+            52,
+            53
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            29,
+            33,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            36,
+            39,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            42,
+            45,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            15,
+            21,
+            48,
+            51,
+            53
+          ]
+        }
+      ],
+      "N4": [
+        {
+          "kind": "method_lead",
+          "offer": "O1",
+          "method": "deterministic-replay",
+          "support_ids": [
+            22,
+            24,
+            28,
+            29,
+            30,
+            35
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O2",
+          "method": "deterministic-replay",
+          "support_ids": [
+            22,
+            24,
+            28,
+            36,
+            37,
+            41
+          ]
+        },
+        {
+          "kind": "method_lead",
+          "offer": "O4",
+          "method": "cost-measurement",
+          "support_ids": [
+            22,
+            23,
+            28,
+            48,
+            49,
+            53
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            29,
+            34,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            36,
+            40,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            42,
+            46,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            48,
+            52,
+            53
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            29,
+            33,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            36,
+            39,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            42,
+            45,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            22,
+            28,
+            48,
+            51,
+            53
+          ]
+        }
+      ],
+      "N2": [
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            29,
+            34,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            36,
+            40,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            42,
+            46,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_bridge",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            48,
+            52,
+            53
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O1",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            29,
+            33,
+            35
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O2",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            36,
+            39,
+            41
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O3",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            42,
+            45,
+            47
+          ]
+        },
+        {
+          "kind": "unresolved_evidence",
+          "offer": "O4",
+          "method": null,
+          "support_ids": [
+            8,
+            14,
+            48,
+            51,
+            53
+          ]
+        }
+      ]
+    }
+  },
+  "receipts": [
+    {
+      "mode": "native",
+      "elapsed_ns": 1855000,
+      "input_sha256": "c98bda80997f8a5ef0fb7a7878c5101ccbbef293c150ad97a4e22fae79a30cfe",
+      "output_sha256": "d597361270088b1cb007e1fe472ecde5bd53a876e50c5b2ca6ec55b05bddd265",
+      "rows": 43
+    },
+    {
+      "mode": "direct",
+      "elapsed_ns": 1028000,
+      "input_sha256": "c98bda80997f8a5ef0fb7a7878c5101ccbbef293c150ad97a4e22fae79a30cfe",
+      "output_sha256": "d597361270088b1cb007e1fe472ecde5bd53a876e50c5b2ca6ec55b05bddd265",
+      "rows": 43
+    }
+  ],
+  "supports": {
+    "1": [
+      "N1",
+      1,
+      "NEED",
+      "role"
+    ],
+    "2": [
+      "N1",
+      2,
+      "203",
+      "acceptance_test: replay rejected, exact-head verification"
+    ],
+    "3": [
+      "N1",
+      2,
+      "205",
+      "required_evidence[3]: exact-source authority classification; exact-head evidence"
+    ],
+    "4": [
+      "N1",
+      3,
+      "mechanical-start-authority",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "5": [
+      "N1",
+      4,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "6": [
+      "N1",
+      5,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "7": [
+      "N1",
+      6,
+      "bound",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "8": [
+      "N2",
+      1,
+      "NEED",
+      "role"
+    ],
+    "9": [
+      "N2",
+      2,
+      "201",
+      "required_evidence[1]: common normalized budget"
+    ],
+    "10": [
+      "N2",
+      2,
+      "204",
+      "required_evidence[0]: actual nonlinear integral or stock evolution"
+    ],
+    "11": [
+      "N2",
+      3,
+      "nonlinear-NS-shell-estimate",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "12": [
+      "N2",
+      4,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "13": [
+      "N2",
+      5,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "14": [
+      "N2",
+      6,
+      "bound",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "15": [
+      "N3",
+      1,
+      "NEED",
+      "role"
+    ],
+    "16": [
+      "N3",
+      2,
+      "203",
+      "required_evidence[2]: independently replayable calculation"
+    ],
+    "17": [
+      "N3",
+      2,
+      "205",
+      "required_evidence[0]: source-locked morphism from actual Kato class"
+    ],
+    "18": [
+      "N3",
+      3,
+      "Kato-branch-integral-specialization",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "19": [
+      "N3",
+      4,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "20": [
+      "N3",
+      5,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "21": [
+      "N3",
+      6,
+      "bound",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "22": [
+      "N4",
+      1,
+      "NEED",
+      "role"
+    ],
+    "23": [
+      "N4",
+      2,
+      "202",
+      "required_evidence[3]: measured commit service, computation, RTT, payload"
+    ],
+    "24": [
+      "N4",
+      2,
+      "203",
+      "required_evidence[4]: replayable receipts"
+    ],
+    "25": [
+      "N4",
+      3,
+      "ownership-matched-nonlinear-benchmark",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "26": [
+      "N4",
+      4,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "27": [
+      "N4",
+      5,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "28": [
+      "N4",
+      6,
+      "bound",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "29": [
+      "O1",
+      1,
+      "OFFER",
+      "role"
+    ],
+    "30": [
+      "O1",
+      2,
+      "203",
+      "capability: audit-ready deterministic replay and admission-record packaging"
+    ],
+    "31": [
+      "O1",
+      2,
+      "205",
+      "claim_boundary: immutable manifests, receipt and selector/row hashes"
+    ],
+    "32": [
+      "O1",
+      3,
+      "QTR-frozen-replay-packaging",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "33": [
+      "O1",
+      4,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "34": [
+      "O1",
+      5,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "35": [
+      "O1",
+      6,
+      "bound",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "36": [
+      "O2",
+      1,
+      "OFFER",
+      "role"
+    ],
+    "37": [
+      "O2",
+      2,
+      "203",
+      "capability: finite Boolean linear-algebra replay and bounded obstruction certificate"
+    ],
+    "38": [
+      "O2",
+      3,
+      "Boolean-quotient-incidence",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "39": [
+      "O2",
+      4,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "40": [
+      "O2",
+      5,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "41": [
+      "O2",
+      6,
+      "bound",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "42": [
+      "O3",
+      1,
+      "OFFER",
+      "role"
+    ],
+    "43": [
+      "O3",
+      2,
+      "205",
+      "capability: reusable source-locked proof-outline and witness package"
+    ],
+    "44": [
+      "O3",
+      3,
+      "Hida-orbital-vanishing-handoff",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "45": [
+      "O3",
+      4,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "46": [
+      "O3",
+      5,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "47": [
+      "O3",
+      6,
+      "bound",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "48": [
+      "O4",
+      1,
+      "OFFER",
+      "role"
+    ],
+    "49": [
+      "O4",
+      2,
+      "202",
+      "required_evidence[3]: separate audit overhead, no substitute of projections for total speed"
+    ],
+    "50": [
+      "O4",
+      3,
+      "sampled-QKV-gradient-correction",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "51": [
+      "O4",
+      4,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "52": [
+      "O4",
+      5,
+      "unknown",
+      "explicit operator annotation; bound means sealed return identity only"
+    ],
+    "53": [
+      "O4",
+      6,
+      "bound",
+      "explicit operator annotation; bound means sealed return identity only"
+    ]
+  },
+  "binary_sha256": "36e9ef4beb4ac6a710fa1d24fe1586633a1e710ccce1ac675189ff02034202ae",
+  "build_ns": 21014735284
+}
