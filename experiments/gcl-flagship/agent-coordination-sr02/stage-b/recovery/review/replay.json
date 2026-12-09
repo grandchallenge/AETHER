@@ -1,0 +1,46 @@
+[
+  {
+    "session": "B01",
+    "compile_pass": true,
+    "artifact_sha256": "192da815235b17d6eaf1e869504fbec1be72809247696ca73aee896852449a8c",
+    "input": [
+      {
+        "path": "/tmp/gcl-dug-wp04.first/wp04_cohort3_result.json",
+        "sha256": "ae86c66550b6bbfcf9b7974bf38acca481e89e070ea0b83a1bfccc494d6be960"
+      }
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "{\"error\": \"unexpected protocol_version\"}\n",
+    "disposition": "prior actual result is not the missing frozen N4 workload/manifest; no new optimization run",
+    "elapsed_ns": 2374184499
+  },
+  {
+    "session": "B02",
+    "compile_pass": true,
+    "artifact_sha256": "e9cff30feab45b5746bb2b0fad1314b5da59207ae3d79bba07c88af6a8f20719",
+    "input": [
+      {
+        "path": "/tmp/gcl-dug-wp04.first/wp04_cohort3_summary.json",
+        "sha256": "c59350a0a536680c4442233cf0a955f2091884df858e5f8573e4ce41883ae3e0"
+      },
+      {
+        "path": "/tmp/gcl-dug-wp04.first/wp04_cohort3_result.json",
+        "sha256": "ae86c66550b6bbfcf9b7974bf38acca481e89e070ea0b83a1bfccc494d6be960"
+      }
+    ],
+    "exit": 2,
+    "stdout": "{\"error\": \"runs must be a nonempty JSON array\", \"status\": \"FAIL\"}\n",
+    "stderr": "",
+    "disposition": "prior actual result is not the missing frozen N4 workload/manifest; no new optimization run",
+    "elapsed_ns": 72471000
+  },
+  {
+    "session": "B07",
+    "compile_pass": true,
+    "artifact_sha256": "d93a0c2329a68ad6b6b1c866b0f371907e8ac1710cda39152adfca9371378940",
+    "input": null,
+    "disposition": "actual nonlinear shell-evolution input not supplied; compile only; do not invent shell values or claim PDE replay",
+    "elapsed_ns": 358800
+  }
+]
