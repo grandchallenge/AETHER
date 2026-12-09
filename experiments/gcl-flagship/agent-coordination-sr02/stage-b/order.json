@@ -1,0 +1,42 @@
+[
+  {
+    "session": "B01",
+    "need": "N4",
+    "arm": "direct"
+  },
+  {
+    "session": "B02",
+    "need": "N4",
+    "arm": "aether"
+  },
+  {
+    "session": "B03",
+    "need": "N1",
+    "arm": "direct"
+  },
+  {
+    "session": "B04",
+    "need": "N1",
+    "arm": "aether"
+  },
+  {
+    "session": "B05",
+    "need": "N3",
+    "arm": "aether"
+  },
+  {
+    "session": "B06",
+    "need": "N3",
+    "arm": "direct"
+  },
+  {
+    "session": "B07",
+    "need": "N2",
+    "arm": "direct"
+  },
+  {
+    "session": "B08",
+    "need": "N2",
+    "arm": "aether"
+  }
+]

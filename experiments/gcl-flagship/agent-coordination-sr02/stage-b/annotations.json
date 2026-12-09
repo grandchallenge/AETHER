@@ -1,0 +1,10 @@
+{
+  "N1":{"domain":"mechanical-start-authority","methods":{"source-identity":"required_evidence[3]: exact-source authority classification; exact-head evidence","deterministic-replay":"acceptance_test: replay rejected, exact-head verification"},"evidence":"unknown","bridge":"unknown"},
+  "N2":{"domain":"nonlinear-NS-shell-estimate","methods":{"equation-specific-bound":"required_evidence[0]: actual nonlinear integral or stock evolution","common-budget":"required_evidence[1]: common normalized budget"},"evidence":"unknown","bridge":"unknown"},
+  "N3":{"domain":"Kato-branch-integral-specialization","methods":{"source-identity":"required_evidence[0]: source-locked morphism from actual Kato class","deterministic-replay":"required_evidence[2]: independently replayable calculation"},"evidence":"unknown","bridge":"unknown"},
+  "N4":{"domain":"ownership-matched-nonlinear-benchmark","methods":{"deterministic-replay":"required_evidence[4]: replayable receipts","cost-measurement":"required_evidence[3]: measured commit service, computation, RTT, payload"},"evidence":"unknown","bridge":"unknown"},
+  "O1":{"domain":"QTR-frozen-replay-packaging","methods":{"source-identity":"claim_boundary: immutable manifests, receipt and selector/row hashes","deterministic-replay":"capability: audit-ready deterministic replay and admission-record packaging"},"evidence":"unknown","bridge":"unknown"},
+  "O2":{"domain":"Boolean-quotient-incidence","methods":{"deterministic-replay":"capability: finite Boolean linear-algebra replay and bounded obstruction certificate"},"evidence":"unknown","bridge":"unknown"},
+  "O3":{"domain":"Hida-orbital-vanishing-handoff","methods":{"source-identity":"capability: reusable source-locked proof-outline and witness package"},"evidence":"unknown","bridge":"unknown"},
+  "O4":{"domain":"sampled-QKV-gradient-correction","methods":{"cost-measurement":"required_evidence[3]: separate audit overhead, no substitute of projections for total speed"},"evidence":"unknown","bridge":"unknown"}
+}
