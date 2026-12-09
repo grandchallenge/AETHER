@@ -1,0 +1,82 @@
+[
+  {
+    "slot": "N1",
+    "old_head": "1a07981188dd923da7471422f4a0a06cfeb48b06",
+    "current_head": "1a07981188dd923da7471422f4a0a06cfeb48b06",
+    "state": "open",
+    "body_same": true,
+    "issue_updated_at": "2026-10-09T11:27:13Z",
+    "previous_updated_at": "2026-10-09T11:27:13Z",
+    "merge_same": null
+  },
+  {
+    "slot": "N2",
+    "old_head": "bba249212312bd952b2d178ad9c67ed97b2c0f5e",
+    "current_head": "ecf3448b4ad69acd8f27e786f16cafe8157de08f",
+    "state": "open",
+    "body_same": true,
+    "issue_updated_at": "2026-12-09T01:36:26Z",
+    "previous_updated_at": "2026-12-08T10:05:17Z",
+    "merge_same": null
+  },
+  {
+    "slot": "N3",
+    "old_head": "bba249212312bd952b2d178ad9c67ed97b2c0f5e",
+    "current_head": "ecf3448b4ad69acd8f27e786f16cafe8157de08f",
+    "state": "open",
+    "body_same": true,
+    "issue_updated_at": "2026-12-09T02:00:25Z",
+    "previous_updated_at": "2026-12-09T00:40:23Z",
+    "merge_same": null
+  },
+  {
+    "slot": "N4",
+    "old_head": "8b5310c07e7ffae1f77cf2a06f2336a75b5524ef",
+    "current_head": "0bbe7fab9fcf8f6f18c1259f93907a7f47c6f99b",
+    "state": "open",
+    "body_same": true,
+    "issue_updated_at": "2026-12-07T05:54:03Z",
+    "previous_updated_at": "2026-12-07T05:54:03Z",
+    "merge_same": null
+  },
+  {
+    "slot": "O1",
+    "old_head": "079a63635dc7a149c3c9355f5d8222d403f259fb",
+    "current_head": "377e2372c4ea8bdf3cee30fe33ef793fa815cf0f",
+    "state": "closed",
+    "body_same": true,
+    "issue_updated_at": "2026-12-08T11:33:37Z",
+    "previous_updated_at": null,
+    "merge_same": true
+  },
+  {
+    "slot": "O2",
+    "old_head": "bba249212312bd952b2d178ad9c67ed97b2c0f5e",
+    "current_head": "ecf3448b4ad69acd8f27e786f16cafe8157de08f",
+    "state": "closed",
+    "body_same": true,
+    "issue_updated_at": "2026-12-08T11:35:34Z",
+    "previous_updated_at": null,
+    "merge_same": true
+  },
+  {
+    "slot": "O3",
+    "old_head": "59147f5bdf10ac2186fe5f8c8ae23d8af8addd7e",
+    "current_head": "59147f5bdf10ac2186fe5f8c8ae23d8af8addd7e",
+    "state": "closed",
+    "body_same": true,
+    "issue_updated_at": "2026-12-08T11:38:22Z",
+    "previous_updated_at": null,
+    "merge_same": true
+  },
+  {
+    "slot": "O4",
+    "old_head": "f168c5e0605af068e063a3e99959ceaa117fc645",
+    "current_head": "af7778af794491c8d7fc2ed65dd46cf5954cd317",
+    "state": "closed",
+    "body_same": true,
+    "issue_updated_at": "2026-12-08T11:56:56Z",
+    "previous_updated_at": null,
+    "merge_same": true
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "slot": "N3",
+  "started_utc": "2026-12-09T07:21:22.720038+00:00",
+  "elapsed_s": 5.538,
+  "exit": 1,
+  "thread_ids": [
+    "01a259ad-afdc-7c40-9d60-9494c41193f5"
+  ],
+  "usage": [],
+  "valid_return": false,
+  "return_sha256": null,
+  "events_sha256": "59e993bc689c3ac7f972c66b082e8f1b737e051d541485b91a09b40851a64376",
+  "errors": [
+    "exceeded retry limit, last status: 429 Too Many Requests",
+    "{'message': 'exceeded retry limit, last status: 429 Too Many Requests'}"
+  ]
+}

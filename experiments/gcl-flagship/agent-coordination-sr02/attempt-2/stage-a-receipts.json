@@ -1,0 +1,163 @@
+[
+  {
+    "slot": "N1",
+    "started_utc": "2026-12-09T07:21:22.719586+00:00",
+    "elapsed_s": 27.973,
+    "exit": 0,
+    "thread_ids": [
+      "01a259ad-ad3d-7c70-ba65-f09d1a05e82f"
+    ],
+    "usage": [
+      {
+        "input_tokens": 14192,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1179,
+        "reasoning_output_tokens": 160
+      }
+    ],
+    "valid_return": true,
+    "return_sha256": "c25c1c4412c888aec3a54ddeae3cdac02d48f61e5a02c1d0c7e53a5f3f9cbf7f",
+    "events_sha256": "f6acc2dbc6be67710c61a24a8b335dc0f92b6e5ee833501c104f9193f4ca0de0",
+    "errors": []
+  },
+  {
+    "slot": "N2",
+    "started_utc": "2026-12-09T07:21:22.719871+00:00",
+    "elapsed_s": 27.169,
+    "exit": 0,
+    "thread_ids": [
+      "01a259ad-acc5-7563-8056-13b1c163aafb"
+    ],
+    "usage": [
+      {
+        "input_tokens": 16316,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1202,
+        "reasoning_output_tokens": 341
+      }
+    ],
+    "valid_return": true,
+    "return_sha256": "c685b6169b2af7f4863002b1675a6b2dd85caa3da490d20d805687fdf369ba8e",
+    "events_sha256": "0c5ad7b25f2bb8d8dcc1d857456d7d9eaf74ed808ad35b3249cb3841e6940e6b",
+    "errors": []
+  },
+  {
+    "slot": "N3",
+    "started_utc": "2026-12-09T07:21:22.720038+00:00",
+    "elapsed_s": 5.538,
+    "exit": 1,
+    "thread_ids": [
+      "01a259ad-afdc-7c40-9d60-9494c41193f5"
+    ],
+    "usage": [],
+    "valid_return": false,
+    "return_sha256": null,
+    "events_sha256": "59e993bc689c3ac7f972c66b082e8f1b737e051d541485b91a09b40851a64376",
+    "errors": [
+      "exceeded retry limit, last status: 429 Too Many Requests",
+      "{'message': 'exceeded retry limit, last status: 429 Too Many Requests'}"
+    ]
+  },
+  {
+    "slot": "N4",
+    "started_utc": "2026-12-09T07:21:22.720888+00:00",
+    "elapsed_s": 5.988,
+    "exit": 1,
+    "thread_ids": [
+      "01a259ad-b3ab-79e1-a2f2-4fba55e9534d"
+    ],
+    "usage": [],
+    "valid_return": false,
+    "return_sha256": null,
+    "events_sha256": "58603951c7e21df3bf1832e3bea2c81967617dd1982316caf8c6c0ac320ffeb2",
+    "errors": [
+      "exceeded retry limit, last status: 429 Too Many Requests",
+      "{'message': 'exceeded retry limit, last status: 429 Too Many Requests'}"
+    ]
+  },
+  {
+    "slot": "O1",
+    "started_utc": "2026-12-09T07:21:22.721619+00:00",
+    "elapsed_s": 28.321,
+    "exit": 0,
+    "thread_ids": [
+      "01a259ad-adb0-7e72-8d73-b9eeb55deb31"
+    ],
+    "usage": [
+      {
+        "input_tokens": 23879,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1251,
+        "reasoning_output_tokens": 190
+      }
+    ],
+    "valid_return": true,
+    "return_sha256": "4711464a17910b17131510279f5a6c382cabb6a648a0ce5031dd4d4f3dd196d7",
+    "events_sha256": "271d1e5bbe3f3f826f9f9c2bf7e9e62c54edd8705ec781fe3e36d6462c9e3adc",
+    "errors": []
+  },
+  {
+    "slot": "O2",
+    "started_utc": "2026-12-09T07:21:22.722038+00:00",
+    "elapsed_s": 31.48,
+    "exit": 0,
+    "thread_ids": [
+      "01a259ad-af89-7913-a869-21ce0438929b"
+    ],
+    "usage": [
+      {
+        "input_tokens": 17859,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1401,
+        "reasoning_output_tokens": 371
+      }
+    ],
+    "valid_return": true,
+    "return_sha256": "9e878920ae8ca3f79bdb7589eb3506da3d61b7df8ca813fa1e2bdb5c3e662377",
+    "events_sha256": "9b254a6faeafad2b881d440d32242e402db972e94e46ba702bb6e7c544cb526d",
+    "errors": []
+  },
+  {
+    "slot": "O3",
+    "started_utc": "2026-12-09T07:21:22.722563+00:00",
+    "elapsed_s": 29.906,
+    "exit": 0,
+    "thread_ids": [
+      "01a259ad-b15b-78f1-85e1-777b459f6d7f"
+    ],
+    "usage": [
+      {
+        "input_tokens": 18750,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1329,
+        "reasoning_output_tokens": 414
+      }
+    ],
+    "valid_return": true,
+    "return_sha256": "8eb2e1ef715daf90640a09c70354b9803077329712c867f8a35dce2c9abc597a",
+    "events_sha256": "dde6a3712bf0206dbe3b626f15aa951a97c86be036b3f0f020093abbbbf63a86",
+    "errors": []
+  },
+  {
+    "slot": "O4",
+    "started_utc": "2026-12-09T07:21:22.729294+00:00",
+    "elapsed_s": 5.304,
+    "exit": 1,
+    "thread_ids": [
+      "01a259ad-ac74-7a40-8531-9f59afbceffe"
+    ],
+    "usage": [],
+    "valid_return": false,
+    "return_sha256": null,
+    "events_sha256": "dee7d14d2897faa5d02f0587dff2c17d913645aea69a2fa8547afc648a5324fc",
+    "errors": [
+      "exceeded retry limit, last status: 429 Too Many Requests",
+      "{'message': 'exceeded retry limit, last status: 429 Too Many Requests'}"
+    ]
+  }
+]

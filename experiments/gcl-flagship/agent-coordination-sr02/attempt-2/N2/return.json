@@ -1,0 +1,38 @@
+{
+  "slot": "N2",
+  "role": "NEED",
+  "source_url": "https://github.com/grandchallenge/MATHSOLVE/issues/59",
+  "source_identity": "MATHSOLVE issue #59, NS-CI-R014-A2-L5; protected main ecf3448b4ad69acd8f27e786f16cafe8157de08f; latest observation L5-62, PR #1539, merge 2330a690bc0fcc90e49df0cfb3257ebe1f21187b, reviewed head 1c9e1cde55d0d1b753bddd48a698bf73a266ed32, proof blob 5e8aa84e65dfc17cd3dbeff2ca9f5a145037cfa7",
+  "claim_boundary": "Need a bounded theorem controlling actual nonlinear Navier–Stokes survival or compensation of successive aligned viscous shell contributions under one common budget. This would support L5 but would not itself prove the A2 theorem.",
+  "capability": "Uniform nonlinear cross-scale accumulation/compensation estimate",
+  "input_type": "Actual smooth Navier–Stokes tail evolution with aligned separated dyadic shells, transport and renewal terms, Leray energy budget, and Lambda-in-L2_t budget",
+  "assumptions": [
+    "Whole-space unforced Navier–Stokes and the L5 normalization/scaling conventions apply.",
+    "The selected shells satisfy the stated strict-high or near-threshold conditions throughout the estimate.",
+    "Any smallness, separation, or finite-bank assumptions are stated quantitatively and do not depend on the number of shells."
+  ],
+  "required_evidence": [
+    "An independently checkable estimate for the actual nonlinear integral or stock evolution, not only the heat equation, a Picard coefficient, or a majorant.",
+    "A common normalized budget controlling cumulative aligned contributions uniformly in shell count and scale.",
+    "Explicit treatment of transport, mixed-source, renewal, and near-active terms, with no imported f in L1_t conclusion.",
+    "Scale-covariant constants and a closed failure test showing that no positive shell-frequency power or product of unrelated L1_t factors remains."
+  ],
+  "available_evidence": [
+    "L5-62 reports heat-stock and second-Picard coherent accumulation, including a lower bound proportional to N, and explicitly states that actual nonlinear survival/compensation remains open.",
+    "L5-61 provides a conditional small-ball auxiliary self-tail estimate but not a general Leray or A2 theorem and does not control mixed source or cross-bank packing.",
+    "L5-56 through L5-58 provide partial transport, stock-absorption, and conservative-flux ledgers, while explicitly leaving complementary transfer, threshold calibration, and packing open."
+  ],
+  "acceptance_test": "For every finite aligned-shell bank satisfying the stated hypotheses, prove a bound on the actual nonlinear evolution whose normalized cumulative contribution is bounded by one shell-count-independent Leray/Lambda budget, and verify the bound on the exact reviewed head without invoking heat/Picard substitution or an unproved correlation estimate.",
+  "known_links": [
+    "https://github.com/grandchallenge/MATHSOLVE/issues/59#issuecomment-7537219167",
+    "https://github.com/grandchallenge/MATHSOLVE/issues/59#issuecomment-7513441447",
+    "https://github.com/grandchallenge/MATHSOLVE/issues/59#issuecomment-7477881212"
+  ],
+  "limitations": [
+    "The supplied packet contains no local source file paths; only the issue and comment URLs and exact repository IDs are available.",
+    "No partner output, A2 closure, MATHCERT adjudication, or independent certification is supplied.",
+    "The L5-62 accumulation result is not an actual nonlinear-integral counterexample or theorem."
+  ],
+  "estimated_effort": "High: a new equation-specific theorem and ledger closure, likely multiple proof iterations",
+  "status": "contract"
+}

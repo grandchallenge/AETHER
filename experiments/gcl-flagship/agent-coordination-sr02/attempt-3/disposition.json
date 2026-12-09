@@ -1,0 +1,14 @@
+{
+  "status": "PARTIAL_RATE_LIMITED",
+  "authentication_verified": true,
+  "successful_returns": 5,
+  "remaining_slots": [
+    "N3",
+    "N4",
+    "O4"
+  ],
+  "attempt_2_receipts": 8,
+  "attempt_3_receipts": 3,
+  "cause": "provider HTTP 429; exact cooldown/quota type unknown",
+  "next": "Preserve five sealed returns; resume only three missing slots with identical frozen attempt-2 packets after legitimate provider capacity recovery. No matching or adjudication yet."
+}

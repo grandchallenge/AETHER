@@ -1,0 +1,39 @@
+{
+  "slot": "O2",
+  "role": "OFFER",
+  "source_url": "https://github.com/grandchallenge/MATHSOLVE/pull/1529",
+  "source_identity": "grandchallenge/MATHSOLVE PR #1529, merged commit 021e606708b2978aa4f04fb6d7e898de4c0093de; candidate head 38e3d53138cf343055926674a50ae0a53411c1d3; protected main at capture bba249212312bd952b2d178ad9c67ed97b2c0f5; files research/SCC-001/HIDDEN_PRODUCT_INCIDENCE.md (blob ce6fb7342380f773d6dbc1e4f6b7e0cadf0ee6e9, SHA256 34ae940ada4a1e2dee492951d994bd597c72fe0bb18b3056e34414052dd41723) and research/SCC-001/hidden_product_incidence_replay.py (blob 39f38f551af0e9c2118bbd23d56f91addb8c53bb, SHA256 b1da618bb268c587abe607fa955efbc5ba99a08f90e775817be56b00fb1f20d9)",
+  "claim_boundary": "Reusable finite regression and exploratory quotient-incidence argument for the stated mixed-context case: the bound sum_i dim(H_i) <= 2 dim(W/V), shared hidden-direction identification under the stated visibility assumptions, and exclusion of the specified five-gate independent-two-singleton-plus-pair sector with evaluated row rank 13 and six raw source/selector functions visible. It does not establish the general five-versus-six result, rank-14 cases, hidden raw inputs, interacting feedback, six-gate or superlinear claims, novelty, or formal certification.",
+  "capability": "Finite Boolean linear-algebra replay and bounded obstruction certificate",
+  "input_type": "The committed replay script, finite selector/block configurations, quotient subspaces, and the visibility/rank hypotheses stated in HIDDEN_PRODUCT_INCIDENCE.md.",
+  "assumptions": [
+    "Arithmetic is over F2 and the anchored Boolean-function decomposition described in the source applies.",
+    "The tested realization has the stated actual visible products and evaluated row-rank/visibility conditions.",
+    "The replay script and referenced research base remain unchanged at the identified candidate head."
+  ],
+  "required_evidence": [
+    "Independent execution of research/SCC-001/hidden_product_incidence_replay.py at candidate head 38e3d53138cf343055926674a50ae0a53411c1d3.",
+    "Independent review that the finite certificate's hypotheses match the intended target history; execution alone does not validate the mathematical reduction."
+  ],
+  "available_evidence": [
+    "PR #1529 is closed and merged at 021e606708b2978aa4f04fb6d7e898de4c0093de.",
+    "The packet reports exact replay PASS for 176 selector checks, 800 seeded incidence spaces plus five edge controls, 36 local cores, 144 bad fibres, and 46656 shared-coefficient variations.",
+    "The packet supplies the source note and complete replay source, with file hashes and commit identities."
+  ],
+  "acceptance_test": "At candidate head 38e3d53138cf343055926674a50ae0a53411c1d3, run hidden_product_incidence_replay.py in a suitable isolated environment; it must exit successfully and report PASS for cross-product kernel selectors, hidden incidence subspaces, and complete base fibre triples with counts matching 176, 800 plus five controls, 36, 144, and 46656 as applicable.",
+  "known_links": [
+    "research/SCC-001/HIDDEN_PRODUCT_INCIDENCE.md",
+    "research/SCC-001/hidden_product_incidence_replay.py",
+    "INDEXED_FIBRE_OBSTRUCTION.md",
+    "HIDDEN_SELECTOR_ACQUISITION.md",
+    "FIVE_GATE_INDEXED_RIGIDITY.md"
+  ],
+  "limitations": [
+    "Evidence is author-derived exploratory mathematics with no independent adjudication, Lean certification, or novelty assessment.",
+    "The packet omits full contents and independent verification of the referenced research-base documents.",
+    "The later protected-main identity is ecf3448b4ad69acd8f27e786f16cafe8157de08f, but the packet explicitly limits this offer to the originally captured protected contribution.",
+    "A source-locked replay or negative exclusion is not a stronger theorem."
+  ],
+  "estimated_effort": "Low to moderate for replay; substantial for independent mathematical adjudication.",
+  "status": "contract"
+}

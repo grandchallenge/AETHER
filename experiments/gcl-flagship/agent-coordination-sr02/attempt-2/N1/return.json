@@ -1,0 +1,50 @@
+{
+  "slot": "N1",
+  "role": "NEED",
+  "source_url": "https://github.com/grandchallenge/AETHER/issues/140",
+  "source_identity": "grandchallenge/AETHER issue #140, protected main 1a07981188dd923da7471422f4a0a06cfeb48b06; protected receipt path handoffs/AETHER-FABRIC/E3B_SOURCE_CURRENT_CONTROL_140_RECEIPT.md",
+  "claim_boundary": "AETHER has protected observational source-generation diagnostics, but lacks a fresh, source-owned, consumptive mechanical-start authority bound atomically to the same request and start attempt. This is a non-operative research need; it does not authorize activation or imply FABRIC authority.",
+  "capability": "Fresh single-use source control witness for mechanical-start admission",
+  "input_type": "Authenticated request identity, principal, namespace, token, source policy/config state, attempt identity, and current source generation",
+  "assumptions": [
+    "ReferenceOnly execution semantics remain unchanged.",
+    "The source, not C2 or FABRIC, owns authorization and control state.",
+    "Missing, stale, revoked, superseded, expired, tampered, or lost evidence fails closed for mechanical claims.",
+    "Queue cancellation, post-start completion, replay, and concurrency ordering require explicit semantics."
+  ],
+  "required_evidence": [
+    "A typed AETHER-owned witness with explicit lifetime, freshness, same-request identity, and single-use/consumptive behavior.",
+    "Atomic proof that authorization, current control state, and mechanical start bind to one attempt.",
+    "Adversarial tests for revocation, supersession, expiry, config reload races, queue wait, cancellation, replay, loss, cross-principal/namespace/request, and stale or tampered payloads.",
+    "Exact-source authority classification and Article IX/XI disposition, with no operative cutover.",
+    "Protected independent Formalist/Adversary/Referee review and exact-head CI/readback evidence."
+  ],
+  "available_evidence": [
+    "HttpAuth::generation is sampled atomically with authorization and increments after successful source configuration replacement.",
+    "Historical run_document observations can bind an admission generation and compare retained records with current source generation.",
+    "Hostile pure tests reject altered request, principal, token, namespace, payload, policy, profile, result, missing/lost evidence, or changed auth generation.",
+    "A seeded HTTP queue race demonstrates an authorized request may finish after in-process auth replacement while a new old-token request fails; the old record is classified stale.",
+    "Protected implementation/readback references: PR #141, merge 3bbe48d7c361dd7a740def1da4ce56497a2d24ae, receipt PR #142, latest protected main 2cae6f3058d581d75fd0e7df92c9f3fc7e9b5433.",
+    "CI, GCL, supply-chain, and GHOS routing passes are recorded in the issue comment."
+  ],
+  "acceptance_test": "At exact protected head, an adversarial concurrent test shows that only one fresh, same-request, non-replayed witness can authorize a mechanical start; revocation, supersession, expiry, reload, cancellation-before-start, replay, altered identity, and lost evidence are independently rejected, while ordinary ReferenceOnly execution remains unchanged.",
+  "known_links": [
+    "https://github.com/grandchallenge/AETHER/issues/140",
+    "https://github.com/grandchallenge/AETHER/pull/141",
+    "https://github.com/grandchallenge/AETHER/pull/142",
+    "https://github.com/grandchallenge/AETHER/issues/143",
+    "https://github.com/grandchallenge/AETHER/actions/runs/37923248373",
+    "https://github.com/grandchallenge/AETHER/actions/runs/37923249189",
+    "https://github.com/grandchallenge/AETHER/actions/runs/37923248275",
+    "https://github.com/grandchallenge/AETHER/actions/runs/37923495350"
+  ],
+  "limitations": [
+    "No C1/revocation-aware atomic one-shot mechanical permit is proved.",
+    "No cross-process or restart revision, source-policy control-state revision, expiry, rollback, cancel/attempt guarantee, or practical efficiency result is proved.",
+    "No #130 C3 decision, #133 acceptance, C4, or E3B-A activation is established.",
+    "Packet omits the contents of AGENTS.md, C0, ADR 0025, protected receipt, implementation, tests, and issue #143; only the supplied summaries and identifiers are available.",
+    "No partner output or independent certification is present."
+  ],
+  "estimated_effort": "Medium-to-large bounded design and adversarial verification task",
+  "status": "contract"
+}

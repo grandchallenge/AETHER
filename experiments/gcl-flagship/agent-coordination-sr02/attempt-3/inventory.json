@@ -1,0 +1,54 @@
+{
+  "protocol": "AETHER#188",
+  "registration_cut": "2026-12-08T11:29:50Z",
+  "capture_utc": "2026-12-09T01:26:51.811961+00:00",
+  "selection": "First distinct substantive research/engineering programme merges after registration: QTR #423, SCC #1529, RH #722, RCT #59. Skip same-programme duplicate, catalogue synchronization and pedagogy-only returns. No offer selected by matching outcome. Need source anchors fixed by issue #188. Native open status not lease/authority.",
+  "workers": [
+    {
+      "slot": "N3",
+      "role": "NEED",
+      "repo": "MATHSOLVE",
+      "number": 1396,
+      "head": "bba249212312bd952b2d178ad9c67ed97b2c0f5e",
+      "eligible": true,
+      "source_url": "https://github.com/grandchallenge/MATHSOLVE/issues/1396",
+      "source_sha256": "145beb77b53858729df792dbdb824e1cd3c7a4bed38038e8a11ac3fc84b46c00",
+      "packet_sha256": "d66ccdb870ff60e5abd41ad4f9c1437eff315d87786c94f2c2e5342f55acb731",
+      "merge_sha": null,
+      "original_packet_sha256": "35c3d40b6cc5fdd9ebca71a7da384358c30e0c0167bf6a25bd583bd7265e53d0",
+      "revalidated_head": "ecf3448b4ad69acd8f27e786f16cafe8157de08f"
+    },
+    {
+      "slot": "N4",
+      "role": "NEED",
+      "repo": "MATH-PROGRAMME",
+      "number": 4115,
+      "head": "8b5310c07e7ffae1f77cf2a06f2336a75b5524ef",
+      "eligible": true,
+      "source_url": "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4115",
+      "source_sha256": "e8cf51a7d31663543f9f7dace331f647cb1eed717f2d15a70556c0ecaf837ca6",
+      "packet_sha256": "e1b1bf6399ac6fe7e2293c2507395c7dce04db49f0f383e6220104ec759950cb",
+      "merge_sha": null,
+      "original_packet_sha256": "d3cf1fc0d23957b4ea0632a334b5edfd546c5e6099f796f56e71e6b27339057f",
+      "revalidated_head": "0bbe7fab9fcf8f6f18c1259f93907a7f47c6f99b"
+    },
+    {
+      "slot": "O4",
+      "role": "OFFER",
+      "repo": "MODULUS",
+      "number": 59,
+      "head": "f168c5e0605af068e063a3e99959ceaa117fc645",
+      "eligible": true,
+      "source_url": "https://github.com/grandchallenge/MODULUS/pull/59",
+      "source_sha256": "e32b1a53b2a5b79d8748236661b380bcbb66efe94ad2c8caf2420eeb1e85ded8",
+      "packet_sha256": "4effa7f1e01b404b6e3578503bc355f865583ba63630ac1ca97fcc8f6216dfdf",
+      "merge_sha": "808ceed91d75d9cb12ad9328fed91ea2d5362fbc",
+      "original_packet_sha256": "021e5bea7b40f54d7a96282a49db811b3f874b5462c6e678f2421676426768df",
+      "revalidated_head": "af7778af794491c8d7fc2ed65dd46cf5954cd317"
+    }
+  ],
+  "attempt": 3,
+  "revalidation_utc": "2026-12-09T07:21:19.977806+00:00",
+  "revalidation_note": "All original slots retained; N2 and N3 new substantive comments supplied before successful inference; N4 related candidate reread; original packets preserved. No independent output previously produced.",
+  "retry_reason": "429 provider concurrency/rate limit. Retain five successful attempt-2 returns; three cold retries only; identical packets; sequential."
+}

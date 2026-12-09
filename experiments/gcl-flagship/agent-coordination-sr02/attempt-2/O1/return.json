@@ -1,0 +1,40 @@
+{
+  "slot": "O1",
+  "role": "OFFER",
+  "source_url": "https://github.com/grandchallenge/QUANTUM-TECHNOLOGIES/pull/423",
+  "source_identity": "PR #423, merged commit 905487de779beec37391d15e4c16248d15fef019; contribution files evidence/QTR-C90-CONTINUOUS-ADMISSIONS-001.json (blob f1ae5a06442503bbe2b021a4314548ef052be1fa) and evidence/c90-continuous-admissions/QTR-C90-CONTINUOUS-min_plus_hamming-CLASS074-ADMISSION.json (blob 9f7af49c98818e8820a141a87a66ba9940359d98).",
+  "claim_boundary": "Reusable bounded-engineering admission evidence for deterministic frozen replay: immutable manifests, batch receipt hashes, selector/row hashes, and non-authoring Adversary/Referee pass records. It does not establish scientific validity, independent attestation, scoring, certification, or campaign admission.",
+  "capability": "Audit-ready deterministic replay and admission-record packaging",
+  "input_type": "Frozen source/binary/graph, ordered selector indices, batch rows, receipts, evaluator metadata, and SHA-256 manifests",
+  "assumptions": [
+    "The complete referenced blobs are available at their stated identities.",
+    "Consumers accept the claim limit BOUNDED_ENGINEERING_ADMISSION_ONLY.",
+    "Hash recomputation uses the exact byte representations and ordering specified by the records."
+  ],
+  "required_evidence": [
+    "Complete file bytes matching SHA-256 6b8beabf9e6a8e8b941fcb4372a3ef849d34fed4db695980369cde10ef1ec84b and c778752e2ea0e6a11011b46a90358a1b0495d5e9606bbcd0e53ab708746416e4.",
+    "Evidence for the stated 347 unique frozen selector indices, 22 unique bound receipts, and exact ordered byte join.",
+    "Verification of logical pass IDs 7779262b852faf5b9f871a77559bb07b61262ede207ed0e8834f704a44fc1fa and 586858042ffc8d845262fbf22ed786a0e698cc51c3df102b0f81c81863bded7f."
+  ],
+  "available_evidence": [
+    "The PR body states exact frozen replay and distinct non-authoring Adversary/Referee audits passed.",
+    "CLASS074 records 22 batches with counts totaling 347, provenance COLAB_PROVIDER_CUSTODY, and receipt/rows/selectors SHA-256 values.",
+    "The record states completion-sha256 17a78efb17f02579225168ee6f95d0159d3c399f2858c7c90ca5781ba9937df5, evaluator-sha256 e9c63b0d329e165cf96a1de37ee324f52ed35a95201dae347c4c6a4a3f35384c, and claim_limit BOUNDED_ENGINEERING_ADMISSION_ONLY.",
+    "Both logical passes have finding approved, mode non_authoring_read_only, and unresolved_obligations []."
+  ],
+  "acceptance_test": "An independent checker, given the complete referenced files and frozen inputs, recomputes every listed batch receipt_sha256, rows_sha256, selectors_sha256, the completion SHA-256, and the ordered 347-selector/22-receipt join, obtaining the recorded values and confirming both pass IDs and claim-limit fields.",
+  "known_links": [
+    "PR #423: https://github.com/grandchallenge/QUANTUM-TECHNOLOGIES/pull/423",
+    "Merge commit: 905487de779beec37391d15e4c16248d15fef019",
+    "Activation head recorded in CLASS074: 0c1f5591a097adc285dec4cbfc320eeebd2c65d3",
+    "Authority reference: grandchallenge/QUANTUM-TECHNOLOGIES#114 comment 7264237221"
+  ],
+  "limitations": [
+    "The packet provides excerpts, not complete file contents; independent recomputation cannot be completed from this packet alone.",
+    "independent_execution_attested, independent_scoring_performed, campaign_admission, and certification are explicitly false.",
+    "Source revalidation notes later protected-main changes; this offer is limited to the originally captured contribution.",
+    "No partner, deployment, governance approval, or scientific theorem is inferred."
+  ],
+  "estimated_effort": "1–2 engineer-days to reconstruct the complete inputs and implement the independent hash/join checker; longer if missing blobs must be recovered.",
+  "status": "contract"
+}

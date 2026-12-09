@@ -1,0 +1,53 @@
+[
+  {
+    "slot": "N3",
+    "started_utc": "2026-12-09T07:22:10.466257+00:00",
+    "elapsed_s": 2.827,
+    "exit": 1,
+    "thread_ids": [
+      "01a259ae-6560-7f31-880e-71ba9636089d"
+    ],
+    "usage": [],
+    "valid_return": false,
+    "return_sha256": null,
+    "events_sha256": "b6de3ee70321f3cef6fd292954ccaee390a894aaa3cfa075a71f7f8124b23283",
+    "errors": [
+      "exceeded retry limit, last status: 429 Too Many Requests",
+      "{'message': 'exceeded retry limit, last status: 429 Too Many Requests'}"
+    ]
+  },
+  {
+    "slot": "N4",
+    "started_utc": "2026-12-09T07:22:13.293707+00:00",
+    "elapsed_s": 2.977,
+    "exit": 1,
+    "thread_ids": [
+      "01a259ae-6ffe-7f53-921c-ae06d4e47b05"
+    ],
+    "usage": [],
+    "valid_return": false,
+    "return_sha256": null,
+    "events_sha256": "24b8ab7bf9d2c9dc398db726f6287141315b1c0f8e85cf5e0603969872b4718b",
+    "errors": [
+      "exceeded retry limit, last status: 429 Too Many Requests",
+      "{'message': 'exceeded retry limit, last status: 429 Too Many Requests'}"
+    ]
+  },
+  {
+    "slot": "O4",
+    "started_utc": "2026-12-09T07:22:16.271224+00:00",
+    "elapsed_s": 2.778,
+    "exit": 1,
+    "thread_ids": [
+      "01a259ae-7bc9-7843-be9c-78115d5b2e76"
+    ],
+    "usage": [],
+    "valid_return": false,
+    "return_sha256": null,
+    "events_sha256": "66b669704f0caa60eabe8535f1e89779d4d346ab637173a8967f676fd2efbe31",
+    "errors": [
+      "exceeded retry limit, last status: 429 Too Many Requests",
+      "{'message': 'exceeded retry limit, last status: 429 Too Many Requests'}"
+    ]
+  }
+]
