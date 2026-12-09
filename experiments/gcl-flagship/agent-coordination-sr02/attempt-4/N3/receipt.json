@@ -1,0 +1,22 @@
+{
+  "slot": "N3",
+  "started_utc": "2026-12-09T08:12:32.716059+00:00",
+  "elapsed_s": 27.352,
+  "exit": 0,
+  "thread_ids": [
+    "01a259dc-82b6-7dc2-bb86-8b9db930e22f"
+  ],
+  "usage": [
+    {
+      "input_tokens": 21392,
+      "cached_input_tokens": 10240,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1253,
+      "reasoning_output_tokens": 360
+    }
+  ],
+  "valid_return": true,
+  "return_sha256": "15dab3116b7d95952dd7ecc82d5756d128b4d2d800736d216acd461402515660",
+  "events_sha256": "68bda79dbfd615b4e0cbfe1383d9f091f3087f995ab321bec15f521cfed6259b",
+  "errors": []
+}

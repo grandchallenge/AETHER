@@ -1,0 +1,42 @@
+{
+  "slot": "N3",
+  "role": "NEED",
+  "source_url": "https://github.com/grandchallenge/MATHSOLVE/issues/1396",
+  "source_identity": "MATHSOLVE issue #1396, protected main ecf3448b4ad69acd8f27e786f16cafe8157de08f; source packet supplied no local file path",
+  "claim_boundary": "Need an independently checkable material-source adjudication for the actual Kato class on the selected slope-one refinement branch, including analytic insertion, specialization, period/adjunction correspondence, and integral 2-adic normalization. This does not assert BSD, source admission, or certification.",
+  "capability": "Source-to-branch Kato specialization and integral normalization verification",
+  "input_type": "Actual Kato source data, selected eigencurve branch, coefficient-ring map, specialization map, periods, lattices, Euler factors, and adjunction/pairing formulas",
+  "assumptions": [
+    "The selected slope-one branch and its coefficient ring are defined with the required finite/dominant weight-map and literal-2 interfaces.",
+    "The claimed residual and ordinary-local arithmetic results are usable as inputs but do not themselves establish analytic source correspondence.",
+    "Integral comparison must distinguish primitive classes from multiples of 2."
+  ],
+  "required_evidence": [
+    "A source-locked morphism or commutative diagram from the actual Kato class to the Colmez–Wang Hecke coefficient ring on the selected branch.",
+    "Proof that specialization at the chosen weight-two point equals the specified primitive Kummer or obstruction class after all period, Euler, lattice, and adjunction factors.",
+    "Exact 2-adic valuation and denominator control, with an independently replayable calculation.",
+    "Resolution of whether the cited source identities provide the required correspondence, rather than a rational or reconstructed substitute."
+  ],
+  "available_evidence": [
+    "Issue #1396 explicitly lists source interpolation, obstruction specialization, and integral denominator removal as open obligations.",
+    "Comment #7537676266 (issue comment 7537676266) states that the next obligation is the actual Kato material-source decision and exact analytic insertion/specialization normalization.",
+    "Comment #7536119967 records corrective merge #1536, commit bba249212312bd952b2d178ad9c67ed97b2c0f5e, and says the actual source and analytic normalization remain open.",
+    "Comments #7516026743 and #7513658832 provide arithmetic/local pairing evidence but explicitly disclaim direct Kato source acceptance.",
+    "Referenced source anchors: Colmez–Wang printed pp.160–163 and 230, Lemma 15.25, Propositions 15.18, 15.26, 15.28, Remark 15.27, and source issue #239; no local source file path was supplied."
+  ],
+  "acceptance_test": "An independent reviewer can inspect a source-locked diagram and replayable proof showing that the actual normalized Kato specialization on the selected branch maps to the specified primitive integral class, with every period, Euler, lattice, adjunction, and 2-adic valuation factor explicit and verified.",
+  "known_links": [
+    "https://github.com/grandchallenge/MATHSOLVE/issues/1396",
+    "https://github.com/grandchallenge/MATHSOLVE/issues/1396#issuecomment-7537676266",
+    "https://github.com/grandchallenge/MATHSOLVE/issues/1396#issuecomment-7536119967",
+    "https://github.com/grandchallenge/MATHSOLVE/issues/239",
+    "https://webusers.imj-prg.fr/~pierre.colmez/KE.pdf"
+  ],
+  "limitations": [
+    "No independent source adjudication is present in the packet.",
+    "The packet supplies no local file paths, full Kato cocycle, coefficient-ring presentation, or complete period/adjunction data.",
+    "Existing protected arithmetic replays do not prove analytic source correspondence or BSD promotion."
+  ],
+  "estimated_effort": "High; source reconstruction, branch-level comparison, and exact integral replay",
+  "status": "contract"
+}

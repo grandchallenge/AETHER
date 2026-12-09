@@ -1,0 +1,43 @@
+{
+  "slot": "N4",
+  "role": "NEED",
+  "source_url": "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4115",
+  "source_identity": "grandchallenge/MATH-PROGRAMME issue #4115, DUG-WP04, Council #129; protected main 0bbe7fab9fcf8f6f18c1259f93907a7f47c6f99b",
+  "claim_boundary": "Need only: a bounded empirical discriminator for whether graph-local concurrent coordination can outperform ownership-matched serial and exact baselines on a larger sparsely coupled multi-agent problem. No operational, safety, medical, economic, or certification claim is implied.",
+  "capability": "Ownership-aware, independently reproducible benchmark of concurrent nonlinear multi-agent coordination under realistic service cost.",
+  "input_type": "Pinned larger sparsely coupled multi-agent optimization workload with local information ownership, independent hard constraints, changing exogenous state, graph-local coordination policies, and matched serial/exact baselines.",
+  "assumptions": [
+    "The workload and policy definitions can be frozen before execution.",
+    "Local information ownership and communication boundaries can be represented explicitly.",
+    "Service cost, timing, and communication can be measured rather than modeled only.",
+    "The existing negative cohorts remain preserved as negative evidence."
+  ],
+  "required_evidence": [
+    "Pre-execution-frozen protocol and executable.",
+    "A larger sparsely coupled problem with explicit local ownership, independent hard constraints, and changing exogenous state.",
+    "Graph-local concurrent policies compared with ownership-matched exact and serial baselines.",
+    "Measured commit-service cost, computation time, network or RTT cost, and communication payload.",
+    "Independent seeds and held-out workload or regime, with raw actions, versions, commits, constraint checks, and replayable receipts.",
+    "Results reporting objective outcomes, feasibility, deadline behavior, and negative results without post-run tuning."
+  ],
+  "available_evidence": [
+    "Issue #4115 body: frozen IEEE 118/300 nonlinear protocol and required reporting fields.",
+    "research/dug/WP04_COHORT1_RESULT.md and research/dug/evidence/wp04_result.json.gz at candidate caff2a8b076d1db19b06ee7d4727f35b2d259b16: DUG gain 94.14% versus central 95.45%, higher modeled payload, and no economic hypothesis established.",
+    "research/dug/WP04_COHORT2_RESULT.md and research/dug/evidence/wp04_cohort2_result.json.gz at candidate 86cd593ec91bb7752b926936d46492a5edb7d181: singleton comparator was stronger practically; no general economy claim.",
+    "research/dug/WP04_COHORT3_RESULT.md and research/dug/evidence/wp04_cohort3_result.json.gz at candidate 1354c0282623417d8be12f0f3ce8fb02b3669e05: geometry gate 0/18, no regime-wide concurrent advantage, and explicit next target of a larger sparsely coupled problem with ownership and actual service cost.",
+    "Cohort 3 replay receipt a751de116612487e936421b0df1d06be4 and math gate PASS."
+  ],
+  "acceptance_test": "A frozen, replayable report demonstrates the specified workload and ownership model, includes graph-local concurrent, ownership-matched exact, and serial baselines, and independently verifies every run's feasibility, deadline compliance, objective, measured service costs, communication costs, raw commits, and replay receipt; conclusions are limited to observed regimes.",
+  "known_links": [
+    "https://github.com/grandchallenge/MATH-PROGRAMME/issues/4115",
+    "https://github.com/grandchallenge/MATH-PROGRAMME/pull/4117"
+  ],
+  "limitations": [
+    "The packet supplies no partner output or implementation of this next benchmark.",
+    "Prior cohorts use simulated or modeled timing and do not provide actual measured network or compute timing.",
+    "Cohort 3's UCI WDBC workload is a weak discriminator and carries no predictive or medical claim.",
+    "PR #4117 remains open and unmerged; no protected admission or certification exists."
+  ],
+  "estimated_effort": "Medium-to-large: new workload and ownership model, frozen protocol/executable, measured service-cost instrumentation, replicated runs, and audit/replay artifacts.",
+  "status": "contract"
+}

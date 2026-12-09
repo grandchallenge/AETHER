@@ -1,0 +1,138 @@
+[
+  {
+    "slot": "N1",
+    "attempt": 2,
+    "packet_sha256": "229934a6121956ad16528097caf545d7b67305cb8fb45997e15dbad53e9e57e4",
+    "return_sha256": "c25c1c4412c888aec3a54ddeae3cdac02d48f61e5a02c1d0c7e53a5f3f9cbf7f",
+    "thread_id": "01a259ad-ad3d-7c70-ba65-f09d1a05e82f",
+    "elapsed_s": 27.973,
+    "usage": [
+      {
+        "input_tokens": 14192,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1179,
+        "reasoning_output_tokens": 160
+      }
+    ]
+  },
+  {
+    "slot": "N2",
+    "attempt": 2,
+    "packet_sha256": "9fcf793c51bac7c4a8f6f10196febcaefea554e527e2600cfa7bbbc2e3ac1aaf",
+    "return_sha256": "c685b6169b2af7f4863002b1675a6b2dd85caa3da490d20d805687fdf369ba8e",
+    "thread_id": "01a259ad-acc5-7563-8056-13b1c163aafb",
+    "elapsed_s": 27.169,
+    "usage": [
+      {
+        "input_tokens": 16316,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1202,
+        "reasoning_output_tokens": 341
+      }
+    ]
+  },
+  {
+    "slot": "N3",
+    "attempt": 4,
+    "packet_sha256": "d66ccdb870ff60e5abd41ad4f9c1437eff315d87786c94f2c2e5342f55acb731",
+    "return_sha256": "15dab3116b7d95952dd7ecc82d5756d128b4d2d800736d216acd461402515660",
+    "thread_id": "01a259dc-82b6-7dc2-bb86-8b9db930e22f",
+    "elapsed_s": 27.352,
+    "usage": [
+      {
+        "input_tokens": 21392,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1253,
+        "reasoning_output_tokens": 360
+      }
+    ]
+  },
+  {
+    "slot": "N4",
+    "attempt": 4,
+    "packet_sha256": "e1b1bf6399ac6fe7e2293c2507395c7dce04db49f0f383e6220104ec759950cb",
+    "return_sha256": "79ab75876e350fa6fa26910d029f61f9679a228df8582b79d7a93efd9eb41a0d",
+    "thread_id": "01a259dd-2328-76c0-9350-94456283d1b6",
+    "elapsed_s": 25.95,
+    "usage": [
+      {
+        "input_tokens": 15957,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1214,
+        "reasoning_output_tokens": 251
+      }
+    ]
+  },
+  {
+    "slot": "O1",
+    "attempt": 2,
+    "packet_sha256": "0f0484da986f6c62a24ea012827902d1ee7285ef91b01e0978786dc098720756",
+    "return_sha256": "4711464a17910b17131510279f5a6c382cabb6a648a0ce5031dd4d4f3dd196d7",
+    "thread_id": "01a259ad-adb0-7e72-8d73-b9eeb55deb31",
+    "elapsed_s": 28.321,
+    "usage": [
+      {
+        "input_tokens": 23879,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1251,
+        "reasoning_output_tokens": 190
+      }
+    ]
+  },
+  {
+    "slot": "O2",
+    "attempt": 2,
+    "packet_sha256": "f8e103cb76680a36f89c29c72599328b099e71ea38ad2a1df47ee7d4dddb602f",
+    "return_sha256": "9e878920ae8ca3f79bdb7589eb3506da3d61b7df8ca813fa1e2bdb5c3e662377",
+    "thread_id": "01a259ad-af89-7913-a869-21ce0438929b",
+    "elapsed_s": 31.48,
+    "usage": [
+      {
+        "input_tokens": 17859,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1401,
+        "reasoning_output_tokens": 371
+      }
+    ]
+  },
+  {
+    "slot": "O3",
+    "attempt": 2,
+    "packet_sha256": "06945097a1f9eb06eaf86524577ff43ac1846ed47d57eed8479a548143e00874",
+    "return_sha256": "8eb2e1ef715daf90640a09c70354b9803077329712c867f8a35dce2c9abc597a",
+    "thread_id": "01a259ad-b15b-78f1-85e1-777b459f6d7f",
+    "elapsed_s": 29.906,
+    "usage": [
+      {
+        "input_tokens": 18750,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1329,
+        "reasoning_output_tokens": 414
+      }
+    ]
+  },
+  {
+    "slot": "O4",
+    "attempt": 4,
+    "packet_sha256": "4effa7f1e01b404b6e3578503bc355f865583ba63630ac1ca97fcc8f6216dfdf",
+    "return_sha256": "19eb3953389c6117ad7f31f5993251c0764e3eaaa342f20b6ce1ec7871a84f45",
+    "thread_id": "01a259de-0aec-7e20-bc1d-5f0b1ff97173",
+    "elapsed_s": 23.132,
+    "usage": [
+      {
+        "input_tokens": 29793,
+        "cached_input_tokens": 10240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1058,
+        "reasoning_output_tokens": 101
+      }
+    ]
+  }
+]
