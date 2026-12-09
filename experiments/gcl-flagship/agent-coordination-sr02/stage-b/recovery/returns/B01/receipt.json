@@ -1,0 +1,32 @@
+{
+  "session": "B01",
+  "need": "N4",
+  "arm": "direct",
+  "started_utc": "2026-12-09T08:36:10.424353+00:00",
+  "elapsed_s": 52.53,
+  "exit": 0,
+  "thread_ids": [
+    "01a259f2-257d-7632-98f3-9eccfcdb1e1a"
+  ],
+  "usage": [
+    {
+      "input_tokens": 14463,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2655,
+      "reasoning_output_tokens": 1174
+    }
+  ],
+  "total_tokens": 17118,
+  "valid_return": true,
+  "reported_status": "partial",
+  "artifact_kind": "python",
+  "eligible_budget": true,
+  "prompt_sha256": "02703583448260359c0c7d9f9f605f020ad525d385c100f87c855630ea81e41f",
+  "return_sha256": "76304a46fd84fa0306593555709c7530a945ee2df34a82c80ade190034ee6132",
+  "events_sha256": "b4f965fb712a65a71aad65e0a84f128a93c5784fdf02ab86dabc55b4c379b40f",
+  "tools": [],
+  "errors": [],
+  "connector_timeout_s": 110,
+  "timeout_is_infrastructure_deficit": false
+}
