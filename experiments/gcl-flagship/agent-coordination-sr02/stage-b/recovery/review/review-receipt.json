@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-12-09T08:44:05.571374+00:00",
+  "elapsed_s": 22.336,
+  "exit": 0,
+  "thread_ids": [
+    "01a259f9-656f-7b73-89f1-82f8dcffd813"
+  ],
+  "usage": [
+    {
+      "input_tokens": 21099,
+      "cached_input_tokens": 9600,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 997,
+      "reasoning_output_tokens": 102
+    }
+  ],
+  "total_tokens": 22096,
+  "valid_return": true,
+  "eligible": true,
+  "prompt_sha256": "b07233cd6b92cfd2c657b67cf5052cb4eaf69ebc607cfce5294bf857f1d9760e",
+  "return_sha256": "690ee7960b2f2cf1c78e04164df40c838244d884bb30527dd0f38067ce3396b9",
+  "events_sha256": "536b5bfbe71683c3da2da15e4692076291d102b9e8a1f1aff5789159c53348ea",
+  "tools": [],
+  "errors": []
+}

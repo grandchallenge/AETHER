@@ -1,0 +1,65 @@
+{
+  "disposition": "RESTRICTED_RECOVERY_NEGATIVE_FULL_TRIAL_INCOMPLETE",
+  "stage_a_success": {
+    "attempts": 8,
+    "elapsed_s": 221.283,
+    "input_tokens": 158138,
+    "output_tokens": 9887,
+    "cached_input_tokens": 81920,
+    "missing_usage_attempts": 0
+  },
+  "stage_a_failures": {
+    "attempts": 14,
+    "elapsed_s": 246.946,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached_input_tokens": 0,
+    "missing_usage_attempts": 14
+  },
+  "excluded_multi_tool_continuation": {
+    "tokens": 101540,
+    "elapsed_s": 80.412,
+    "valid_science_score": false
+  },
+  "restricted_arms": {
+    "direct": {
+      "sessions": 4,
+      "full_acceptance": 0,
+      "verified_substantive_advance": 0,
+      "verified_novel_counterpart": 0,
+      "tokens": 62968,
+      "elapsed_s": 119.14,
+      "cached_input_tokens": 0
+    },
+    "aether": {
+      "sessions": 4,
+      "full_acceptance": 0,
+      "verified_substantive_advance": 0,
+      "verified_novel_counterpart": 0,
+      "tokens": 61768,
+      "elapsed_s": 97.429,
+      "cached_input_tokens": 19200
+    }
+  },
+  "blind_reviewer": {
+    "tokens": 22096,
+    "elapsed_s": 22.336
+  },
+  "revision": {
+    "initial_rows": 43,
+    "hypothetical_withdrawal_rows": 30,
+    "initial_method_leads": 11,
+    "remaining_method_leads": 6,
+    "full_candidates": 0,
+    "worker_rework_not_evaluated": true
+  },
+  "total_reported_tokens": 416397,
+  "total_recorded_session_seconds": 787.546,
+  "limits": [
+    "Failed attempts have absent usage, not proven zero token cost.",
+    "No complete full-tool paired cohort; restricted recovery used identical prompts and no tools.",
+    "No causal model productivity attribution from identical context.",
+    "Preparation, annotation, engineering, adjudicator human effort, retrieval overhead and failed provider usage not comprehensively metered; totals lower bounds for full cost.",
+    "No new production or protected authority effect; no independent execution attestation."
+  ]
+}
