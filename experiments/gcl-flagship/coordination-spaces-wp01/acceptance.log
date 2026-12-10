@@ -1,0 +1,12 @@
+test_broken_response_pipe_and_exact_retry (__main__.Acceptance) ... ok
+test_expiry_and_fencing (__main__.Acceptance) ... ok
+test_independent_process_contention (__main__.Acceptance) ... ok
+test_input_bounds (__main__.Acceptance) ... ok
+test_namespace_and_unknown (__main__.Acceptance) ... ok
+test_native_history_and_completion (__main__.Acceptance) ... ok
+test_replayed_response_and_no_match (__main__.Acceptance) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 9.438s
+
+OK

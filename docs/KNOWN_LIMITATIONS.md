@@ -1,5 +1,11 @@
 # KNOWN_LIMITATIONS
 
+## Experimental coordination space
+
+[WP01](../experiments/gcl-flagship/coordination-spaces-wp01/README.md) is a trusted same-OS-user local process experiment. Cooperative locking, finite trusted-wall-clock leases, and separate directories are not hostile multi-tenant security, distributed consensus or production authority. Historical receipts are not live claims. Actual LLM execution-budget enforcement is not qualified.
+
+
+
 ## GCL reference-user experiment (2026-12-05)
 
 The [first shadow replay](../experiments/gcl-flagship/README.md) uses a four-PR retrospective projection. Current PR bodies and final heads are not contemporaneous historical observations; selected reference edges are modeled at creation time. This does not prove complete dependency, current eligibility, custody, certification, publication availability, operational superiority or an integrated live deployment. No authority changes.

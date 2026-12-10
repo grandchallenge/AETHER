@@ -1,5 +1,8 @@
 # STATUS
 
+The [WP01 experimental tuple-space candidate](../experiments/gcl-flagship/coordination-spaces-wp01/README.md) passes seven local native acceptance tests and three existing facade tests. No production integration or organizational-value claim. Protected admission remains distinct.
+
+
 ## GCL institutional reference user (2026-12-05)
 
 The Founder has designated GCL itself as AETHER’s next flagship ([#176](https://github.com/grandchallenge/AETHER/issues/176)). The first non-operative research shadow replays four actual public CSM research/publication PRs through the Rust resolver, DSL compiler, recursive runtime and explainer. All twelve retrospective event cuts agree with an independent graph-traversal comparator; all twelve historical replays reproduce. The [experiment and evidence](../experiments/gcl-flagship/README.md) describe the exact source, assumptions and limits. This does not change the controlled-alpha release, GitHub workflow custody, INTELLECT authority, or FABRIC activation boundary.
