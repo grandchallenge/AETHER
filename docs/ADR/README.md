@@ -71,3 +71,5 @@ The current numbered ADR set is:
 
 - `docs/ADR/0034-e3b-namespace-lifecycle-and-consumptive-transaction.md`
 - [0035: Federated Institutional Intelligence](0035-federated-institutional-intelligence.md)
+
+- [0036: Isolated experimental kernel-backed tuple interaction](0036-experimental-kernel-tuple-space.md)

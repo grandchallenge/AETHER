@@ -7,9 +7,12 @@ preserving AETHER's semantic-kernel discipline. In particular, destructive
 
 from .core import Claim, Pattern, TupleRecord, TupleSpace
 from .backends import AetherHttpBackend, InMemoryBackend
+from .kernel_process import ExperimentalKernelBackend, UnknownOutcome
 
 __all__ = [
     "AetherHttpBackend",
+    "ExperimentalKernelBackend",
+    "UnknownOutcome",
     "Claim",
     "InMemoryBackend",
     "Pattern",
