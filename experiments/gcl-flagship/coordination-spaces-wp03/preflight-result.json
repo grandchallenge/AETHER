@@ -1,0 +1,139 @@
+{
+  "boundary": "same-source observer; separately computed state check, not independent source normalization or agent trial",
+  "cases": [
+    {
+      "actions": 42,
+      "case": "118_ieee",
+      "commits": 31,
+      "method": "central",
+      "multi": 7,
+      "seed": 701,
+      "trace_sha256": "cb351172d19cf4382a2afe631d00ef37ae4503c55f6f94672caa6886587d6ebd"
+    },
+    {
+      "actions": 32,
+      "case": "118_ieee",
+      "commits": 32,
+      "method": "dug",
+      "multi": 0,
+      "seed": 701,
+      "trace_sha256": "44c943ddb209815f4f6ee3aff618c9f4c163287a08554f18a1172671a94bfa96"
+    },
+    {
+      "actions": 50,
+      "case": "118_ieee",
+      "commits": 33,
+      "method": "central",
+      "multi": 13,
+      "seed": 702,
+      "trace_sha256": "a3596789c4d86856b565301fea6571feb134c623cf2b7724a4b1d4fe0893036b"
+    },
+    {
+      "actions": 36,
+      "case": "118_ieee",
+      "commits": 35,
+      "method": "dug",
+      "multi": 1,
+      "seed": 702,
+      "trace_sha256": "3bccf28cf9b949b2a7262882b8cec00fa4305a2f7a6b852b1c5bc3b543464c09"
+    },
+    {
+      "actions": 44,
+      "case": "118_ieee",
+      "commits": 30,
+      "method": "central",
+      "multi": 11,
+      "seed": 703,
+      "trace_sha256": "9e995d4ca62d54de13e284526e6fb213f3abb45f542a0366f4839e95b68870bc"
+    },
+    {
+      "actions": 33,
+      "case": "118_ieee",
+      "commits": 31,
+      "method": "dug",
+      "multi": 2,
+      "seed": 703,
+      "trace_sha256": "ff400065746537a520fcd1e6161404838ec2c0a08b76e993c9b4c09ea16a3fb4"
+    },
+    {
+      "actions": 29,
+      "case": "300_ieee",
+      "commits": 21,
+      "method": "central",
+      "multi": 6,
+      "seed": 701,
+      "trace_sha256": "7e4cdd27a12d9583c86032d5405bc816e426eb2ce7a1aa5ce2bf5c79c04bb512"
+    },
+    {
+      "actions": 23,
+      "case": "300_ieee",
+      "commits": 22,
+      "method": "dug",
+      "multi": 1,
+      "seed": 701,
+      "trace_sha256": "ee39b1ce99599d3fe3bd426d27c71dfbf39abc436a5a526d2d5c6523176cc2dc"
+    },
+    {
+      "actions": 35,
+      "case": "300_ieee",
+      "commits": 22,
+      "method": "central",
+      "multi": 9,
+      "seed": 702,
+      "trace_sha256": "7562ef8b96930f64d87f308a3a4bc4ac25a0bcd7d91012e0b50c9e9587c6c8ec"
+    },
+    {
+      "actions": 25,
+      "case": "300_ieee",
+      "commits": 24,
+      "method": "dug",
+      "multi": 1,
+      "seed": 702,
+      "trace_sha256": "46a62422be427687018f8c5de668cbc640ef963cc793f461e335b0ed97cb1343"
+    },
+    {
+      "actions": 24,
+      "case": "300_ieee",
+      "commits": 20,
+      "method": "central",
+      "multi": 4,
+      "seed": 703,
+      "trace_sha256": "13038bb566831c088192efdccb26815001dc8a9b171a232507127b7d03b64a2c"
+    },
+    {
+      "actions": 22,
+      "case": "300_ieee",
+      "commits": 20,
+      "method": "dug",
+      "multi": 2,
+      "seed": 703,
+      "trace_sha256": "5e438e678f08da5f57236b95db5e953f370db2dde019ae26490321a811224301"
+    }
+  ],
+  "corruption_rejections": {
+    "missing": 12,
+    "scope": 12,
+    "time": 12,
+    "vector": 12,
+    "version": 12
+  },
+  "elapsed_seconds": 0.5582634980019066,
+  "exact_frozen_rows": 12,
+  "multi_commits": 57,
+  "numpy": "1.26.4",
+  "oracle_sha256": "ff3662553f5941ad8352ff692c538797ca9fc0a27953ea4f7327b7af4bb59733",
+  "replayed_actions": 395,
+  "replayed_commits": 321,
+  "source_commits": 2652,
+  "source_multi": 103,
+  "source_paths": 324,
+  "source_rows_missing_vectors": 324,
+  "source_sha256": {
+    "case118_ieee.m": "b1af0833849040c04babc3700631cff0d9afa66b79c5d3e13ae79bdf516cec78",
+    "case300_ieee.m": "7ecf056d5942135765200ad7ae8791c28f0d35fb1dc888ba2c32dfc950f3c2f5",
+    "wp04_cohort.py": "2768f8e5837d18b576265a7545308068af2fe50c1a0b0649a0eee79b340e3ed6",
+    "wp04_cohort3.py": "ca6cd9f824ca5222931638b4050fa4c7c72bfafc73f50a995b0261816184ca04",
+    "wp04_cohort3_result.json": "ae86c66550b6bbfcf9b7974bf38acca481e89e070ea0b83a1bfccc494d6be960"
+  },
+  "verified_paths": 12
+}

@@ -1,5 +1,8 @@
 # STATUS
 
+WP02 protected at 19ae6591b85150eb4617e556868b4ac63c8e6402. [WP03 preflight](../experiments/gcl-flagship/coordination-spaces-wp03/README.md) checks 12 real DUG paths and 321 commits; live three-arm trial held on enforceable execution budget and solo discrimination. No autonomous-organization result.
+
+
 WP01 merged at a153a347991548134f52be66435a91eab92bbacd, with required protected checks passed and scoped implementation readback. [WP02](../experiments/gcl-flagship/coordination-spaces-wp02/README.md) candidate passes three local semantic acceptance tests plus ten existing tests; no agent-discovery or economic claim. Council archival PR #145 remains subject to native review.
 
 
