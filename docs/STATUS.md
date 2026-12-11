@@ -1,5 +1,8 @@
 # STATUS
 
+WP01 merged at a153a347991548134f52be66435a91eab92bbacd, with required protected checks passed and scoped implementation readback. [WP02](../experiments/gcl-flagship/coordination-spaces-wp02/README.md) candidate passes three local semantic acceptance tests plus ten existing tests; no agent-discovery or economic claim. Council archival PR #145 remains subject to native review.
+
+
 The [WP01 experimental tuple-space candidate](../experiments/gcl-flagship/coordination-spaces-wp01/README.md) passes seven local native acceptance tests and three existing facade tests. No production integration or organizational-value claim. Protected admission remains distinct.
 
 

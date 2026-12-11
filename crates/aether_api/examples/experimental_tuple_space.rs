@@ -19,6 +19,9 @@ use std::{
     time::{SystemTime, UNIX_EPOCH},
 };
 
+#[path = "experimental_tuple_space/semantic.rs"]
+mod semantic;
+
 type R<T> = Result<T, Box<dyn Error>>;
 const MAX_REQUEST: u64 = 65_536;
 const MAX_DATOMS: usize = 16_384;
@@ -94,10 +97,10 @@ struct Row {
     claim: J,
     proof: J,
 }
-fn rows(svc: &mut SqliteKernelService, at: Option<u64>) -> R<Vec<Row>> {
+fn rows(svc: &mut SqliteKernelService, doc: &str, at: Option<u64>) -> R<Vec<Row>> {
     let view = at.map_or_else(|| "current".into(), |n| format!("as_of e{n}"));
     let q = svc.run_document(RunDocumentRequest {
-        dsl: format!("{DSL}\nquery {{\n {view}\n goal current_tuple(t,r,s,c)\n keep t,r,s,c\n}}"),
+        dsl: format!("{doc}\nquery {{\n {view}\n goal current_tuple(t,r,s,c)\n keep t,r,s,c\n}}"),
         policy_context: None,
     })?;
     let explainer = InMemoryExplainer::from_derived_set(&q.derived);
@@ -140,6 +143,9 @@ struct Batch<'a> {
 }
 impl Batch<'_> {
     fn add(&mut self, e: u64, a: u64, value: J) {
+        self.add_text(e, a, &value.to_string());
+    }
+    fn add_text(&mut self, e: u64, a: u64, value: &str) {
         let n = self.next;
         self.next += 1;
         let parent = self
@@ -152,7 +158,7 @@ impl Batch<'_> {
         self.datoms.push(Datom {
             entity: EntityId::new(e),
             attribute: AttributeId::new(a),
-            value: Value::String(value.to_string()),
+            value: Value::String(value.to_owned()),
             op: OperationKind::Assert,
             element: ElementId::new(n),
             replica: ReplicaId::new(1),
@@ -203,11 +209,53 @@ fn run(dir: &Path, req: J) -> R<J> {
         .truncate(false)
         .open(dir.join("space.lock"))?;
     lock.lock()?;
+    let mode = match fs::read_to_string(dir.join("semantic-mode")) {
+        Ok(marker) if marker == "wp02-v1\n" => true,
+        Ok(_) => return Err("invalid semantic mode marker".into()),
+        Err(e) if e.kind() == io::ErrorKind::NotFound => false,
+        Err(e) => return Err(e.into()),
+    };
+    let doc = if mode {
+        semantic::document()
+    } else {
+        DSL.into()
+    };
     let path = dir.join("journal.sqlite");
     let mut svc = SqliteKernelService::open(&path)?;
     let schema = svc
-        .parse_document(ParseDocumentRequest { dsl: DSL.into() })?
+        .parse_document(ParseDocumentRequest { dsl: doc.clone() })?
         .schema;
+    // Numeric attribute positions are part of the experimental wire contract.
+    let base = [
+        "tuple.record",
+        "tuple.status",
+        "tuple.claim",
+        "request.receipt",
+    ];
+    let extra = [
+        "semantic.kind",
+        "semantic.scope",
+        "semantic.output",
+        "semantic.left",
+        "semantic.right",
+        "semantic.identity",
+        "semantic.target",
+        "semantic.publisher",
+        "semantic.source",
+    ];
+    let names = base
+        .iter()
+        .chain(extra.iter().take(if mode { extra.len() } else { 0 }));
+    for (i, name) in names.enumerate() {
+        if schema
+            .attributes
+            .get(&AttributeId::new(i as u64 + 1))
+            .map(|a| a.name.as_str())
+            != Some(*name)
+        {
+            return Err("experimental attribute mapping mismatch".into());
+        }
+    }
     let catalog = svc.schema_catalog()?;
     let schema_ref = match catalog.active {
         Some(a) if a.schema == schema => a.schema_ref,
@@ -255,8 +303,7 @@ fn run(dir: &Path, req: J) -> R<J> {
         return Err("clock rollback relative to journal".into());
     }
     let cut = SqliteJournal::open(&path)?.cut()?;
-    if op == "explain" {
-        let tid = str_at(&req, "tuple_id")?;
+    if op == "explain" || op == "semantic" {
         let at = match req.get("at") {
             None | Some(J::Null) => None,
             Some(v) => Some(v.as_u64().ok_or("invalid cut")?),
@@ -270,7 +317,17 @@ fn run(dir: &Path, req: J) -> R<J> {
                 return Err("not a committed batch end".into());
             }
         }
-        let rr = rows(&mut svc, at)?;
+        if op == "semantic" {
+            if !mode {
+                return Err("semantic mode not enabled".into());
+            }
+            let view = at.map_or_else(|| "current".into(), |n| format!("as_of e{n}"));
+            return Ok(
+                json!({"result":semantic::report(&mut svc,&doc,&view,space,at.or(cut.last_element.map(|e|e.0)))?,"replayed":false}),
+            );
+        }
+        let tid = str_at(&req, "tuple_id")?;
+        let rr = rows(&mut svc, &doc, at)?;
         let Some(r) = rr.iter().find(|r| r.record["tuple_id"] == tid) else {
             return Ok(json!({"result":{"status":"unknown","tuple_id":tid},"replayed":false}));
         };
@@ -284,7 +341,7 @@ fn run(dir: &Path, req: J) -> R<J> {
             "replayed":false}),
         );
     }
-    let rr = rows(&mut svc, None)?;
+    let rr = rows(&mut svc, &doc, None)?;
     if op == "read" {
         let pat = fields(&req, "pattern")?;
         let limit = match req.get("limit") {
@@ -327,6 +384,9 @@ fn run(dir: &Path, req: J) -> R<J> {
                 now,
             );
             batch.record(e, r.clone());
+            if mode {
+                semantic::project(&mut batch, e, &r, &rr)?;
+            }
             r
         }
         "claim" => {

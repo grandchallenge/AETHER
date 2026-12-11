@@ -1,0 +1,9 @@
+test_composition_and_retraction (__main__.Acceptance) ... ok
+test_invalid_inputs_and_ordinary_completion_not_evidence (__main__.Acceptance) ... verified 8 cuts, 17 publications, 4 publisher processes
+ok
+test_mode_cannot_change_existing_schema (__main__.Acceptance) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 22.617s
+
+OK

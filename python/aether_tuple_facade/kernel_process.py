@@ -87,3 +87,13 @@ class ExperimentalKernelBackend:
 
     def explain_at(self, tuple_id: str, cut: int) -> dict[str, Any]:
         return self.request({"op": "explain", "tuple_id": tuple_id, "at": cut})["result"]
+
+    @classmethod
+    def create_semantic(cls, executable: str | Path, directory: str | Path):
+        """Fresh isolated WP02 space; never migrate an existing WP01 journal."""
+        backend = cls.create(executable, directory)
+        (backend.directory / "semantic-mode").write_text("wp02-v1\n", encoding="ascii")
+        return backend
+
+    def semantic_report(self, cut: int | None = None) -> dict[str, Any]:
+        return self.request({"op": "semantic", "at": cut})["result"]

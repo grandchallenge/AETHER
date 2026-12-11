@@ -73,3 +73,5 @@ The current numbered ADR set is:
 - [0035: Federated Institutional Intelligence](0035-federated-institutional-intelligence.md)
 
 - [0036: Isolated experimental kernel-backed tuple interaction](0036-experimental-kernel-tuple-space.md)
+
+- [0037: Experimental semantic tuple composition](0037-experimental-semantic-tuple-composition.md)
