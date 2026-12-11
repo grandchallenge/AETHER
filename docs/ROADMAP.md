@@ -1,5 +1,8 @@
 # ROADMAP
 
+[WP03 preparation](../experiments/gcl-flagship/coordination-spaces-wp03/README.md) established an executable source-bound challenge candidate; qualify hard pre-dispatch model budget and solo-role nontriviality before freezing live independent-agent cohort. No further semantic infrastructure on this blocker.
+
+
 [WP02](ADR/0037-experimental-semantic-tuple-composition.md) adds bounded experimental contract composition and retraction. After review/admission, WP03 requires an enforceably budgeted, genuine independent-agent common-task comparison; functional fixtures do not suffice to evaluate institutional value.
 
 
