@@ -1,5 +1,8 @@
 # ROADMAP
 
+[WP02](ADR/0037-experimental-semantic-tuple-composition.md) adds bounded experimental contract composition and retraction. After review/admission, WP03 requires an enforceably budgeted, genuine independent-agent common-task comparison; functional fixtures do not suffice to evaluate institutional value.
+
+
 The Council-directed semantic coordination-space lane starts with [WP01](ADR/0036-experimental-kernel-tuple-space.md). Review and admit the isolated interaction surface before WP02 semantic composition; retain the three-arm comparison and enforceable execution-budget gate. Stop expansion absent incremental value.
 
 

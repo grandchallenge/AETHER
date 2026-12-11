@@ -1,5 +1,11 @@
 # KNOWN_LIMITATIONS
 
+## Experimental WP02 semantic interaction
+
+[WP02](../experiments/gcl-flagship/coordination-spaces-wp02/README.md) derives possibility from trusted assertions, not completed or certified results. Separate asserted evidence must be explicitly withdrawn; hypothetical methods do not establish its dependencies. No publisher authentication, exhaustive proof enumeration, minimal plan discovery or economic advantage qualified.
+
+
+
 ## Experimental coordination space
 
 [WP01](../experiments/gcl-flagship/coordination-spaces-wp01/README.md) is a trusted same-OS-user local process experiment. Cooperative locking, finite trusted-wall-clock leases, and separate directories are not hostile multi-tenant security, distributed consensus or production authority. Historical receipts are not live claims. Actual LLM execution-budget enforcement is not qualified.
