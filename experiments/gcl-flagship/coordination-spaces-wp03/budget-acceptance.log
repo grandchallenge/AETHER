@@ -1,0 +1,13 @@
+test_breach_latched (__main__.BudgetTests) ... ok
+test_concurrent_aggregate (__main__.BudgetTests) ... ok
+test_exact_and_agent (__main__.BudgetTests) ... ok
+test_invalid_amounts (__main__.BudgetTests) ... ok
+test_restart_and_unknown (__main__.BudgetTests) ... ok
+test_settlement (__main__.BudgetTests) ... ok
+test_unknown_late_receipt (__main__.BudgetTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 4.184s
+
+OK
+16 competing requests; 4 admitted; 12 refused; 100/100 reserved

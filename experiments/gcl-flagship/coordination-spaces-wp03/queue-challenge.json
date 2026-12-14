@@ -1,0 +1,359 @@
+{
+  "source_commit": "2ff09f0c8ee8c4b5ae08a69694629fb036e81096",
+  "cohort_sha256": "c5b0cce949da802eec9d72b796e75fcd7a9ef23ce1720830b3e985bda69acfdf",
+  "phase_issues": {
+    "A": 3212,
+    "B": 3225,
+    "C": 3238,
+    "D": 3251
+  },
+  "phase_project_items": {
+    "A": "PVTI_lADOB9Ao_c4BlwurzhIWrm0",
+    "B": "PVTI_lADOB9Ao_c4BlwurzhIWrsk",
+    "C": "PVTI_lADOB9Ao_c4BlwurzhIWrz4",
+    "D": "PVTI_lADOB9Ao_c4BlwurzhIWr6w"
+  },
+  "selected_ids": [
+    3,
+    4,
+    6,
+    8
+  ],
+  "records": [
+    {
+      "problem_id": 3,
+      "source_audit_issue": 1272,
+      "source_issue_body_sha256": "09b1302a7ca7ab4307c3df22ac31b3acc3889b7615aa823c6ed9e642bfa1f443",
+      "catalogue_status_at_lock": "open",
+      "literature_status_current": "SOURCE_CONFLICT__OAI26_FAMILY_159_PUBLISHER_PROOF_CLAIM__EXACT_GCL_REPLAY_NOT_ESTABLISHED",
+      "prior_work_to_reconcile": [
+        "grandchallenge/MATHSOLVE:work_packages/GCL_ERDOS3/FRONTIER.json",
+        "https://github.com/grandchallenge/MATHFORGE/issues/329",
+        "https://github.com/grandchallenge/MATHSOLVE/blob/240589bd2ad8ccc59f44a7c7e97c5ac7975be8a1/work_packages/GCL_ERDOS3/FRONTIER.json",
+        "https://github.com/grandchallenge/MATHSOLVE/blob/240589bd2ad8ccc59f44a7c7e97c5ac7975be8a1/work_packages/GCL_ERDOS3/CAMPAIGN.json",
+        "https://github.com/grandchallenge/MATHFORGE/issues/329#issuecomment-7219842518"
+      ],
+      "stage_work_items": {
+        "A": {
+          "task_id": "ERDOS-PV-0003-A",
+          "kind": "SOURCE_SCOPE_RECONCILIATION",
+          "issue_number": 3212,
+          "cohort_issue_number": 3212,
+          "work_status": "PROTECTED_ADMITTED",
+          "review_status": "ROLE_SCOPED_CRITICAL_PASS",
+          "evidence_refs": [
+            "governance/erdos_proof_verification/evidence/0003/A_SOURCE_SCOPE_RECONCILIATION_001.json",
+            "governance/erdos_proof_verification/evidence/0003/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+            "governance/erdos_proof_verification/evidence/0003/A_RETURN_BINDING_001.json",
+            "governance/erdos_proof_verification/evidence/0003/A_PROTECTED_CUSTODY_BINDING_001.json",
+            "governance/erdos_proof_verification/evidence/0003/A_CLAIM_RELEASE_001.json"
+          ],
+          "source_lock_receipt": "governance/erdos_proof_verification/evidence/0003/A_SOURCE_SCOPE_RECONCILIATION_001.json",
+          "semantic_equivalence_receipt": "governance/erdos_proof_verification/evidence/0003/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": "governance/erdos_proof_verification/evidence/0003/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+          "protected_admission_ref": "grandchallenge/MATH-PROGRAMME@7ce1ac7d8c765bda262869931181df00d706d499",
+          "blocker": "SOURCE_CONFLICT_REPAIR_REQUIRED__OAI26_FAMILY_159_EXACT_DECLARATION_MAPPING_AND_REPLAY"
+        },
+        "B": {
+          "task_id": "ERDOS-PV-0003-B",
+          "kind": "BOUNDED_MATHEMATICAL_VERIFICATION",
+          "issue_number": 3225,
+          "cohort_issue_number": 3225,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        },
+        "C": {
+          "task_id": "ERDOS-PV-0003-C",
+          "kind": "FORMAL_AND_ADVERSARIAL_REVIEW",
+          "issue_number": 3238,
+          "cohort_issue_number": 3238,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        },
+        "D": {
+          "task_id": "ERDOS-PV-0003-D",
+          "kind": "DOCUMENTARY_ADMISSION_AND_CLOSURE",
+          "issue_number": 3251,
+          "cohort_issue_number": 3251,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        }
+      }
+    },
+    {
+      "problem_id": 4,
+      "source_audit_issue": 1273,
+      "source_issue_body_sha256": "fdb7cba209436603d4ac4278e8efa21f6b0bf9a980d72b6439907e2ea5ea9937",
+      "catalogue_status_at_lock": "proved",
+      "literature_status_current": "PUBLISHED_PROOF_SOURCE_CHECKED__CONDITIONAL_INDEX_NORMALIZATION_FORMAL_REPLAY_OUTSTANDING",
+      "prior_work_to_reconcile": [
+        "https://github.com/grandchallenge/MATH-PROGRAMME/issues/2504"
+      ],
+      "stage_work_items": {
+        "A": {
+          "task_id": "ERDOS-PV-0004-A",
+          "kind": "SOURCE_SCOPE_RECONCILIATION",
+          "issue_number": 3212,
+          "cohort_issue_number": 3212,
+          "work_status": "PROTECTED_ADMITTED",
+          "review_status": "ROLE_SCOPED_CRITICAL_PASS",
+          "evidence_refs": [
+            "governance/erdos_proof_verification/evidence/0004/A_SOURCE_SCOPE_RECONCILIATION_001.json",
+            "governance/erdos_proof_verification/evidence/0004/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+            "governance/erdos_proof_verification/evidence/0004/A_RETURN_BINDING_001.json",
+            "governance/erdos_proof_verification/evidence/0004/A_PROTECTED_CUSTODY_BINDING_001.json",
+            "governance/erdos_proof_verification/evidence/0004/A_CLAIM_RELEASE_001.json"
+          ],
+          "source_lock_receipt": "governance/erdos_proof_verification/evidence/0004/A_SOURCE_SCOPE_RECONCILIATION_001.json",
+          "semantic_equivalence_receipt": "governance/erdos_proof_verification/evidence/0004/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": "governance/erdos_proof_verification/evidence/0004/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+          "protected_admission_ref": "grandchallenge/MATH-PROGRAMME@c0c0b876cccf71911a2928ca6670a1bf9768821b",
+          "blocker": "EXISTING_REVIEW_2504__CONDITIONAL_INDEX_NORMALIZATION_KERNEL_REPLAY_REQUIRED"
+        },
+        "B": {
+          "task_id": "ERDOS-PV-0004-B",
+          "kind": "BOUNDED_MATHEMATICAL_VERIFICATION",
+          "issue_number": 3225,
+          "cohort_issue_number": 3225,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        },
+        "C": {
+          "task_id": "ERDOS-PV-0004-C",
+          "kind": "FORMAL_AND_ADVERSARIAL_REVIEW",
+          "issue_number": 3238,
+          "cohort_issue_number": 3238,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        },
+        "D": {
+          "task_id": "ERDOS-PV-0004-D",
+          "kind": "DOCUMENTARY_ADMISSION_AND_CLOSURE",
+          "issue_number": 3251,
+          "cohort_issue_number": 3251,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        }
+      }
+    },
+    {
+      "problem_id": 6,
+      "source_audit_issue": 1275,
+      "source_issue_body_sha256": "616512d52f89061c4cca3357ef295348f1749232a0e89dd628e5ec2726335fd5",
+      "catalogue_status_at_lock": "proved",
+      "literature_status_current": "PUBLISHED_PROOF_SOURCE_CHECKED__EXTERNAL_HEADLINE_FORMAL_SOURCE_NOT_REPLAYED",
+      "prior_work_to_reconcile": [
+        "https://github.com/grandchallenge/MATH-PROGRAMME/issues/2514#issuecomment-6379797924",
+        "https://github.com/grandchallenge/MATH-PROGRAMME/issues/1275#issuecomment-7347960193"
+      ],
+      "stage_work_items": {
+        "A": {
+          "task_id": "ERDOS-PV-0006-A",
+          "kind": "SOURCE_SCOPE_RECONCILIATION",
+          "issue_number": 3212,
+          "cohort_issue_number": 3212,
+          "work_status": "PROTECTED_ADMITTED",
+          "review_status": "ROLE_SCOPED_CRITICAL_PASS",
+          "evidence_refs": [
+            "governance/erdos_proof_verification/evidence/0006/A_SOURCE_SCOPE_RECONCILIATION_001.json",
+            "governance/erdos_proof_verification/evidence/0006/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+            "governance/erdos_proof_verification/evidence/0006/A_RETURN_BINDING_001.json",
+            "governance/erdos_proof_verification/evidence/0006/A_PROTECTED_CUSTODY_BINDING_001.json",
+            "governance/erdos_proof_verification/evidence/0006/A_CLAIM_RELEASE_001.json"
+          ],
+          "source_lock_receipt": "governance/erdos_proof_verification/evidence/0006/A_SOURCE_SCOPE_RECONCILIATION_001.json",
+          "semantic_equivalence_receipt": "governance/erdos_proof_verification/evidence/0006/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": "governance/erdos_proof_verification/evidence/0006/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+          "protected_admission_ref": "grandchallenge/MATH-PROGRAMME@299a9165f62cafd4bb8de23160f6a5b55e9e7316",
+          "blocker": "EXACT_EXTERNAL_IMPORT_CLOSURE_AND_KERNEL_REPLAY_REQUIRED__HEADLINE_ONLY"
+        },
+        "B": {
+          "task_id": "ERDOS-PV-0006-B",
+          "kind": "BOUNDED_MATHEMATICAL_VERIFICATION",
+          "issue_number": 3225,
+          "cohort_issue_number": 3225,
+          "work_status": "PROTECTED_ADMITTED",
+          "review_status": "ROLE_SCOPED_CRITICAL_PASS",
+          "evidence_refs": [
+            "governance/erdos_proof_verification/evidence/0006/B_BOUNDED_EXTRACTION_REVIEW_001.json",
+            "governance/erdos_proof_verification/evidence/0006/B_EXTRACTION_CONTROLS_001.json",
+            "governance/erdos_proof_verification/evidence/0006/B_LOCAL_IMPORT_GRAPH_001.json",
+            "governance/erdos_proof_verification/evidence/0006/B_SEMANTIC_AND_DEPENDENCY_REVIEW_001.md",
+            "governance/erdos_proof_verification/evidence/0006/B_RETURN_BINDING_001.json",
+            "experiments/erdos_proof_verification/erdos0006_extraction.py",
+            "tests/test_erdos0006_extraction.py",
+            "governance/erdos_proof_verification/evidence/0006/B_PROTECTED_CUSTODY_BINDING_001.json"
+          ],
+          "source_lock_receipt": "governance/erdos_proof_verification/triage/0006.json",
+          "semantic_equivalence_receipt": "governance/erdos_proof_verification/evidence/0006/B_SEMANTIC_AND_DEPENDENCY_REVIEW_001.md",
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": "governance/erdos_proof_verification/evidence/0006/B_SEMANTIC_AND_DEPENDENCY_REVIEW_001.md",
+          "protected_admission_ref": "grandchallenge/MATH-PROGRAMME@eb8de82ea8da772315a843b5f6db96738445c734",
+          "blocker": "FULL_ANALYTIC_DEPENDENCY_TRUST_AND_EXACT_KERNEL_REPLAY_REQUIRED"
+        },
+        "C": {
+          "task_id": "ERDOS-PV-0006-C",
+          "kind": "FORMAL_AND_ADVERSARIAL_REVIEW",
+          "issue_number": 3238,
+          "cohort_issue_number": 3238,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        },
+        "D": {
+          "task_id": "ERDOS-PV-0006-D",
+          "kind": "DOCUMENTARY_ADMISSION_AND_CLOSURE",
+          "issue_number": 3251,
+          "cohort_issue_number": 3251,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        }
+      }
+    },
+    {
+      "problem_id": 8,
+      "source_audit_issue": 1277,
+      "source_issue_body_sha256": "cea428798893daf47408a36cd49ffa17aa946eaa068884efd368c211c6391af0",
+      "catalogue_status_at_lock": "disproved",
+      "literature_status_current": "UNKNOWN_AWAITING_SOURCE_CHECK",
+      "prior_work_to_reconcile": [],
+      "stage_work_items": {
+        "A": {
+          "task_id": "ERDOS-PV-0008-A",
+          "kind": "SOURCE_SCOPE_RECONCILIATION",
+          "issue_number": 3212,
+          "cohort_issue_number": 3212,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        },
+        "B": {
+          "task_id": "ERDOS-PV-0008-B",
+          "kind": "BOUNDED_MATHEMATICAL_VERIFICATION",
+          "issue_number": 3225,
+          "cohort_issue_number": 3225,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        },
+        "C": {
+          "task_id": "ERDOS-PV-0008-C",
+          "kind": "FORMAL_AND_ADVERSARIAL_REVIEW",
+          "issue_number": 3238,
+          "cohort_issue_number": 3238,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        },
+        "D": {
+          "task_id": "ERDOS-PV-0008-D",
+          "kind": "DOCUMENTARY_ADMISSION_AND_CLOSURE",
+          "issue_number": 3251,
+          "cohort_issue_number": 3251,
+          "work_status": "UNEXECUTED",
+          "review_status": "NOT_REVIEWED",
+          "evidence_refs": [],
+          "source_lock_receipt": null,
+          "semantic_equivalence_receipt": null,
+          "formal_replay_receipt": null,
+          "axiom_report_receipt": null,
+          "adversarial_review_receipt": null,
+          "protected_admission_ref": null,
+          "blocker": null
+        }
+      }
+    }
+  ],
+  "selection": "purposeful mixed-status tranche; provisional until solo and live runner gates"
+}
