@@ -1,0 +1,9 @@
+test_count_then_reserve_then_one_request (__main__.Contract) ... ok
+test_mismatch_halts_even_if_total_below_bound (__main__.Contract) ... ok
+test_no_generation_without_budget (__main__.Contract) ... ok
+test_unknown_no_retry (__main__.Contract) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.641s
+
+OK
