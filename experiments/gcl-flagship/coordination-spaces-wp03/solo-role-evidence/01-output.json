@@ -1,0 +1,10 @@
+[
+  {
+    "arguments": "{}",
+    "call_id": "call_4c34426e1a0b469086f60bc4e0b8142c",
+    "id": "fc_0736ebc7e7b16938016b225f35a7d087d187c0b01fbe69389b",
+    "name": "read_locked_source",
+    "status": "completed",
+    "type": "function_call"
+  }
+]

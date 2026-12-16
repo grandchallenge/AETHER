@@ -1,0 +1,22 @@
+{
+  "disposition": "VERIFIER_ONLY_RESOURCE_ADJUSTED_REPLAY",
+  "proof_unchanged": true,
+  "model_calls": 0,
+  "proof_sha256": "af517ba97b0a73dd46b243695c2f1399de0cd307d549a7bcf5d1b2037186faf3",
+  "address_space_gib": 12,
+  "lean_memory_mib": 1024,
+  "flags": [
+    "-j",
+    "1",
+    "-M",
+    "1024",
+    "-s",
+    "32768"
+  ],
+  "positive": {
+    "exit": null,
+    "timeout": true,
+    "stdout": ""
+  },
+  "pass": false
+}

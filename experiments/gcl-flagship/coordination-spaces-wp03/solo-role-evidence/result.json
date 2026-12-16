@@ -1,0 +1,136 @@
+{
+  "source_sha256": "5b58f12d30af44184a6ab39ed366d8da3cac27848ba5aec3fccd771b1c8181ae",
+  "receipts": [
+    {
+      "request_id": "ac362f8bdf344e699297b091ba47bf08",
+      "response_id": "resp_0736ebc7e7b16938016b225f34f40087d1bc41ab81b180f18a",
+      "model": "gpt-6-luna",
+      "input_bound": 83,
+      "output_bound": 2048,
+      "reserved": 2131,
+      "actual_input": 83,
+      "actual_output": 15,
+      "seconds": 1.1682700969977304,
+      "status": "completed"
+    },
+    {
+      "request_id": "eee265221a4b48fa88e6fe19398d97df",
+      "response_id": "resp_0444948a2f75ba31016b225f36972087d0873e57f3f943eafc",
+      "model": "gpt-6-luna",
+      "input_bound": 1326,
+      "output_bound": 2048,
+      "reserved": 3374,
+      "actual_input": 1326,
+      "actual_output": 402,
+      "seconds": 3.8487077899917495,
+      "status": "completed"
+    }
+  ],
+  "tool": {
+    "name": "read_locked_source",
+    "bytes": 4271,
+    "sha256": "5b58f12d30af44184a6ab39ed366d8da3cac27848ba5aec3fccd771b1c8181ae"
+  },
+  "qualification": "SOLO_ROLE_INCOMPLETE",
+  "failure": {
+    "qualification": "FAILED_OR_UNKNOWN",
+    "error_type": "ValueError",
+    "ledger": {
+      "halted": false,
+      "charged": 6253,
+      "rows": [
+        [
+          "40519517032942a4a953a7a7a6895aed",
+          "canary",
+          2111,
+          2111,
+          "unknown"
+        ],
+        [
+          "809102735ee14d8a84878684884e35db",
+          "canary",
+          2111,
+          2111,
+          "unknown"
+        ],
+        [
+          "a064fbad64634d149d0c04fff0e6bebc",
+          "canary",
+          2111,
+          127,
+          "settled"
+        ],
+        [
+          "ac362f8bdf344e699297b091ba47bf08",
+          "canary",
+          2131,
+          98,
+          "settled"
+        ],
+        [
+          "b2206efda03b4b16acaea963913dc06e",
+          "canary",
+          2111,
+          78,
+          "settled"
+        ],
+        [
+          "eee265221a4b48fa88e6fe19398d97df",
+          "canary",
+          3374,
+          1728,
+          "settled"
+        ]
+      ]
+    }
+  },
+  "ledger": {
+    "halted": false,
+    "charged": 6253,
+    "rows": [
+      [
+        "40519517032942a4a953a7a7a6895aed",
+        "canary",
+        2111,
+        2111,
+        "unknown"
+      ],
+      [
+        "809102735ee14d8a84878684884e35db",
+        "canary",
+        2111,
+        2111,
+        "unknown"
+      ],
+      [
+        "a064fbad64634d149d0c04fff0e6bebc",
+        "canary",
+        2111,
+        127,
+        "settled"
+      ],
+      [
+        "ac362f8bdf344e699297b091ba47bf08",
+        "canary",
+        2131,
+        98,
+        "settled"
+      ],
+      [
+        "b2206efda03b4b16acaea963913dc06e",
+        "canary",
+        2111,
+        78,
+        "settled"
+      ],
+      [
+        "eee265221a4b48fa88e6fe19398d97df",
+        "canary",
+        3374,
+        1728,
+        "settled"
+      ]
+    ]
+  },
+  "elapsed_seconds": 5.9831777829967905
+}

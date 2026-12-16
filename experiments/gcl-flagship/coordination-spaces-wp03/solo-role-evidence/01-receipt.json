@@ -1,0 +1,12 @@
+{
+  "request_id": "ac362f8bdf344e699297b091ba47bf08",
+  "response_id": "resp_0736ebc7e7b16938016b225f34f40087d1bc41ab81b180f18a",
+  "model": "gpt-6-luna",
+  "input_bound": 83,
+  "output_bound": 2048,
+  "reserved": 2131,
+  "actual_input": 83,
+  "actual_output": 15,
+  "seconds": 1.1682700969977304,
+  "status": "completed"
+}
