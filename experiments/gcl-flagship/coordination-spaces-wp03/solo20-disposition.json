@@ -1,0 +1,8 @@
+{
+  "original_status": "EXECUTION_FAILURE",
+  "original_retained": true,
+  "classification": "FULL_OUTPUT_RESERVATION_SETTLED_NO_COMPLETED_RESPONSE",
+  "exact_provider_completion_reason": "not retained by original adapter",
+  "tokens": 8555,
+  "action": "fresh independent solo80 under unchanged objective, one artifact per response, preserve safe provider completion metadata; no resend of either original request"
+}
