@@ -1,0 +1,10 @@
+{
+  "tool": "operator_schema_diagnostic",
+  "result": {
+    "accepted_valid_cases": 0,
+    "valid_cases": 3,
+    "rejected_invalid_cases": 15,
+    "invalid_cases": 15,
+    "public_interface": "The policy dictionary is keyed by str(problem_id). Inside each value are source_issue, disposition, proof_status, lean_status, certification_status, anchors. A row separately includes problem_id and evidence. The policy value does not contain problem_id. Check your checker against this public schema. No hidden fixtures are provided."
+  }
+}
