@@ -1,0 +1,8 @@
+test_guard (__main__.CompilerQualification) ... ok
+test_original_body_and_wrong_direction (__main__.CompilerQualification) ... {'positive': {'exit': 0, 'timeout': False, 'seconds': 0.2660996949998662, 'stdout_sha256': 'c8145ed78e16d1e4bb41b9dd160d26cb7715e128c6cc66edadd8cef4204a209c', 'stdout': "erdos4_tail_transfer {α : Type} [LE α] [LT α] (scale gap : Nat → α) (q : Nat → Nat) (T : Nat)\n  (htrans : ∀ {a b c : α}, a ≤ b → b < c → a < c) (hmono : ∀ (a b : Nat), T ≤ a → a ≤ b → scale a ≤ scale b)\n  (hq : ∀ (n : Nat), n ≤ q n) (hsource : ∀ (N : Nat), ∃ n, N ≤ n ∧ scale (q n) < gap n) (N : Nat) :\n  ∃ n, N ≤ n ∧ scale n < gap n\n'erdos4_tail_transfer' depends on axioms: [propext]\n"}, 'negative': {'exit': 1, 'timeout': False, 'seconds': 0.26655489500262775, 'stdout_sha256': '7226bb9e7b1cfb390e686134d8b4e774610b9d99f6d28c9cf2f6ed74baf6dca1', 'stdout': "/tmp/Test.lean:15:60: error: Application type mismatch: The argument\n  hq n\nhas type\n  q n ≤ n\nbut is expected to have type\n  n ≤ q n\nin the application\n  hmono n (q n) (Nat.le_trans (Nat.le_max_right N T) hn) (hq n)\nerdos4_tail_transfer {α : Type} [LE α] [LT α] (scale gap : Nat → α) (q : Nat → Nat) (T : Nat)\n  (htrans : ∀ {a b c : α}, a ≤ b → b < c → a < c) (hmono : ∀ (a b : Nat), T ≤ a → a ≤ b → scale a ≤ scale b)\n  (hq : ∀ (n : Nat), q n ≤ n) (hsource : ∀ (N : Nat), ∃ n, N ≤ n ∧ scale (q n) < gap n) (N : Nat) :\n  ∃ n, N ≤ n ∧ scale n < gap n\n'erdos4_tail_transfer' depends on axioms: [propext, sorryAx]\n"}, 'pass': True}
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.536s
+
+OK
