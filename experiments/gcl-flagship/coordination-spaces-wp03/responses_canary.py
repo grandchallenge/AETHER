@@ -33,6 +33,43 @@ def read_key():
         raise RuntimeError("invalid key file")
     return key
 
+# Retain only fixed-vocabulary diagnostics, never provider messages or bodies.
+ERROR_CODES = frozenset({
+    "insufficient_quota", "rate_limit_exceeded", "model_not_found",
+    "invalid_api_key", "invalid_request_error", "unsupported_parameter",
+    "unsupported_value", "server_error", "access_denied", "permission_denied",
+    "billing_hard_limit_reached", "context_length_exceeded",
+    "invalid_value", "invalid_type", "missing_required_parameter",
+})
+ERROR_PARAMS = frozenset({
+    "model", "max_output_tokens", "store", "tools", "input",
+    "tools[0].strict", "tools[0].parameters", "reasoning.effort",
+})
+
+class ProviderHTTPError(RuntimeError):
+    def __init__(self, status, body=b""):
+        super().__init__("provider request failed; no retry")
+        self.diagnostic = {"http_status": int(status)}
+        try:
+            err = json.loads(body).get("error", {})
+            for field, allowed in (("code", ERROR_CODES), ("type", ERROR_CODES),
+                                   ("param", ERROR_PARAMS)):
+                v = err.get(field)
+                if isinstance(v, str) and v in allowed:
+                    self.diagnostic[field] = v
+        except (ValueError, AttributeError, TypeError, UnicodeError):
+            pass
+
+class ResponseSizeError(RuntimeError):
+    pass
+
+def failure_receipt(exc, ledger):
+    result = {"qualification": "FAILED_OR_UNKNOWN",
+              "error_type": type(exc).__name__, "ledger": ledger.snapshot()}
+    if isinstance(exc, ProviderHTTPError):
+        result["provider"] = exc.diagnostic
+    return result
+
 def transport(key):
     def post(path, body):
         if path not in ("/v1/responses/input_tokens","/v1/responses"):
@@ -47,10 +84,14 @@ def transport(key):
                 "Accept":"application/json"})
             r=c.getresponse()
             if r.status!=200:
-                raise RuntimeError(f"provider HTTP {r.status}; no retry")
+                try:
+                    body = r.read(65537)
+                except (OSError, http.client.HTTPException):
+                    body = b""
+                raise ProviderHTTPError(r.status, body if len(body)<=65536 else b"")
             data=r.read(1048577)
             if len(data)>1048576:
-                raise RuntimeError("response byte cap")
+                raise ResponseSizeError("response byte cap")
             return json.loads(data)
         finally:
             c.close()
@@ -123,8 +164,7 @@ def main():
     try:
         print(json.dumps(canary(ledger,transport(key),SOURCE),indent=2))
     except Exception as e:
-        print(json.dumps({"qualification":"FAILED_OR_UNKNOWN","error_type":type(e).__name__,
-                          "ledger":ledger.snapshot()}))
+        print(json.dumps(failure_receipt(e,ledger)))
         raise SystemExit(1)
 if __name__=="__main__":
     main()
