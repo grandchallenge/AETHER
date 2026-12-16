@@ -1,0 +1,488 @@
+{
+  "format": "AETHER_WP03_SOURCE_PREFLIGHT/1",
+  "math_programme_head": "c5c48005aa7924026052892620e841dcd1c4da4b",
+  "entries": [
+    {
+      "name": "cohort-projection.json",
+      "bytes": 16935,
+      "sha256": "96386e19de946f53ca77b036841a386ed51f6701430a43aac8f0d58dc5a2fad9",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/coverage/cohorts/0001-0100.json",
+        "blob": "71c7239b95f9064f10405ccfab7faad104db5cdc",
+        "original_sha256": "c5b0cce949da802eec9d72b796e75fcd7a9ef23ce1720830b3e985bda69acfdf",
+        "projection": [
+          3,
+          4,
+          6,
+          8
+        ]
+      }
+    },
+    {
+      "name": "issue-1272.json",
+      "bytes": 19817,
+      "sha256": "2a2d3d9193d74f7626b593eaba5d999da1bd120212c9299dda10dbd83c8d6fb2",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "issue": 1272,
+        "snapshot_updated_at": "2026-10-30T11:06:23Z"
+      }
+    },
+    {
+      "name": "issue-1273.json",
+      "bytes": 12970,
+      "sha256": "9ed244abab53f270e50272413c125de66a04149c69addfeb33336f599a49eae6",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "issue": 1273,
+        "snapshot_updated_at": "2026-10-18T11:22:28Z"
+      }
+    },
+    {
+      "name": "issue-1275.json",
+      "bytes": 22671,
+      "sha256": "9d1c7fea2d9fbbbb65da1743231ab2a0dbc0ac58f10906f33a97fc1e8f523ac2",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "issue": 1275,
+        "snapshot_updated_at": "2026-12-02T14:05:06Z"
+      }
+    },
+    {
+      "name": "issue-1277.json",
+      "bytes": 13021,
+      "sha256": "8f07f156373a6fa793fce29f1475b746fe4d49d7d2581d21e6de626906e0c0c2",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "issue": 1277,
+        "snapshot_updated_at": "2026-10-30T23:20:19Z"
+      }
+    },
+    {
+      "name": "issue-2504.json",
+      "bytes": 5795,
+      "sha256": "4bc8e3ab2c2a40c163fd799a29e6cd5965b481a7d4cc81c1827232a4405c96ac",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "issue": 2504,
+        "snapshot_updated_at": "2026-11-29T22:01:16Z"
+      }
+    },
+    {
+      "name": "issue-3212.json",
+      "bytes": 121151,
+      "sha256": "7a357e50a3c4feb57f55f7a840ae124bf839d22f65c88906a9998b428ac914de",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "issue": 3212,
+        "snapshot_updated_at": "2026-12-04T12:23:46Z"
+      }
+    },
+    {
+      "name": "issue-3225.json",
+      "bytes": 18644,
+      "sha256": "2268babdbc11e4562729116cf033dc24f05f26a311ff061e46cf6e14d8eb3290",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "issue": 3225,
+        "snapshot_updated_at": "2026-12-06T09:10:37Z"
+      }
+    },
+    {
+      "name": "issue-3238.json",
+      "bytes": 14555,
+      "sha256": "130c4b34321e5e3f591967797bcab897e0badb04d28a0c6f48fc2ee30050bccf",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "issue": 3238,
+        "snapshot_updated_at": "2026-12-03T10:23:37Z"
+      }
+    },
+    {
+      "name": "issue-3251.json",
+      "bytes": 24875,
+      "sha256": "a6f0d85afd1afc98a265ef26ac0d6a947f21b9d20373f3edff79f302d4b75f17",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "issue": 3251,
+        "snapshot_updated_at": "2026-11-27T06:39:08Z"
+      }
+    },
+    {
+      "name": "issue-3264.json",
+      "bytes": 7884,
+      "sha256": "f8647b89604e2e116e2cea048b8393911729e61ec19cf6a8a0e761ff754dcbac",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "issue": 3264,
+        "snapshot_updated_at": "2026-11-21T20:47:12Z"
+      }
+    },
+    {
+      "name": "p0003-A-00-A_SOURCE_SCOPE_RECONCILIATION_001.json",
+      "bytes": 6851,
+      "sha256": "0307e0349be818ee23c1f4b88c1ae5c2d55a5a6f0ee2f9a3367f74d753b4eba9",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0003/A_SOURCE_SCOPE_RECONCILIATION_001.json",
+        "blob": "8a25dfb508fd7a5323bf2654af04e9b7e6afa47a"
+      }
+    },
+    {
+      "name": "p0003-A-01-A_SOURCE_AND_DRIFT_REVIEW_001.md",
+      "bytes": 3486,
+      "sha256": "0303ffcd1103560909150bf7bd881c5b1822a4361c18a2ceda0d68b0705fb01d",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0003/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+        "blob": "7bd305fa498ec6e09d011efc1371224cdcc23a70"
+      }
+    },
+    {
+      "name": "p0003-A-02-A_RETURN_BINDING_001.json",
+      "bytes": 684,
+      "sha256": "6115b2e8451c21d2d0eff85bf174cb7a0ecc273f37e998019127879a7353e7bb",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0003/A_RETURN_BINDING_001.json",
+        "blob": "735b5cb3b9676080da27109a737e71b02568cbb1"
+      }
+    },
+    {
+      "name": "p0003-A-03-A_PROTECTED_CUSTODY_BINDING_001.json",
+      "bytes": 2028,
+      "sha256": "854a77353f9e9275e2580d65f2f22501ee254985144f73b1efc2f9bf45178ff2",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0003/A_PROTECTED_CUSTODY_BINDING_001.json",
+        "blob": "5339e836a95365d3eaee7ac60fc2b9aba67d253a"
+      }
+    },
+    {
+      "name": "p0003-A-04-A_CLAIM_RELEASE_001.json",
+      "bytes": 777,
+      "sha256": "3ab23ab1a91befef9750f60fe018551f5cb607a2babeb3a82dc0caa252628dee",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0003/A_CLAIM_RELEASE_001.json",
+        "blob": "3fb77ebbd3f1d5911083b4d6cf7611ac5ef55731"
+      }
+    },
+    {
+      "name": "p0003-exact-CORPUS_159_161_COMPARATOR_RECEIPT_LEDGER.json",
+      "bytes": 3377,
+      "sha256": "29d4744a25d67700f8c7ce6c724617ebf10efd9cba9321ec0cd31cab961c372e",
+      "origin": {
+        "repo": "grandchallenge/MATHFORGE",
+        "ref": "d1e671f9862965977e7d5d1e4523148d16d37b27",
+        "path": "sources/OPENAI-MATH-2026/CORPUS_159_161_COMPARATOR_RECEIPT_LEDGER.json",
+        "blob": "f23aef7ced3d8edea73b954db3b3c748bf484b4e"
+      }
+    },
+    {
+      "name": "p0003-exact-Conclusions.lean",
+      "bytes": 1743,
+      "sha256": "db1b84d9dfc899abaf754be06c83fe99bc999d29556b6d3ef431b3607c89d603",
+      "origin": {
+        "repo": "openai/math",
+        "ref": "3344da59991ed94f9ba711217b29c1d760badfa6",
+        "path": "lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean",
+        "blob": "ca90287d54ff26e7a16e531b342974726f369327"
+      }
+    },
+    {
+      "name": "p0003-exact-ErdosReciprocal.json",
+      "bytes": 344,
+      "sha256": "fc7ad13638f1f8aa6eca513e64c871a533a0b07a3b0eadd4ada0df6585eb4a2d",
+      "origin": {
+        "repo": "openai/math",
+        "ref": "3344da59991ed94f9ba711217b29c1d760badfa6",
+        "path": "lean/ComparatorChallenges/ErdosReciprocal.json",
+        "blob": "a45f490fd89777caab153921c84896d564f7b77f"
+      }
+    },
+    {
+      "name": "p0003-exact-FORMALIZATION_CROSSWALK.json",
+      "bytes": 103387,
+      "sha256": "3f91ca26bd219f69914ec57c5bd36cb25ea5cd3f087f759ec62370e28e7a5b89",
+      "origin": {
+        "repo": "grandchallenge/MATHFORGE",
+        "ref": "d1e671f9862965977e7d5d1e4523148d16d37b27",
+        "path": "sources/OPENAI-MATH-2026/FORMALIZATION_CROSSWALK.json",
+        "blob": "5fc50adc9430a91f22f1c3913bdfec62fe75acda"
+      }
+    },
+    {
+      "name": "p0003-frozen-statement.lean",
+      "bytes": 1154,
+      "sha256": "88ffd7b3ff38d2b93dba7585bd605334ddbccd29193608883fbadf6f581a48ea",
+      "origin": {
+        "repo": "google-deepmind/formal-conjectures",
+        "ref": "85f863718beeec7b58a3a1926ee92e3472bc2020",
+        "path": "FormalConjectures/ErdosProblems/3.lean",
+        "blob": "8aa8d4234cd14fbf0c300bba2aca61a09d317fc5"
+      }
+    },
+    {
+      "name": "p0004-A-00-A_SOURCE_SCOPE_RECONCILIATION_001.json",
+      "bytes": 3581,
+      "sha256": "006aaa77290032a9e31adcb98b5d893af64240bdd05a0c742fedd0787d5f0c06",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0004/A_SOURCE_SCOPE_RECONCILIATION_001.json",
+        "blob": "0bece3f74ddba19a0f71f38096252812efeb429c"
+      }
+    },
+    {
+      "name": "p0004-A-01-A_SOURCE_AND_DRIFT_REVIEW_001.md",
+      "bytes": 4271,
+      "sha256": "5b58f12d30af44184a6ab39ed366d8da3cac27848ba5aec3fccd771b1c8181ae",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0004/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+        "blob": "87d6a08cbd83a9568c747e010e7dbe92aba3beae"
+      }
+    },
+    {
+      "name": "p0004-A-02-A_RETURN_BINDING_001.json",
+      "bytes": 684,
+      "sha256": "d1294e08657d834c932c67078c96264b4c2cb5f19adeea895fb3180cc73e31d1",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0004/A_RETURN_BINDING_001.json",
+        "blob": "9416d45efef7a14ee276dbe74c2d77e6220e55a4"
+      }
+    },
+    {
+      "name": "p0004-A-03-A_PROTECTED_CUSTODY_BINDING_001.json",
+      "bytes": 1786,
+      "sha256": "1dbe242639a44ce2b0e6458e335ff063ae2997ff9e89a01f322f22db485905ac",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0004/A_PROTECTED_CUSTODY_BINDING_001.json",
+        "blob": "add973e6a7655a56d67d5840e53aa16f166c135a"
+      }
+    },
+    {
+      "name": "p0004-A-04-A_CLAIM_RELEASE_001.json",
+      "bytes": 725,
+      "sha256": "e8784dbb3e33739fc038684fdfc6d107fc621c84ce4ad77d21fbabd9d98aa72e",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0004/A_CLAIM_RELEASE_001.json",
+        "blob": "355acd47597ad63c5754a0f063882498fc7d7178"
+      }
+    },
+    {
+      "name": "p0004-frozen-statement.lean",
+      "bytes": 1412,
+      "sha256": "1b8063f517467f332ba8685dee7278a7f44542f4861f8bba0d21c92127528eca",
+      "origin": {
+        "repo": "google-deepmind/formal-conjectures",
+        "ref": "85f863718beeec7b58a3a1926ee92e3472bc2020",
+        "path": "FormalConjectures/ErdosProblems/4.lean",
+        "blob": "69adc359624c27cc4273e7bc704e71095953e518"
+      }
+    },
+    {
+      "name": "p0006-A-00-A_SOURCE_SCOPE_RECONCILIATION_001.json",
+      "bytes": 6688,
+      "sha256": "2fd8de4f511887c8fa604bf4d3abe3a39ae97809bfef9fd24f40d88738800514",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0006/A_SOURCE_SCOPE_RECONCILIATION_001.json",
+        "blob": "4ac5cda29ce8013086818ed262102c25be917686"
+      }
+    },
+    {
+      "name": "p0006-A-01-A_SOURCE_AND_DRIFT_REVIEW_001.md",
+      "bytes": 6015,
+      "sha256": "9641b475e9bd88406e35c4128b2d010f2da802760c92fe6ad82165e0285964e9",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0006/A_SOURCE_AND_DRIFT_REVIEW_001.md",
+        "blob": "4041dd5d9f4df31eaa8bc83201dd07693a8cb4ab"
+      }
+    },
+    {
+      "name": "p0006-A-02-A_RETURN_BINDING_001.json",
+      "bytes": 684,
+      "sha256": "d169857a8bfc8455c84d703be0ed8634a798d47623798907863219bc3b6cef29",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0006/A_RETURN_BINDING_001.json",
+        "blob": "7f0700699cefd6ae3f158fe318d7b00fec1d4ead"
+      }
+    },
+    {
+      "name": "p0006-A-03-A_PROTECTED_CUSTODY_BINDING_001.json",
+      "bytes": 2297,
+      "sha256": "0ce29aca1ba32e6879bc4f711992a48603415224afad7c79427d39fcb7f180a1",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0006/A_PROTECTED_CUSTODY_BINDING_001.json",
+        "blob": "012b3308806a97adf26d3054a178978f00608e37"
+      }
+    },
+    {
+      "name": "p0006-A-04-A_CLAIM_RELEASE_001.json",
+      "bytes": 691,
+      "sha256": "5334986ba325a1a9e0a0d3af83f48f2047515991684e76f1565cfff0acf56757",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0006/A_CLAIM_RELEASE_001.json",
+        "blob": "084409131912eb473e0610594a1b318faeb7f765"
+      }
+    },
+    {
+      "name": "p0006-B-00-B_BOUNDED_EXTRACTION_REVIEW_001.json",
+      "bytes": 3740,
+      "sha256": "7963bbe2e5fad57668ef8b5fb7358b42a2c52a7846df60459891bce68bf0aeb6",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0006/B_BOUNDED_EXTRACTION_REVIEW_001.json",
+        "blob": "5d2206a369d19457ddd90ae84f7a3bc5c9374f87"
+      }
+    },
+    {
+      "name": "p0006-B-01-B_EXTRACTION_CONTROLS_001.json",
+      "bytes": 570,
+      "sha256": "999578c1a9a3c0b44777e0729db85faf88255de49ce2754651c054c895181043",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0006/B_EXTRACTION_CONTROLS_001.json",
+        "blob": "d287b97344f9ae9fccfcbf780e0bf1e6e241c4bb"
+      }
+    },
+    {
+      "name": "p0006-B-02-B_LOCAL_IMPORT_GRAPH_001.json",
+      "bytes": 34595,
+      "sha256": "ff28f2bcaf74eb03674d281de6da2228a2a789baddeb4766330d604344267663",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0006/B_LOCAL_IMPORT_GRAPH_001.json",
+        "blob": "e06be856b9e329b078fa4d9ac14cebb2b82dedbd"
+      }
+    },
+    {
+      "name": "p0006-B-03-B_SEMANTIC_AND_DEPENDENCY_REVIEW_001.md",
+      "bytes": 6226,
+      "sha256": "3357d1b76b2b67273381d387241f2be9c0091a88a90d92c688b9a154b7877bc4",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0006/B_SEMANTIC_AND_DEPENDENCY_REVIEW_001.md",
+        "blob": "952f452a89575de60e5709f870b5109d1c316e8f"
+      }
+    },
+    {
+      "name": "p0006-B-04-B_RETURN_BINDING_001.json",
+      "bytes": 679,
+      "sha256": "40028bdde518c7d4441ed6e46a2a00702b8d0447084e73085a63b512d1ebaad5",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0006/B_RETURN_BINDING_001.json",
+        "blob": "dcca2422a2892ad546fa917902254fceb26dbb4e"
+      }
+    },
+    {
+      "name": "p0006-B-05-erdos0006_extraction.py",
+      "bytes": 4898,
+      "sha256": "ef0d7b09c8ce15496ca140ef3fcf18f5ea0da88af3ccf82c6f1b71b573ccb42a",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "experiments/erdos_proof_verification/erdos0006_extraction.py",
+        "blob": "257dbb43f0ba4ebf78287fb15197dd6a3a3bd390"
+      }
+    },
+    {
+      "name": "p0006-B-06-test_erdos0006_extraction.py",
+      "bytes": 714,
+      "sha256": "1f3c7930935421e7acb3b52db674e95b35534632bc278657b2e600dd0b9bfea4",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "tests/test_erdos0006_extraction.py",
+        "blob": "8d8ce30d8607fca158a8d4f63745a522cb52a229"
+      }
+    },
+    {
+      "name": "p0006-B-07-B_PROTECTED_CUSTODY_BINDING_001.json",
+      "bytes": 3105,
+      "sha256": "692834be4f7a73265fb76f4da1008267455fe02bce6cf91a9a7eee46761dc01e",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_proof_verification/evidence/0006/B_PROTECTED_CUSTODY_BINDING_001.json",
+        "blob": "bff16d62fa53ba5c8b3d950d1764ae70bace7ba0"
+      }
+    },
+    {
+      "name": "p0006-exact-headline.lean",
+      "bytes": 6102,
+      "sha256": "d3a81122977b657f0d2c39b4a080603d30311695365e7263b9012dbe2cd27348",
+      "origin": {
+        "repo": "plby/lean-proofs",
+        "ref": "8822f7ddef30fadbd92e1c6ab4ed897af356af5e",
+        "path": "src/latest/ErdosProblems/Erdos6.lean",
+        "blob": "f6dd1fdfd7d2ab4115ddb9e4694b3251ee6418bb"
+      }
+    },
+    {
+      "name": "p0006-exact-primegap.lean",
+      "bytes": 3377,
+      "sha256": "11c9daa67f3ab991b782ead3e6c19d843ae8b5e05341cf729e58a39d87b704bf",
+      "origin": {
+        "repo": "frenzymath/FormalPantheon",
+        "ref": "ffbb65c21afc8a36ace67720f1b0df1c63d26bd1",
+        "path": "BoundedGaps/BoundedGaps/Statement.lean",
+        "blob": "736a0c8b97b0da0d40331be0c4a4f4fab4403286"
+      }
+    },
+    {
+      "name": "p0006-frozen-statement.lean",
+      "bytes": 2197,
+      "sha256": "7c2c6666fc7dc4b7695d902054bc097e67c2af21f6ecd808a120d30a449e90ee",
+      "origin": {
+        "repo": "google-deepmind/formal-conjectures",
+        "ref": "85f863718beeec7b58a3a1926ee92e3472bc2020",
+        "path": "FormalConjectures/ErdosProblems/6.lean",
+        "blob": "634e4eb0e9ad90283a1aee83064f312c03f130d8"
+      }
+    },
+    {
+      "name": "p0008-editorial.md",
+      "bytes": 3064,
+      "sha256": "5f0bff0a893209b1b3b7da8cc8a105fd0a1dd9890bd7b8cc9af6e9c81f1fc341",
+      "origin": {
+        "repo": "grandchallenge/MATH-PROGRAMME",
+        "ref": "c5c48005aa7924026052892620e841dcd1c4da4b",
+        "path": "governance/erdos_compendium/editorial/0008.md",
+        "blob": "111bcad6eaf8d704debb61fb4b40b123e9685a5c"
+      }
+    }
+  ],
+  "boundary": "Candidate solo preflight common sources. Primary analytic results are explicit hypotheses, not replayed. No hidden oracle or previous AETHER proof body."
+}
