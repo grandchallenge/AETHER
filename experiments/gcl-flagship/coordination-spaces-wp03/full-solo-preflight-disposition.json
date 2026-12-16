@@ -1,0 +1,54 @@
+{
+  "disposition": "ALL_FOUR_ARTIFACT_CLASSES_VERIFIED_AFTER_INTERVENTION__CLEAN_COMPARISON_UNQUALIFIED",
+  "original_solo20": "EXECUTION_FAILURE",
+  "original_solo80": "ACTIVE_WITH_CHECKER_GUARD_REJECTION_AT_ROUND_12",
+  "trial_tokens": 69009,
+  "budget": 900000,
+  "remaining": 830991,
+  "sessions": [
+    {
+      "id": "solo20",
+      "requests": 2,
+      "charged": 8555,
+      "settled": 8555
+    },
+    {
+      "id": "solo80",
+      "requests": 12,
+      "charged": 60454,
+      "settled": 60454
+    }
+  ],
+  "solo20_active_seconds": 31.42934743099613,
+  "solo80_active_seconds": 104.16281562409131,
+  "artifact_hashes": {
+    "rows": {
+      "sha256": "9c36f6af428de90dd8219016e486d149fe299789efd522bb4cfeda6ce2c816ed",
+      "relative_path": "solo80/round-07/tool-00/rows-candidate.txt"
+    },
+    "proof4": {
+      "sha256": "4d903024a8ed26adaefb662c6283776928bd5e82b0e4d7a21ef73c2b60352c28",
+      "relative_path": "solo80/round-06/tool-00/proof4-candidate.txt"
+    },
+    "proof6": {
+      "sha256": "0e43289b2d0959366bdae9cec8ad7b64ddadb58663cc9d0ba1460ec9d1d4f52e",
+      "relative_path": "solo80/round-08/tool-00/proof6-candidate.txt"
+    },
+    "checker": {
+      "sha256": "b2ca332b4b28bf6cb26fec2fb5a60d717d044db001567ba50f7858fce79ef897",
+      "relative_path": "solo80/round-12/tool-00/checker-candidate.txt"
+    }
+  },
+  "reference_verification": {
+    "proof4": "kernel [propext, Quot.sound], weakened hypothesis exit 1",
+    "proof6": "kernel [propext, Quot.sound], changed hypothesis replay exit 1",
+    "rows": "exact 4-row source policy passed",
+    "checker": "18/18 controls after allowing isdigit in separate verifier-only replay; original guard failure retained"
+  },
+  "collective_arms_dispatched": 0,
+  "actual_dollar_billing": "not independently reconciled",
+  "claim_boundary": "conditional bounded sublemmas only; no full mathematical proof, certification, collective economics or clean matched baseline",
+  "private_evidence_manifest_sha256": "06b13437595b214d87ca4ac92e3663c6a16290cfe90cd459c866841c4a2981f5",
+  "private_evidence_files": 167,
+  "private_evidence_bytes": 3277888
+}
