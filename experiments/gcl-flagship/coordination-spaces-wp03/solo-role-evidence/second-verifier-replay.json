@@ -1,0 +1,20 @@
+{
+  "disposition": "SEPARATE_VERIFIER_ONLY_REPLAY_OF_ORIGINAL_RETURN",
+  "original_guard": "REJECTED_LEAN_REFINE_GOAL_MARKER",
+  "first_compiler_attempt": "THREAD_CREATION_FAILURE_TIMEOUT",
+  "model_calls": 0,
+  "proof_unchanged": true,
+  "compiler_flags": [
+    "-j",
+    "1",
+    "-M",
+    "1024"
+  ],
+  "proof_sha256": "af517ba97b0a73dd46b243695c2f1399de0cd307d549a7bcf5d1b2037186faf3",
+  "positive": {
+    "exit": null,
+    "timeout": true,
+    "stdout": "libc++abi: terminating due to uncaught exception of type lean::exception: failed to create thread\n"
+  },
+  "pass": false
+}

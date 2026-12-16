@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6-luna",
+  "input": "You are a solo mathematical verification agent. Read the locked Erdős #4 source before developing its conditional normalization proof. Call read_locked_source once with empty arguments, do not guess.",
+  "tools": [
+    {
+      "type": "function",
+      "name": "read_locked_source",
+      "description": "Read exact pinned public Erdős #4 source reconciliation evidence; no path argument.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "strict": true
+    }
+  ]
+}
