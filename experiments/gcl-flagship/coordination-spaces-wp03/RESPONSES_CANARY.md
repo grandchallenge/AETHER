@@ -17,3 +17,9 @@ Local test:
 
 After protected admission and explicit live authorization, from this reviewed worktree with the local credential:
     timeout 150 python3 experiments/gcl-flagship/coordination-spaces-wp03/responses_canary.py --live
+
+## Live attempt, 2026-12-16
+
+Human Steward explicitly authorized the bounded canary with a US$1 spending ceiling. The designated CHAD credential passed owner/type/private-mode/size checks without disclosure. PR #195 admitted at d81290ece0274dcc8a9c2529f496b2b10a8515a0, exact scoped readback. Initial execution command rejected at transport; no ledger or request created. A subsequent accepted invocation obtained an input count of 63, reserved 2111 tokens (63+2048), and stopped on RuntimeError during the first generation request. One reservation remains unknown and fully charged in the retained private ledger. Local receipt 79b62e6242244d7a9817b129d2391eb9. No second generation or tool invocation, no automatic retry; actual provider usage/spend unknown. Successful token counting does not establish permission or quota for generation. Original code omitted HTTP status and masked the exact cause, which cannot be recovered from the recorded receipt. No live qualification claim.
+
+Diagnostic-only correction: bounded HTTP error body parsed locally; return only HTTP status and fixed allowlisted error code/type/parameter. No raw messages, arbitrary provider strings, response bodies, key values or request headers logged. Distinguish response-size failure. Six adapter tests and seven existing ledger tests passed offline (receipt a3d19bbe44b24e36932ae35e7ae6ee19). Preserve failed reservation; no additional provider requests under this attempt. Any subsequent live attempt requires explicit reauthorization under the stop-on-failure contract, fresh receipts and cumulative accounting including the unknown 2111 reservation. Do not require a replacement credential merely because this generation failed.
