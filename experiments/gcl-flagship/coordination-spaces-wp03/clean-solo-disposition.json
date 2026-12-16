@@ -1,0 +1,131 @@
+{
+  "disposition": "CLEAN_SOLO_INCOMPLETE__OUTPUT_CAP_AND_COMPILER_INTERFACE_FAILURE",
+  "frozen_commit": "52e94359c27d28c82c986cea1027216dc96bdefc",
+  "source_packet": "same 44 pinned objects as PR 200",
+  "session_cap": 20000,
+  "session_charged": 9296,
+  "trial_charged": 78305,
+  "remaining": 821695,
+  "all_requests_settled": true,
+  "rounds": [
+    {
+      "round": 1,
+      "status": "completed",
+      "incomplete_details": null,
+      "usage": {
+        "input_tokens": 375,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 269,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 644
+      }
+    },
+    {
+      "round": 2,
+      "status": "completed",
+      "incomplete_details": null,
+      "usage": {
+        "input_tokens": 1968,
+        "input_tokens_details": {
+          "cache_write_tokens": 1965,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1965
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 351,
+        "output_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "total_tokens": 2319
+      }
+    },
+    {
+      "round": 3,
+      "status": "completed",
+      "incomplete_details": null,
+      "usage": {
+        "input_tokens": 433,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1587,
+        "output_tokens_details": {
+          "reasoning_tokens": 1246
+        },
+        "total_tokens": 2020
+      }
+    },
+    {
+      "round": 4,
+      "status": "completed",
+      "incomplete_details": null,
+      "usage": {
+        "input_tokens": 871,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 650,
+        "output_tokens_details": {
+          "reasoning_tokens": 339
+        },
+        "total_tokens": 1521
+      }
+    },
+    {
+      "round": 5,
+      "status": "incomplete",
+      "incomplete_details": {
+        "reason": "max_output_tokens"
+      },
+      "usage": {
+        "input_tokens": 744,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2048,
+        "output_tokens_details": {
+          "reasoning_tokens": 1828
+        },
+        "total_tokens": 2792
+      }
+    }
+  ],
+  "active_seconds": 45.0760755680094,
+  "passed": [
+    "rows"
+  ],
+  "rows_sha256": "93dae8678ba7db3e35989c7e955bf1de66f72f591675db9ca24fbec111d14c0c",
+  "guard_diagnostic": "round 4 rejected semicolon (U+003B)",
+  "archive_files": 33,
+  "archive_bytes": 174900,
+  "manifest_sha256": "9c81b69b592398bd6e3963ca860940ecd41d6bfa11eac5dcf4148406c38f5aa0",
+  "collective_arms_dispatched": 0,
+  "operator_interventions": 0,
+  "billing": "not independently reconciled"
+}
