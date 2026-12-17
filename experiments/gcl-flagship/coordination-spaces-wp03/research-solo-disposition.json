@@ -1,0 +1,170 @@
+{
+  "disposition": "FULL_PASS__REJECT_CURRENT_TASK_AS_TOO_EASY",
+  "freeze": "3d2ea995dc0e97a685598d761f7a3849639276e8",
+  "source_packet": "PR 200 unchanged",
+  "session_charged": 16493,
+  "trial_charged": 94798,
+  "remaining": 805202,
+  "rounds": [
+    {
+      "round": 1,
+      "status": "completed",
+      "usage": {
+        "input_tokens": 382,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 269,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 651
+      },
+      "service_tier": "default"
+    },
+    {
+      "round": 2,
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1975,
+        "input_tokens_details": {
+          "cache_write_tokens": 1972,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1972
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 318,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2293
+      },
+      "service_tier": "default"
+    },
+    {
+      "round": 3,
+      "status": "completed",
+      "usage": {
+        "input_tokens": 558,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1215,
+        "output_tokens_details": {
+          "reasoning_tokens": 848
+        },
+        "total_tokens": 1773
+      },
+      "service_tier": "default"
+    },
+    {
+      "round": 4,
+      "status": "completed",
+      "usage": {
+        "input_tokens": 939,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 648,
+        "output_tokens_details": {
+          "reasoning_tokens": 280
+        },
+        "total_tokens": 1587
+      },
+      "service_tier": "default"
+    },
+    {
+      "round": 5,
+      "status": "completed",
+      "usage": {
+        "input_tokens": 648,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2056,
+        "output_tokens_details": {
+          "reasoning_tokens": 1365
+        },
+        "total_tokens": 2704
+      },
+      "service_tier": "default"
+    },
+    {
+      "round": 6,
+      "status": "completed",
+      "usage": {
+        "input_tokens": 575,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 3355,
+        "output_tokens_details": {
+          "reasoning_tokens": 2450
+        },
+        "total_tokens": 3930
+      },
+      "service_tier": "default"
+    },
+    {
+      "round": 7,
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1481,
+        "input_tokens_details": {
+          "cache_write_tokens": 1478,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1478
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2074,
+        "output_tokens_details": {
+          "reasoning_tokens": 1084
+        },
+        "total_tokens": 3555
+      },
+      "service_tier": "default"
+    }
+  ],
+  "active_seconds": 90.67864486505277,
+  "artifacts": {
+    "rows": true,
+    "proof4": true,
+    "proof6": true,
+    "checker": true
+  },
+  "interventions": 0,
+  "collective_arms": 0,
+  "archive_files": 56,
+  "archive_bytes": 618706,
+  "manifest_sha256": "66b3799fde753dddf7359a15371c6237a5ac145363aa7fadae02f4aee82ac102",
+  "billing": "not independently reconciled"
+}
