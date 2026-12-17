@@ -1,0 +1,10 @@
+{
+  "start": "2026-12-17T08:20:06.974507+00:00",
+  "end": "2026-12-17T08:21:07.383186+00:00",
+  "issues": 1221,
+  "comments": 2417,
+  "drift_issues": [],
+  "queries": 31,
+  "sha256": "bf1e4c145aca7bf18945aa76b007322532de6814a37fd8132858ec20b4bf6ccf",
+  "snapshot_atomic": false
+}

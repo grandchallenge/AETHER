@@ -1,0 +1,1394 @@
+{
+  "capture.json": {
+    "bytes": 544,
+    "sha256": "4ee80fd714ea0f86d3c863473efc8164bc16abb5861001d4f8676a2cdcaab38b"
+  },
+  "comment-batches/0000.json": {
+    "bytes": 389637,
+    "sha256": "3e39cea233955222230e29d8514e0f4a53038cb464e60f963eaebeddbafa03b8"
+  },
+  "comment-batches/0040.json": {
+    "bytes": 549648,
+    "sha256": "e11cc3da8e381292ba18344d923188d6cddaeef3440f1d22b61ca86138f2aa4e"
+  },
+  "comment-batches/0080.json": {
+    "bytes": 554528,
+    "sha256": "b9cc7af04561bf7dfc458976d313b1c36615dc627463f3b4aaafec0d74b371de"
+  },
+  "comment-batches/0120.json": {
+    "bytes": 542561,
+    "sha256": "8a039b6aa5760d8947783e4315ae1a31d6f4af5040ae2e6f848656322f4eef62"
+  },
+  "comment-batches/0160.json": {
+    "bytes": 555754,
+    "sha256": "5af5eca1e6d3728f01575239e6a673f31320eee55e5ee44ae9881609ac7135f3"
+  },
+  "comment-batches/0200.json": {
+    "bytes": 554853,
+    "sha256": "1d5131f46234db01e15962d7ec0a077a6daf219cd7efb304453fd41fab4c9fd9"
+  },
+  "comment-batches/0240.json": {
+    "bytes": 499520,
+    "sha256": "3c58420260659babe0df5615943bb57f2bdd7423e10f5fdb204bc4388b0ff874"
+  },
+  "comment-batches/0280.json": {
+    "bytes": 506767,
+    "sha256": "e1cc9372cb86ef4ba2ff548f0b98d526e2ec5df31041561e92cacf9aee4ccaff"
+  },
+  "comment-batches/0320.json": {
+    "bytes": 520696,
+    "sha256": "093deee98f0d45a440edeb11fbc494090887eb22d4c93da741b0b8345150a507"
+  },
+  "comment-batches/0360.json": {
+    "bytes": 501892,
+    "sha256": "bffc2f14c7ae20a27d42bad4048f88d8bc07fe2d0486682e36378e9b07e639da"
+  },
+  "comment-batches/0400.json": {
+    "bytes": 407967,
+    "sha256": "07e1740979e95c5a0425f8c196a9a21c358c5281d367fb7aa0a4c158b2604bf2"
+  },
+  "comment-batches/0440.json": {
+    "bytes": 414351,
+    "sha256": "452fb376bec8406404bfd5ca30a7ebf56623c37d99180e041a07138e2d4310f9"
+  },
+  "comment-batches/0480.json": {
+    "bytes": 384715,
+    "sha256": "239b3f7ff9e8e96998e0511bb1ec3b095f3c90e1df8b8e7a411865580b0466aa"
+  },
+  "comment-batches/0520.json": {
+    "bytes": 322090,
+    "sha256": "3dd047e58a5a938db30ed2443bbdad2bd640a8774c6d9ca80a418cbfad1c205f"
+  },
+  "comment-batches/0560.json": {
+    "bytes": 428878,
+    "sha256": "3f1a63100fb075d848681220a5b60a67e735054f23a1faa6b897db7d80e4bf41"
+  },
+  "comment-batches/0600.json": {
+    "bytes": 285815,
+    "sha256": "979765425166884c93e1110f2d514aa4eaea678cd54c3a23e0bcae1cfb4cfc11"
+  },
+  "comment-batches/0640.json": {
+    "bytes": 348869,
+    "sha256": "6e21cf739718e4ebb9a3080b5bb3fca305e20273d2783fa66d18baefeafca699"
+  },
+  "comment-batches/0680.json": {
+    "bytes": 166776,
+    "sha256": "f1f87b7097009b62fc4416d0e3cf49b29a1313018805ca5310a5fe3d0aff7e4c"
+  },
+  "comment-batches/0720.json": {
+    "bytes": 129573,
+    "sha256": "ea1153f9641d438a1b85f13a48001368e1b0fa87bcb09d7d1bc5f52215f2e18b"
+  },
+  "comment-batches/0760.json": {
+    "bytes": 121295,
+    "sha256": "e63e70e1eb239d711978c2b677c1c5fa5a48f7cf6727821feb362a6746a44462"
+  },
+  "comment-batches/0800.json": {
+    "bytes": 335331,
+    "sha256": "692b6db3adc0daa090dc917b7da70a8278210577b96aeced0a8979402916676f"
+  },
+  "comment-batches/0840.json": {
+    "bytes": 228542,
+    "sha256": "708ce58a5ba648865d24c234ab7998259166d1a513c654957a0f4df2de013a8c"
+  },
+  "comment-batches/0880.json": {
+    "bytes": 223244,
+    "sha256": "310c6ad45a4fb5bb4a78eb7f699648f2f574b9f646a94b14f1c9a2f20b26115e"
+  },
+  "comment-batches/0920.json": {
+    "bytes": 320883,
+    "sha256": "27a7dcffaa587964f57183a6242c6576692652dc9068c46ff93d93dfc17f1a4a"
+  },
+  "comment-batches/0960.json": {
+    "bytes": 313335,
+    "sha256": "18b18c8bfd8e5635aa5534039ab84707e4e5b82b67e6e5a73a6691d6f808e304"
+  },
+  "comment-batches/1000.json": {
+    "bytes": 293227,
+    "sha256": "ef7f358395b9b4596b2524206199cca36a4f635bbdd9c1b8d2c72983bd5eebbd"
+  },
+  "comment-batches/1040.json": {
+    "bytes": 252210,
+    "sha256": "b05f2f8bfaa8dfed6939642f82bb7a6e80be891f5a2b0d0108253766f8a20e61"
+  },
+  "comment-batches/1080.json": {
+    "bytes": 120986,
+    "sha256": "288ac21d3a371db88e446f93fea934e01475843ec6930faab1b95449cf216abe"
+  },
+  "comment-batches/1120.json": {
+    "bytes": 110689,
+    "sha256": "c11c3da482ebc758035416093c7df86d5109d992c2d86a6e47820b085bcc9e7a"
+  },
+  "comment-batches/1160.json": {
+    "bytes": 118938,
+    "sha256": "28e95d6f3c873a7444bca524da9ee60d9eb7e91bc83a8b6429ea7dc901ee65db"
+  },
+  "comment-batches/1200.json": {
+    "bytes": 75173,
+    "sha256": "c307ea5ef8076e9d285f5ba8e9a3682a5a1c5899f3c0d9250c49215229e65fba"
+  },
+  "comments-capture.json": {
+    "bytes": 280,
+    "sha256": "0d73821851ebef5661639900789a5e6fc69662b30e31bec225ddebf282d148b9"
+  },
+  "comments.json": {
+    "bytes": 10719759,
+    "sha256": "bf1e4c145aca7bf18945aa76b007322532de6814a37fd8132858ec20b4bf6ccf"
+  },
+  "comments.log": {
+    "bytes": 1724,
+    "sha256": "1eb2b9f4971d057807e181d5b82629720028137c1f532c4a7eef90c4d62675fd"
+  },
+  "comments.py": {
+    "bytes": 2461,
+    "sha256": "aa2232d71decdba639523a500b238c856b885b6a8a64f4307262413851e2e9ad"
+  },
+  "commit-ref-check.json": {
+    "bytes": 147,
+    "sha256": "e98a9eb38a35344e59d0bfa75a7cc4051b956ac24caf1a32612b5be9d4da0ad1"
+  },
+  "coverage-registry.json": {
+    "bytes": 12090,
+    "sha256": "85ad42420c98da13958b988726fe9d5b8b12e5906d7740ce10f70d4adfed9d4b"
+  },
+  "fetch.log": {
+    "bytes": 546,
+    "sha256": "f6f27dc375604f6c729d145090c0432216184f8d3013f76952bbc01d9a9ea3d8"
+  },
+  "fetch.py": {
+    "bytes": 2292,
+    "sha256": "8b4532b5b2b5583e5a3b1f31ee19c5070f38c09a6b839349912a5d46b832b606"
+  },
+  "issues.json": {
+    "bytes": 6263995,
+    "sha256": "0710b3fbc59b8582bfef4ca1282a6ca6893dd4522a4f359d6c47cced046a0b67"
+  },
+  "missing-local-refs.json": {
+    "bytes": 746,
+    "sha256": "1f9f6cf45e08138e88ddb264a1cf6ad5c30edc6d4277f54d29e908e59e161c79"
+  },
+  "protected/ci/erdos_pv_covering_periodicity.py": {
+    "bytes": 5244,
+    "sha256": "ec475f8b35c3e4841be1fe390a547e1d17aac373ca45feb57b26a8d8fee9441d"
+  },
+  "protected/ci/test_erdos_pv_covering_periodicity.py": {
+    "bytes": 4627,
+    "sha256": "8ea73f3b36506ff40c57897d61b025d6c0d19caf2bab123f35e1ef27f1accb86"
+  },
+  "protected/ci/test_erdos_pv_full_coverage.py": {
+    "bytes": 24420,
+    "sha256": "fb26519b27bc09bf44b2c4bbb7b16c6fe1ecc48dba25d26289b7fb64b94f200a"
+  },
+  "protected/ci/validate_erdos_pv_full_coverage.py": {
+    "bytes": 90285,
+    "sha256": "456fdebd386ff5b56141754076df7f054cc9fd76e14f99e1f7c2e644bd3ba1de"
+  },
+  "protected/docs/erdos/proof-verification-0002.md": {
+    "bytes": 6124,
+    "sha256": "8befdd0c10118fd3626a2734811124b969ee06bd25b7207e573b0509aba7a481"
+  },
+  "protected/docs/erdos/proof-verification-0027.md": {
+    "bytes": 6929,
+    "sha256": "dbcef5d2e99fb04e6275877ecb3701758591f679300c1ef5bb0dacdb76c409e0"
+  },
+  "protected/docs/erdos/proof-verification-0560.md": {
+    "bytes": 7822,
+    "sha256": "74af65bc021916d1f2ab22f9aeed224833e862b93ac4ea559d94f7b65ea593a8"
+  },
+  "protected/docs/erdos/proof-verification-0561.md": {
+    "bytes": 7585,
+    "sha256": "522e0363bb24457dbc698f4be6c32b61d5fd16fe7e8862fb5a1fa13c72d9cb18"
+  },
+  "protected/docs/erdos/proof-verification-0562.md": {
+    "bytes": 7847,
+    "sha256": "0e2ea81276cbd992de89be086d3cd32b471518bf65d53c43987bd6f9f9854b36"
+  },
+  "protected/experiments/erdos_proof_verification/erdos0006_extraction.py": {
+    "bytes": 4898,
+    "sha256": "ef0d7b09c8ce15496ca140ef3fcf18f5ea0da88af3ccf82c6f1b71b573ccb42a"
+  },
+  "protected/experiments/erdos_proof_verification/erdos0007_capacity.py": {
+    "bytes": 3322,
+    "sha256": "9b88d24da1d7b91816e3720dbfb296c558e734104e2fbd69db79614ba903b698"
+  },
+  "protected/governance/erdos_catalogue/REGISTRY.json": {
+    "bytes": 327613,
+    "sha256": "9e3e8c8f22a1ef59c5c9fefb7d409d5404d018cb64ff13f4b8cb5baf28920609"
+  },
+  "protected/governance/erdos_compendium/publication_parity/COVERAGE.json": {
+    "bytes": 71516,
+    "sha256": "95d7c7aa22dbd6b9bdb4d2d5dc3c4ab4410f97d72f96b7698e49a6bd202a856d"
+  },
+  "protected/governance/erdos_compendium/publication_parity/receipts/a9525ee9942c-43652748837.json": {
+    "bytes": 1578,
+    "sha256": "7f4045ecb94ffa29b75d31094c11d7f644dc1028117c29444dae8342004373fc"
+  },
+  "protected/governance/erdos_proof_verification/adjudications/0248_REFEREE_ADJUDICATION_001.json": {
+    "bytes": 3829,
+    "sha256": "ce859d609dcf89c7ae030234ea2aa3bae9e9d735fbb73a0e3f3cf7d9ee57f455"
+  },
+  "protected/governance/erdos_proof_verification/adjudications/0248_REFEREE_ADJUDICATION_001.md": {
+    "bytes": 9677,
+    "sha256": "0218423c75cb5712bdd3f9bc3031f003e398f5a966bfd82075cedcacfc753d6a"
+  },
+  "protected/governance/erdos_proof_verification/adjudications/0249_REFEREE_ADJUDICATION_001.json": {
+    "bytes": 2116,
+    "sha256": "7f5f87a55a56347e49d9eb95a42966a502ef200843b14391648e9385c711c0f8"
+  },
+  "protected/governance/erdos_proof_verification/adjudications/0249_REFEREE_ADJUDICATION_001.md": {
+    "bytes": 5241,
+    "sha256": "13159251dcbe80165b1780f55f022ee3707b89cc31b6bcfe0a6566196502a596"
+  },
+  "protected/governance/erdos_proof_verification/admissions/0248_PROTECTED_EVIDENCE_ADMISSION_001.json": {
+    "bytes": 4018,
+    "sha256": "f7d33435aa5772a921f38cf5ff00401a403659135680d52e92a6f8392bee9961"
+  },
+  "protected/governance/erdos_proof_verification/admissions/0248_PROTECTED_EVIDENCE_ADMISSION_001.md": {
+    "bytes": 6115,
+    "sha256": "5d9c313cdae526ca8c2b6008457186c01042f70a6844dc8de177b95e8f49119f"
+  },
+  "protected/governance/erdos_proof_verification/admissions/0249_PROTECTED_EVIDENCE_ADMISSION_001.json": {
+    "bytes": 2699,
+    "sha256": "e147f6a37310d120c16a859817ff15f97e74796b2394351d81a91128f23712fd"
+  },
+  "protected/governance/erdos_proof_verification/admissions/0249_PROTECTED_EVIDENCE_ADMISSION_001.md": {
+    "bytes": 5737,
+    "sha256": "6fb30f9214bb12b2d5a80685ac0b4776ed879be80452bbe9a21b57fc3b5b6bde"
+  },
+  "protected/governance/erdos_proof_verification/coverage/REGISTRY.json": {
+    "bytes": 12090,
+    "sha256": "85ad42420c98da13958b988726fe9d5b8b12e5906d7740ce10f70d4adfed9d4b"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/0001-0100.json": {
+    "bytes": 348973,
+    "sha256": "c5b0cce949da802eec9d72b796e75fcd7a9ef23ce1720830b3e985bda69acfdf"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/0101-0200.json": {
+    "bytes": 322277,
+    "sha256": "db5e1ba83dd71a313cb9b202a7fe8aebcba9256c5aa355bda33196158454670c"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/0201-0300.json": {
+    "bytes": 332111,
+    "sha256": "d70240fa47b04a6406f8f9e3a05f65458425c791d78fce4771d49b55f7827bdd"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/0301-0400.json": {
+    "bytes": 321300,
+    "sha256": "8715699c082064460f65152a8641d542a566263995de99cfc8bc008e2d826733"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/0401-0500.json": {
+    "bytes": 321122,
+    "sha256": "92f44b8efd2990756679e789efdb4be7b7ff0c50f7ae397257f4fb2d2ece782a"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/0501-0600.json": {
+    "bytes": 343189,
+    "sha256": "ae4ec7e89e38328d560ec7d2776c1fe030d9be4e4fca16b27d1e5ef79962cbea"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/0601-0700.json": {
+    "bytes": 322793,
+    "sha256": "2139d56aca85a65b2cf16cb9b5cf453155c880518a9e0e946fa4affccb28ff45"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/0701-0800.json": {
+    "bytes": 321105,
+    "sha256": "70d02817e2acd1b24fab672709bd15ddb52b660a6c98a268e66bddeb10a0b1f0"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/0801-0900.json": {
+    "bytes": 321535,
+    "sha256": "60ff18841dc86e6c74c6f727c88c7872cc919e8c4c8f087c2acae9ce6e6e22f0"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/0901-1000.json": {
+    "bytes": 321208,
+    "sha256": "70d8edf7ee1e521c325142ada8d421c3ebc8ce8b406bc78547b83fdc3e7a52cb"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/1001-1100.json": {
+    "bytes": 321521,
+    "sha256": "d04039d0dfd4745e57cc1edb1cb1e08b04a96f9b545df66b7051a074edb971d5"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/1101-1200.json": {
+    "bytes": 320969,
+    "sha256": "acde158627b95f4c5dfcef88888cdd812f8368c4538b8d29fc05e6da59477e9d"
+  },
+  "protected/governance/erdos_proof_verification/coverage/cohorts/1201-1221.json": {
+    "bytes": 68236,
+    "sha256": "86f108dbfcafa77058f72d86d9beba772fd2a08e0ec7c81436d15deecd3f9c0c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/BINARY_BLOCK_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 2585,
+    "sha256": "66a84e1efe92dde50eb3d478efac4c9b9846b3041dce74ce9da7897ac79cb4f5"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/BINARY_BLOCK_FINITE_FIXTURES_001.json": {
+    "bytes": 1205,
+    "sha256": "59bd3e9c108cbcf17467b686dc276f234299b8a7b1f54bc3d8df98a17e444165"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/BINARY_BLOCK_LEMMA_001.md": {
+    "bytes": 4123,
+    "sha256": "035919e9f2d6a44634b09297f692b1d368b1274e5141e453da079d010452eced"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/DOCUMENTARY_SOURCE_AND_CRITIC_001.md": {
+    "bytes": 6179,
+    "sha256": "f4524cf5225339d5745f51f8ece0c534cf81a4c69cc545d0997a4667d7a81e1c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/D_CLAIM_RELEASE_001.json": {
+    "bytes": 2777,
+    "sha256": "c762ddd491d46d72f76912638e8444081120d8d271e8e9f83d8914e9fc7aa8c7"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/D_DOCUMENTARY_SOURCE_AND_LIVE_READBACK_REVIEW_001.md": {
+    "bytes": 5147,
+    "sha256": "a4ab5e33e54bccd78d7e4c79634e142e450d15eb0e6248cad6b006beb7bdfeed"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/D_EDITORIAL_PROTECTED_PUBLIC_PROJECTION_001.json": {
+    "bytes": 6735,
+    "sha256": "1ca134304b9eddb054ad007d73ecbb25291d40c0f160c39183f1884bdc5023d3"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/FORMAL_APPLICABILITY_AND_ADVERSARIAL_AUDIT_001.md": {
+    "bytes": 6252,
+    "sha256": "0ae4672eb0202086f135edfcd8a554f81e16b8f85ff014c554c59bab40cc3a41"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/LEAN_REPLAY_43541084973/BUILD.log": {
+    "bytes": 143,
+    "sha256": "5be0fcedcc7b5dce5d845de16dc2d2e97ba132c8c32e4864b6d95722fc73e300"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/LEAN_REPLAY_43541084973/CRITICAL_REVIEW.md": {
+    "bytes": 3788,
+    "sha256": "c3e49ccd01cd3cb0c4b33a74c1220b2f9e98b36886372e5a18ef9869650b569f"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/LEAN_REPLAY_43541084973/GCLNegative.lean": {
+    "bytes": 433,
+    "sha256": "9e27892b1503c0654b78089d87cde51c530e3ab0acfedca773b6fb0b75c97b06"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/LEAN_REPLAY_43541084973/GCLReadback.lean": {
+    "bytes": 655,
+    "sha256": "0a29463abf72492df29a57db21e99546750e5865c41c1dbe1e1dc0a72126a461"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/LEAN_REPLAY_43541084973/INDEPENDENT_GCL_REVIEW.json": {
+    "bytes": 3038,
+    "sha256": "1c2c1d8331b803bc3142fad999aa3a3e93d6baa007e0f19f054f01cf61aebb8c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/LEAN_REPLAY_43541084973/NEGATIVE.log": {
+    "bytes": 377,
+    "sha256": "892e6a0c7f9bc0eba1f875b73999773bb862c6eb6c49357ae5c37604125ed6ad"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/LEAN_REPLAY_43541084973/READBACK.log": {
+    "bytes": 183,
+    "sha256": "fff36092ba49ef2ea49d1bdca6cc5a9510ebf2fccc0ea0a6b137892f78a89fa7"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/LEAN_REPLAY_43541084973/RECEIPT.json": {
+    "bytes": 1323,
+    "sha256": "14785968a6e0266ea77cde4510212237ac42c1f9c234b0bffd846a59bfd8d3c5"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0001/SOURCE_SCOPE_RECONCILIATION_001.json": {
+    "bytes": 3591,
+    "sha256": "b48da48a4c1655146db243888d44be022b1d3e90d64317a29387c6b505e1c6b9"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/A_CLAIM_RELEASE_001.json": {
+    "bytes": 1368,
+    "sha256": "19a20d3662856ae8f8ae7c028d34afc726c7afa4614edf8e52e814513ef54039"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/A_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 1989,
+    "sha256": "27349fff68802d6464127358219b65f68f6935edcf01b0aec77be14adf3a475e"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/A_SOURCE_AND_FINITE_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 4777,
+    "sha256": "53c973153c7b47c351fa07f37a6ff45bee4fcd2cc9c43f78ffcb066d045285c0"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/A_SOURCE_SCOPE_RECONCILIATION_001.json": {
+    "bytes": 3285,
+    "sha256": "eb414338eb095b3e71a5af88a39b759041baa192004fdbf18a0480927fa45128"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/B_COVERING_PERIODICITY_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 4543,
+    "sha256": "0b2a946a3baae70403cbb9fd33f6d0a042db15b066efb85d8f93ae7d4cca2d29"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/B_COVERING_PERIODICITY_FINITE_FIXTURES_001.json": {
+    "bytes": 1670,
+    "sha256": "f7241455b220050df1558aedc5a69fe4c384bfd3e42cf657f6ee7821f8705c84"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/B_COVERING_PERIODICITY_LEMMA_001.md": {
+    "bytes": 6517,
+    "sha256": "1f9647f2b7e8cf63bd5208c9278caa9cb4fb1064b4c5b030ba83ff6e8fdd9bc1"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/B_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2318,
+    "sha256": "6759d664ea35d8d3537a3c7c55bae40295bdf7aa9b3c78b9f0cd14eed0bda869"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/C_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 1724,
+    "sha256": "e6d8fcbfec67e99081c01ba68004f1164f1548ded3df279181edbd64388be9f2"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/C_CLAIM_RELEASE_001.json": {
+    "bytes": 1070,
+    "sha256": "ca7ee2555fa1431cbd6f66858bd40381e1cd70b008e321213f07a8c7ad034c85"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/C_LEAN_PERIODICITY_HOSTILE_001.txt": {
+    "bytes": 2265,
+    "sha256": "f1b14a09624edacd261fb6d213da55413b8afccecd5cda9bf5034756b0347e18"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/C_LEAN_PERIODICITY_REPLAY_001.json": {
+    "bytes": 1877,
+    "sha256": "97f53c3c433eee276c09b43177612b2d3e1356a3ac7f337c62728f74792e0b6a"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/C_LEAN_PERIODICITY_STDOUT_001.txt": {
+    "bytes": 2066,
+    "sha256": "641ac0de1e920b5b02bf3e0347e71e3c88bb15e05a373c9fef6187cf9fedf2e9"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/C_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 3413,
+    "sha256": "5be4c032df94823e8bdbbacc78220baf9e789002959342add34bba24bddc77c8"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/C_RETURN_BINDING_001.json": {
+    "bytes": 425,
+    "sha256": "0b849b983da2a2bfc06ca3ee8031409218f47a24eb0d42c168efd6e92e846648"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/D_CLAIM_RELEASE_001.json": {
+    "bytes": 836,
+    "sha256": "abed328c02cc209d96c28007a715576c4d5af7d080c1bc9f2e07f5ed9c0adaee"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/D_DOCUMENTARY_ADMISSION_001.md": {
+    "bytes": 1618,
+    "sha256": "0167b99e92437807add92d6eb39d0dba4216316de3d7670b655f07ffdc9be3ef"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/D_DOCUMENTARY_REVIEW_001.json": {
+    "bytes": 2446,
+    "sha256": "efe2714541ec9a903756200779b8792bf20618fa87d9f7a820a905bae6910bcf"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/D_EDITORIAL_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 1144,
+    "sha256": "02c71e751d4da8ca397d8a3753203c7e21d7f0b6d4a711a54c044dcc2772b45f"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/D_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2717,
+    "sha256": "6aca8ed94122b138b0e6c95d7b11a7888e51c3a6b501d871ee589013df1ff78f"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0002/D_RETURN_BINDING_001.json": {
+    "bytes": 760,
+    "sha256": "cf2ce437b283af86749ad714e6dad74801264d1c4f1e14b395a3580189d4b485"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0003/A_CLAIM_RELEASE_001.json": {
+    "bytes": 777,
+    "sha256": "3ab23ab1a91befef9750f60fe018551f5cb607a2babeb3a82dc0caa252628dee"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0003/A_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2028,
+    "sha256": "854a77353f9e9275e2580d65f2f22501ee254985144f73b1efc2f9bf45178ff2"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0003/A_RETURN_BINDING_001.json": {
+    "bytes": 684,
+    "sha256": "6115b2e8451c21d2d0eff85bf174cb7a0ecc273f37e998019127879a7353e7bb"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0003/A_SOURCE_AND_DRIFT_REVIEW_001.md": {
+    "bytes": 3486,
+    "sha256": "0303ffcd1103560909150bf7bd881c5b1822a4361c18a2ceda0d68b0705fb01d"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0003/A_SOURCE_SCOPE_RECONCILIATION_001.json": {
+    "bytes": 6851,
+    "sha256": "0307e0349be818ee23c1f4b88c1ae5c2d55a5a6f0ee2f9a3367f74d753b4eba9"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0004/A_CLAIM_RELEASE_001.json": {
+    "bytes": 725,
+    "sha256": "e8784dbb3e33739fc038684fdfc6d107fc621c84ce4ad77d21fbabd9d98aa72e"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0004/A_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 1786,
+    "sha256": "1dbe242639a44ce2b0e6458e335ff063ae2997ff9e89a01f322f22db485905ac"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0004/A_RETURN_BINDING_001.json": {
+    "bytes": 684,
+    "sha256": "d1294e08657d834c932c67078c96264b4c2cb5f19adeea895fb3180cc73e31d1"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0004/A_SOURCE_AND_DRIFT_REVIEW_001.md": {
+    "bytes": 4271,
+    "sha256": "5b58f12d30af44184a6ab39ed366d8da3cac27848ba5aec3fccd771b1c8181ae"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0004/A_SOURCE_SCOPE_RECONCILIATION_001.json": {
+    "bytes": 3581,
+    "sha256": "006aaa77290032a9e31adcb98b5d893af64240bdd05a0c742fedd0787d5f0c06"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0005/A_CLAIM_RELEASE_001.json": {
+    "bytes": 758,
+    "sha256": "ee9716b19f2c179364926a8ddc894229b7540e2eb45fc342e6c53c2ae4df8bbc"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0005/A_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 1746,
+    "sha256": "d07f7be4a3b9e0f5507f70924b87bcd83a1a873a1664f23b7824165db02dbfaa"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0005/A_RETURN_BINDING_001.json": {
+    "bytes": 684,
+    "sha256": "18dd7fe2f7b042525d99af75f88fdc9246e94d01def6b832af143792e3417b8b"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0005/A_SOURCE_AND_DRIFT_REVIEW_001.md": {
+    "bytes": 4955,
+    "sha256": "4f0ffddf7e53c743ada5803a2227df8ea6c883a8c6beeb73b6850cf71b752753"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0005/A_SOURCE_SCOPE_RECONCILIATION_001.json": {
+    "bytes": 2975,
+    "sha256": "294bb7f517247edb51531b619427a94eb7d4063f0419f94693b0ee5e7e253278"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0006/A_CLAIM_RELEASE_001.json": {
+    "bytes": 691,
+    "sha256": "5334986ba325a1a9e0a0d3af83f48f2047515991684e76f1565cfff0acf56757"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0006/A_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2297,
+    "sha256": "0ce29aca1ba32e6879bc4f711992a48603415224afad7c79427d39fcb7f180a1"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0006/A_RETURN_BINDING_001.json": {
+    "bytes": 684,
+    "sha256": "d169857a8bfc8455c84d703be0ed8634a798d47623798907863219bc3b6cef29"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0006/A_SOURCE_AND_DRIFT_REVIEW_001.md": {
+    "bytes": 6015,
+    "sha256": "9641b475e9bd88406e35c4128b2d010f2da802760c92fe6ad82165e0285964e9"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0006/A_SOURCE_SCOPE_RECONCILIATION_001.json": {
+    "bytes": 6688,
+    "sha256": "2fd8de4f511887c8fa604bf4d3abe3a39ae97809bfef9fd24f40d88738800514"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0006/B_BOUNDED_EXTRACTION_REVIEW_001.json": {
+    "bytes": 3740,
+    "sha256": "7963bbe2e5fad57668ef8b5fb7358b42a2c52a7846df60459891bce68bf0aeb6"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0006/B_EXTRACTION_CONTROLS_001.json": {
+    "bytes": 570,
+    "sha256": "999578c1a9a3c0b44777e0729db85faf88255de49ce2754651c054c895181043"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0006/B_LOCAL_IMPORT_GRAPH_001.json": {
+    "bytes": 34595,
+    "sha256": "ff28f2bcaf74eb03674d281de6da2228a2a789baddeb4766330d604344267663"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0006/B_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 3105,
+    "sha256": "692834be4f7a73265fb76f4da1008267455fe02bce6cf91a9a7eee46761dc01e"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0006/B_RETURN_BINDING_001.json": {
+    "bytes": 679,
+    "sha256": "40028bdde518c7d4441ed6e46a2a00702b8d0447084e73085a63b512d1ebaad5"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0006/B_SEMANTIC_AND_DEPENDENCY_REVIEW_001.md": {
+    "bytes": 6226,
+    "sha256": "3357d1b76b2b67273381d387241f2be9c0091a88a90d92c688b9a154b7877bc4"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/A_CAPACITY_PREFLIGHT_001.json": {
+    "bytes": 5026,
+    "sha256": "83c84bb1873c829ea4a4a44eabb6da6e8d71064ea1f2ca2e14bd90d863202dad"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/A_CLAIM_RELEASE_001.json": {
+    "bytes": 691,
+    "sha256": "e023607057150e9f11b9434e2b4c0eb3e89e7909f40c2b8341409c497321ad93"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/A_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 1803,
+    "sha256": "f0bf08274acf698e2730c66f37c6ba023ebfb675285cbe99d105b53e086aa844"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/A_RETURN_BINDING_001.json": {
+    "bytes": 679,
+    "sha256": "d4c2f038b44d8072b6f85d9d2ef875dc0954f52582faed3492a2e11ee1d9e7c3"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/A_SOURCE_AND_DRIFT_REVIEW_001.md": {
+    "bytes": 3590,
+    "sha256": "c14021c2bf5699ca5609a7fb86c54f8ce0b58352258db8f2fd3f3e523ce401bb"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/A_SOURCE_SCOPE_RECONCILIATION_001.json": {
+    "bytes": 5857,
+    "sha256": "b0c28af3060a26bb865260ccf9d6b4ba87c0076b64c89caac94e84fa3291a583"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/B_BOUNDED_CAPACITY_PROOF_001.md": {
+    "bytes": 7382,
+    "sha256": "1d9248b5acc832960bd071884087f562405c18d5b0d9fa0f3141ac8c0645992f"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/B_BOUNDED_CAPACITY_REVIEW_001.json": {
+    "bytes": 2628,
+    "sha256": "4f8c8622c5ee8153ec20d8ccea026fceeb91e4017445293c1d12a8c37e66b76c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/B_CAPACITY_REPLAY_001.json": {
+    "bytes": 4761,
+    "sha256": "0a44d54a0d106e00b71946d5bfdcaaaa24848fb582dae243a246038b61fb038c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/B_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2611,
+    "sha256": "5368739c664ee896fa8c3e946af5a1aa0e75b88fc92181e227f97c3617d906f2"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/B_RETURN_BINDING_001.json": {
+    "bytes": 679,
+    "sha256": "8164cb5f0c8a8f1fbc727b95c24295a89fc5bcd03c65bd318df9c1b07d4f29ea"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0007/B_SOURCE_GRAPH_001.json": {
+    "bytes": 3909,
+    "sha256": "b3f251de9462dd1bb900b6effea04779b28674594fd52d70710d3b28236f25e4"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/A_CLAIM_RELEASE_001.json": {
+    "bytes": 1810,
+    "sha256": "612d4b8c89ea76b3a4d1376dc281b110329c7828799ad5311f178f69ef5d8646"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/A_FINITE_RESIDUE_REPLAY_001.json": {
+    "bytes": 487,
+    "sha256": "e3f8e644768500a2b4b0d0356ec0b5ac1e59f1ea3654d1c7a33c34b803cdaa5b"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/A_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2581,
+    "sha256": "0a08d0de4f1266aa60dd0c07d49efcd01715692c296fdd2caca50f29a7425c0c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/A_SOURCE_AND_FINITE_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 4816,
+    "sha256": "ae664d821de5a6dab82d5352925930ebdc1d78ec5ac9b0444cbc5e4dae6b0bcc"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/A_SOURCE_SCOPE_RECONCILIATION_001.json": {
+    "bytes": 3240,
+    "sha256": "5c025d5e0bddebc839fbcaa194841351ff2df6e036b1b16194688b476bea6b61"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/B_CLAIM_RELEASE_001.json": {
+    "bytes": 1577,
+    "sha256": "270be0c2039296e56afdbbfc2972290f75317767230713d6f27bae045fcfdfb4"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/B_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2288,
+    "sha256": "2fb53e69877408af82e9d2b9825d8adedce7c09b4e86d9850bcbae184fd38f09"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/B_RETURN_BINDING_001.json": {
+    "bytes": 1040,
+    "sha256": "942ba5237411f06b6b047df77643c3a0185abfa48b70a45094201c6659f9de97"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/B_SMOOTH_DECOMPOSITION_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 2831,
+    "sha256": "d884cf1773538a0160e57cd270ab48d1ea20ced918672d2903583b7fa6679ef2"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/B_SMOOTH_DECOMPOSITION_FINITE_REPLAY_001.json": {
+    "bytes": 273,
+    "sha256": "23cd8507f1c5bcc72f0e077cc4408e445ddc6f8f21f862d53d9a6771e8fce046"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/B_SMOOTH_DECOMPOSITION_LEMMA_001.md": {
+    "bytes": 3558,
+    "sha256": "618af5e2d488c2b7bf9e922043a786c1a010d0825161f64cad205b77129e6157"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/CORRELATION_KERNEL_REPLAY_001.json": {
+    "bytes": 3050,
+    "sha256": "fa5d7ea3d0c781a3404d41131cc34bbef93c365e0fbc334fb7565a505511336f"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/CORRELATION_KERNEL_SCOPE_001.md": {
+    "bytes": 3081,
+    "sha256": "b2c866c73783b8f1bf80a136a973e3e2b70b73637d396f6d2d344bc1f99a802b"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/CORRELATION_KERNEL_STDOUT_001.txt": {
+    "bytes": 2113,
+    "sha256": "ecf76c0e0aeef6c3454e09b1b8636e9df50971c42c176707f102c3a9c8a1cf58"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/C_CLAIM_RELEASE_001.json": {
+    "bytes": 1172,
+    "sha256": "93da274706fda1c9f9d80cc47b265dda3dff2178155dd62fe1eeeaf472983d3b"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/C_FORMAL_APPLICABILITY_001.md": {
+    "bytes": 3189,
+    "sha256": "904903c450e7da470344158f22b82eaa9b7410bf7aebd17cfff35453077796a0"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/C_LEAN_CRT_REPLAY_001.json": {
+    "bytes": 3015,
+    "sha256": "259aa70dba7237fd84fdc36e04079ce0f64f6a87591140e6393b7f9620b83cf5"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/C_LEAN_CRT_STDOUT_001.txt": {
+    "bytes": 1784,
+    "sha256": "bbd65fe9f033f2d623782a8823402fce64a6fe971fd1d57cf79c9f0d5f1be258"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/C_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 3233,
+    "sha256": "9a170e821031ba4790bbfa706971b4f9d16773315f379ae000ac194d30b74420"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/C_RETURN_BINDING_001.json": {
+    "bytes": 1060,
+    "sha256": "2e3aed48d9363aebe6c3f2a275728b4f38985c3d28644b0db8552d1585cfdc61"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/DENSITY_KERNEL_REPLAY_001.json": {
+    "bytes": 3761,
+    "sha256": "09ddecd7885d7e97527a32369c417b3ef859ab4db1224c6936af4986b828cf73"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/DENSITY_KERNEL_SCOPE_001.md": {
+    "bytes": 2522,
+    "sha256": "5efcdb41f6fdd184a72be6ee5be8fbbb05ba587a5734dfc91079339ef067da51"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/DENSITY_KERNEL_STDOUT_001.txt": {
+    "bytes": 2651,
+    "sha256": "488abb35872872a6987044dc24322a2fe4c44cdda140a5bf778c8daa5432547c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/DENSITY_PREFIX_REGRESSION_001.json": {
+    "bytes": 155,
+    "sha256": "52933f1920e095fd768e75702bb58d8ec8bdc3aa7438c99f13f3594638a9a29d"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/D_CLAIM_RELEASE_001.json": {
+    "bytes": 1412,
+    "sha256": "c2cc38b9523d4980bd971127808650b74ba9289262928679a6468a9e6092ac6a"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/D_DOCUMENTARY_ADMISSION_001.md": {
+    "bytes": 2585,
+    "sha256": "8ab31ec093bb70cb67c616f8efd3f131e6431487c280f15cea040be9c8cfc66a"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/D_DOCUMENTARY_REVIEW_001.json": {
+    "bytes": 3633,
+    "sha256": "bc41a95ab2c80d9a8423546fe010bdd18ef13181e963cfd50c0c3fab9e34f4da"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/D_EDITORIAL_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 2526,
+    "sha256": "5c348aa34d1a62ec501a796214388c47d05077a7307612d008d19f1184f998ad"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/D_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2745,
+    "sha256": "cacb58f14669b3f0f0f35663d7788647b95b9a5bb8296aa7fdf3a9c3bce9a58b"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/D_RETURN_BINDING_001.json": {
+    "bytes": 760,
+    "sha256": "7b0303f20aac0cc9f66ba06e7cacac161e715ea7b9dc6bfb8afd432c98bdb3f5"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/INDEPENDENCE_KERNEL_REPLAY_001.json": {
+    "bytes": 2401,
+    "sha256": "6b4f01be2a760fc98180de2d4b269d3dd452965f6dbb846d900e044b9d1466d5"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/INDEPENDENCE_KERNEL_SCOPE_001.md": {
+    "bytes": 2369,
+    "sha256": "625a7e5c4fc2dda91eecd58da0a9b3c7314f571f2e228bceaded7819aec55f91"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/INDEPENDENCE_KERNEL_STDOUT_001.txt": {
+    "bytes": 1591,
+    "sha256": "954761dfaa28449ab53725f3103c93fcded46ece0252637ffa09c62dd2655986"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/LEMMA32_CORRELATION_RECONSTRUCTION_001.md": {
+    "bytes": 7356,
+    "sha256": "df4a33d8d98c6e61c45f7474666bea397fe9af0be4f0ee00086d545e91d0c0e3"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/LEMMA32_ELEMENTARY_ANALYTIC_INPUTS_001.md": {
+    "bytes": 7026,
+    "sha256": "78e2ac362160aa23da4ce53a1a79e7569c3f61b78dbaab9bf99c9c8f87d6f987"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/LEMMA32_ELEMENTARY_SIEVE_REPLAY_001.json": {
+    "bytes": 293,
+    "sha256": "7247ec5b5335df7747fe279bb02247d2545418e50220ea842083ddb68065c2c7"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/LEMMA32_FINITE_CORRELATION_REPLAY_001.json": {
+    "bytes": 376,
+    "sha256": "5f0e05504851d2235728d729e99b06222a795cd0f528d460d6c5d771f2f511b7"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/LEMMA33_FINITE_REPLAY_001.json": {
+    "bytes": 404,
+    "sha256": "5b5ec3b96c2d422444019b07340c6c35f8526df43d6b65a2480b5489a07b67f0"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/PERIOD_KERNEL_REPLAY_001.json": {
+    "bytes": 2736,
+    "sha256": "de6efb9334f39e88a48b1b2eab637b71f18526ecab5d138a97e3c8a8267e47e5"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/PERIOD_KERNEL_SCOPE_001.md": {
+    "bytes": 2369,
+    "sha256": "1c1897324dbc71c5af8eadd242c69f2339a5cc1a34c5e76d374f1906ec3851ed"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/PERIOD_KERNEL_STDOUT_001.txt": {
+    "bytes": 2120,
+    "sha256": "a5ea7c4095de3279837e08d07d1eb41634a319b91cc5ecf6371ac21bd634faf6"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/PERIOD_LIFT_SCOPE_001.md": {
+    "bytes": 3532,
+    "sha256": "41b9cd5a9c84d8a4a2914a31c4801e1c92ad037ee027209c8d3edf6f27940afa"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/SEQUENCE_KERNEL_REPLAY_001.json": {
+    "bytes": 3590,
+    "sha256": "9095b6a27fa4351d81cc5664d918dd7b3c8fa5b5c61830feeaadfa23a15b21a3"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/SEQUENCE_KERNEL_SCOPE_001.md": {
+    "bytes": 2709,
+    "sha256": "49e8e1cb3d73b6f6e7bb3cdbe4cefa4d003ad15a25ad61f2d91940dc8fda4a42"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/SEQUENCE_KERNEL_STDOUT_001.txt": {
+    "bytes": 2400,
+    "sha256": "13ab970bd45b9feafedff9dc4cc752715a3d4fcdfcb0c8e8e8313148ae5d9dd0"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/SPLIT_KERNEL_REPLAY_001.json": {
+    "bytes": 3269,
+    "sha256": "4f0c76c4d57c4260c05a273eb4f4dfb728d5c11a9d18a814b14357abb66a5fa1"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/SPLIT_KERNEL_SCOPE_001.md": {
+    "bytes": 2747,
+    "sha256": "f1a33b36b54fceaf5714e03d93735defcc0a1df6a315ba78a58bb439413a5e27"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/SPLIT_KERNEL_STDOUT_001.txt": {
+    "bytes": 2131,
+    "sha256": "b26f15d29967c4dc20c414c33242ad0b3a298bab0290056a2ee76b22a037177d"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/SPLIT_REGRESSION_001.json": {
+    "bytes": 203,
+    "sha256": "b61dfe7aaea46b5ea3287c06af953e115260af9bd05a981f22bae4bc133f2928"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/THEOREM_B_ELEMENTARY_RECONSTRUCTION_001.md": {
+    "bytes": 7742,
+    "sha256": "3c911d3d83b345a158ee4dfe89076215f01320e794777267d068e96de9ea7946"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/WEIGHTED_KERNEL_REPLAY_001.json": {
+    "bytes": 3657,
+    "sha256": "7ca935aca4c8fcf56d31ebee4aa742849671ffef050588804f01ac86dc0999fd"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/WEIGHTED_KERNEL_SCOPE_001.md": {
+    "bytes": 3644,
+    "sha256": "17f9d5a569e116573ef28cfcd7693e5fbd45f223ab9a48c25e24b982658efc18"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/WEIGHTED_KERNEL_STDOUT_001.txt": {
+    "bytes": 2539,
+    "sha256": "6b73319fc284f25b46b7d7a41c5c86439359c73c93a5cf1b746f02f21d830575"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_correlation_fibres.py": {
+    "bytes": 2911,
+    "sha256": "1ef7cebf28c7a3b3d636f38a098d20b23fcac8c49132c52ebc81b36e3222e44f"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_correlation_lean.py": {
+    "bytes": 3947,
+    "sha256": "453784052a1bd81667958fd38258190515d1e6940f8470c71f9bb9d622bcb06f"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_density_lean.py": {
+    "bytes": 4155,
+    "sha256": "ebce0b78a93bf2a6619e53fe5fcc226e605ee60f08b0acfdaac2dce6aeafee58"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_density_prefix.py": {
+    "bytes": 1420,
+    "sha256": "53f840736fc82233631ae51a73a32abf653f359296c4de4020e7740e1516697c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_elementary_sieve.py": {
+    "bytes": 2300,
+    "sha256": "55e6e1fe7715da5a1ba1f7b3bd5545a9e55319af08e7138cafb915435d739784"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_finite_residue_bound.py": {
+    "bytes": 2048,
+    "sha256": "eee728abef94563fc43634d6b6a710b4c9ad4a7b9f1064f44aede37fe4fbe5fc"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_geometric_mean.py": {
+    "bytes": 2642,
+    "sha256": "309f679be3aea524b5ea2a25a6606f1132b01d56e3e4483493017b1ff2ec0a97"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_independence_lean.py": {
+    "bytes": 3133,
+    "sha256": "c174a10cb38cce41cc766f15ba372b3e6c8c8cd42fdd82cd0f0b417e4b943ad4"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_period_lean.py": {
+    "bytes": 3849,
+    "sha256": "90e9bc929d0570ebf554d896f8b093b37005e58fdc0cc11bf1ad44435a1083ff"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_period_lift.py": {
+    "bytes": 1870,
+    "sha256": "5ae40be6efbcd5af159484bef30104cd490b57dbabeb651acca838860956f25d"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_sequence_lean.py": {
+    "bytes": 4001,
+    "sha256": "f229e0be3b5edfb32d3d749b111febb6060b48ed1c3a3607ca369a221573c60f"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_smooth_decomposition.py": {
+    "bytes": 3241,
+    "sha256": "ca330ec589ac6efb66d46aa26f6ce5d8d52cc0a0b6774f716a9a1968d81c0d78"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_split.py": {
+    "bytes": 2860,
+    "sha256": "550e717e2cb460d0d23e7f7762a5ec441859730c50f30190c5f40e53ce9972b6"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_split_lean.py": {
+    "bytes": 3938,
+    "sha256": "40b17e20fa0f89328d7b8097f7475552d74781ee040a3f39e6b76d4dc397d2b6"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0027/check_weighted_lean.py": {
+    "bytes": 4597,
+    "sha256": "700e8e5b6557d7ee749569fdefabebdbb5c33872eea4afd0c75e1e875f7c7c19"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/A_CLAIM_RELEASE_001.json": {
+    "bytes": 979,
+    "sha256": "6634998d9d1b6bee6b4bb5bfd0e7b5e011575deb5bfae295c75433d424bc3bf8"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/A_PILOT_REUSE_RECONCILIATION_001.json": {
+    "bytes": 3079,
+    "sha256": "150cd1ad86fcd47472dfc2f0aa262b5a892c84323fa6982a63863cb114c7a325"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/A_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 1507,
+    "sha256": "ea649a4fd4b7d1e15e7cebe345e30099c41bbd38100abe2ffd52a79d3ae8e0be"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/LEAN_REPLAY_GREEN_004.logs.tar.gz.b64": {
+    "bytes": 11965,
+    "sha256": "c8d0a1472f01035bb8c25caf7b054c397c4b6c4af69bad1df94053e6c8a83f73"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/LEAN_REPLAY_GREEN_004.receipt.json": {
+    "bytes": 54130,
+    "sha256": "708fb9a104231e8d6a07f425226808a26c4a0227239a50ea139cb2777cd78f28"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/LEAN_REPLAY_RED_001.logs.tar.gz.b64": {
+    "bytes": 12625,
+    "sha256": "79f851444002d1e649b65b03531f37348972e70c3061675a6dfa8f806a9fd667"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/LEAN_REPLAY_RED_001.receipt.json": {
+    "bytes": 10250,
+    "sha256": "5c2267eb7b34dc3aed058e69ca89f6d3576c0d5898e5725863c416452c9fbfab"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/LEAN_REPLAY_RED_002.logs.tar.gz.b64": {
+    "bytes": 6285,
+    "sha256": "cf9ba5e5c4f16fc619d2b466c3b94ef878c766e447c3736ad717b6dc534c20f1"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/LEAN_REPLAY_RED_002.receipt.json": {
+    "bytes": 13265,
+    "sha256": "ea4b697af7f742bcafb8debf4ee25c329a083d53decbcaa6d46d24cc2d80599e"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/LEAN_REPLAY_RED_003.logs.tar.gz.b64": {
+    "bytes": 9169,
+    "sha256": "f3558f026958d9a6404642b862cf69d501eb89bb313249fa95089eda0085c121"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/LEAN_REPLAY_RED_003.receipt.json": {
+    "bytes": 48809,
+    "sha256": "3a3bc836d3ed8d986a879d0959e81572ca24942acfcb09946a48b31058c84415"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0248/SOURCE_SEMANTIC_AND_TOOLCHAIN_LOCK_001.json": {
+    "bytes": 4655,
+    "sha256": "301f6d60468243b2676b0b07b718487b9c90ad06d71fcdd131d40ac1e1f173ee"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0249/A_CLAIM_RELEASE_001.json": {
+    "bytes": 962,
+    "sha256": "43256f23df2a8d9bfb411ac3ebbbece70f165a046c3b3a16c614a87ed90b0165"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0249/A_PILOT_REUSE_RECONCILIATION_001.json": {
+    "bytes": 2929,
+    "sha256": "32e3ccd1198777c4d1388f180d75862f903997a89e57085ad8d78c979ba6e339"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0249/A_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 1490,
+    "sha256": "fe1abec6e3e2effddeb5058db0964f9140ef2bab79dd318edb927ba29e614dfc"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0249/IRRATIONAL_LACUNARY_SUBSERIES_001.md": {
+    "bytes": 4123,
+    "sha256": "b833703880d7f8628d9e8f0926ccc0d394e0aa65818c1937c9ac7cef6a420d91"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0249/LACUNARY_HOSTILE_FULL_SERIES_001.stdout.log": {
+    "bytes": 1190,
+    "sha256": "5cc0d6ccb3b7a8ed27e283c9bc78a435984441bc0cb2faa4f810acc2e258f6ec"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0249/LACUNARY_LEAN_GREEN_001.receipt.json": {
+    "bytes": 4026,
+    "sha256": "1ea9b7416febb26115c968a479ec51b5fa13fab7c8e071c4066f81f8ea519e00"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/B_COUNTING_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 5229,
+    "sha256": "d3ee21a22819766f2ba170693dc5ad82b7e93396ee85a25e0fe0f85ed6c54a7c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/B_FINITE_COUNTING_001.json": {
+    "bytes": 1463,
+    "sha256": "3f41aaeaa72039a2e8ca6a35d85c6937b2d0378ceaba13209f001f18e9d98c6d"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/B_OFF_DIAGONAL_COPY_COUNT_PROOF_001.md": {
+    "bytes": 7226,
+    "sha256": "5d0f623c2adb2bd159d53791f0461619dda4ec0a158010a81651f488ca312e8b"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/B_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2453,
+    "sha256": "907a5a71270344405c7be96ed94fb27f0c72584324f4fa9e57003b864a0d3eae"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/B_RETURN_BINDING_001.json": {
+    "bytes": 911,
+    "sha256": "6be56b4477d7ea7c008f13d40d1f0c07710d91fa89a07f9a725aa54410dfa45c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/C_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 6052,
+    "sha256": "d97a467ef8cb318d6853d4be41810f229e5982a429dbf1e5430b84b3c4f4e9ca"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/C_FORMAL_APPLICABILITY_001.md": {
+    "bytes": 7683,
+    "sha256": "5e50cde3c780c2858c5ad14ec781b77ebd10699344347462389b62a1527d0dd9"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/C_LEAN_CORE_REPLAY_001.json": {
+    "bytes": 3182,
+    "sha256": "7af8b2c6d810699d47778a0cfc32ced1fd0688d938ecd7d4b87246b26f9b9540"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/C_LEAN_CORE_STDOUT_001.txt": {
+    "bytes": 1360,
+    "sha256": "b95a86d38f04e47a54a73adeac8328b8ba4f55405373d65d43ba9192a4a4c5c9"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/C_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 3492,
+    "sha256": "e72bff7dee6924da0edcbb794d4ea276bd114147bd830bb5eb5c002f2aa475c3"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/C_RETURN_BINDING_001.json": {
+    "bytes": 989,
+    "sha256": "59c8bef27ea1bb8970613133e4882f29104fe89c58a7a727086e466b505f62e9"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/C_SOURCE_SCOPE_LOCK_001.json": {
+    "bytes": 3331,
+    "sha256": "e98a3ef25d3d8eb020e4ec561073b0cc7dc69f48d42b64855476757b61d8e17a"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/D_DOCUMENTARY_ADMISSION_001.md": {
+    "bytes": 6650,
+    "sha256": "11c89675c45ff11985120fada463928e6da058e47d2a776a45da2df0002f724a"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/D_DOCUMENTARY_REVIEW_001.json": {
+    "bytes": 5571,
+    "sha256": "8aa7f5c5cb67c49a8ea2840504e935ac2b405c217813f12807604f2c5b51f9b4"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/D_EDITORIAL_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 4593,
+    "sha256": "8e5c4c69e5e9381e257b759605e51b0aa8a1a825184b95a778e9e7adbcc64bd7"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/D_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2810,
+    "sha256": "a5e9d582e2c88a1c69d2cb89c48428b331aa6e52f952ac758c6f590489d638a5"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/D_PUBLIC_DOCUMENT_ORIGINAL_001.txt": {
+    "bytes": 7779,
+    "sha256": "384098ae2720944d2ccede5ad40aa227aabdb03c829b22326be2d25d782ccd7e"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/D_PUBLIC_TYPOGRAPHY_SUCCESSOR_001.md": {
+    "bytes": 2218,
+    "sha256": "cec8f0af97460c92d2b84b503e1cbb985f94f6ab27309ef3865c25d558e974ba"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0560/D_RETURN_BINDING_001.json": {
+    "bytes": 935,
+    "sha256": "ec2064647759f1d828a0e60e2c0e11e15d2aa2d5676d256011bc424560417024"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/B_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 3351,
+    "sha256": "b9d168388154301dc4d495e68a8d946e01c50a53aa4f6cddd6cc19041c50b247"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/B_FACTOR_GATE_RECONSTRUCTION_001.md": {
+    "bytes": 13664,
+    "sha256": "7c70517347bcd578e3614109c8acff41e87e32f23b4806d98892b601e57dc40b"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/B_FINITE_FACTOR_ORACLE_001.json": {
+    "bytes": 2881,
+    "sha256": "ae9c1936cbc9055a535133feb44a599bfd7e2629d223d7f9aa403d0b6178332a"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/B_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 3556,
+    "sha256": "3dfa7f37eeb334d14703abce8f7bf071b6e0af6d8bd883b625de045b74a8afd3"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/B_RETURN_BINDING_001.json": {
+    "bytes": 1116,
+    "sha256": "df475afe0a7ab2badee2bb658714d3afe90f60e43d44f819ec817105f20c5159"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/B_SEMANTIC_EQUIVALENCE_001.md": {
+    "bytes": 3134,
+    "sha256": "8b6315d16e55b7e285cc402583bd31d3e30ca9763d0cf5cf5a7cbe7fd1e24b8b"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/B_SOURCE_SCOPE_LOCK_001.json": {
+    "bytes": 1693,
+    "sha256": "143f98c3af7d96fac6f7cad778c254de584261b8a75c299189d6c1ec990d135b"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/C_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 5825,
+    "sha256": "8a838165cf14b2b8fcb5dd201f9d5e112705224602bced7ccebafed5ef3b8cad"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/C_FORMAL_APPLICABILITY_001.md": {
+    "bytes": 7838,
+    "sha256": "124c887260709e5618125b3d34a12a7fdc63540d9cf589a554be935814eef923"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/C_LEAN_CORE_REPLAY_001.json": {
+    "bytes": 5438,
+    "sha256": "f86f90c8096c1ca8cd35b630f37fa4bc0f5101d01d6cbc8b50f1ddc182da0a6e"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/C_LEAN_CORE_STDOUT_001.txt": {
+    "bytes": 2393,
+    "sha256": "7663b11dbbb604efd36982fad51c2436e355d37d2b64fa67dfa17bc1a0489c68"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/C_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 4053,
+    "sha256": "cb28fe97927a352cc05803915825d79c89832585a861bdd83d6c57d9308de5c7"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/C_RETURN_BINDING_001.json": {
+    "bytes": 1043,
+    "sha256": "e714a47ebd3b62e3fd3a66f1072ea0b30eb608ad7cd364716e0150ad8df89fc1"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/C_SOURCE_SCOPE_LOCK_001.json": {
+    "bytes": 3644,
+    "sha256": "625ff10a7c184661e42b988a466759b40b410100aa12e6eeee9dc9a67c2ebbc7"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/D_CLAIM_RELEASE_001.json": {
+    "bytes": 758,
+    "sha256": "8c6ef20d4a8239d58d4072d74eeebc7573aa38b02eb6cd070ef5265758d7c80d"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/D_DOCUMENTARY_ADMISSION_001.md": {
+    "bytes": 1328,
+    "sha256": "629a604e743ae0a8283dd3dd139951bba4f455ab12465ff5399b55b96800b8cd"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/D_DOCUMENTARY_REVIEW_001.json": {
+    "bytes": 2459,
+    "sha256": "ea9b748254e4a1c9fd2a05cddafeaa61843c8f9f0f2d675948650ddadf7c3ca0"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/D_EDITORIAL_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 1015,
+    "sha256": "c7265aea3d2a7b7803bb122c2d4cffe8e7aade4b955f7b7627252e36861cc46a"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/D_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2860,
+    "sha256": "992aec33c8427feb3b33d5517e62f290882c773f84add8bb9f78656d537768fa"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0561/D_RETURN_BINDING_001.json": {
+    "bytes": 760,
+    "sha256": "91c5075de8dc98c43c3e7e6113bfc50171f677d86cbb367b271ba61782d01c69"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 2147,
+    "sha256": "a07d7c9464cfa307d920957e2f8b670c12705fdcb34576d2d5f387e78f4460ab"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_CLAIM_RELEASE_001.json": {
+    "bytes": 839,
+    "sha256": "b66a317328b31e96ace3166d49b720fd18b759e09cdb111eecf150fb6d5ea69c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_FINITE_RAMSEY_001.lean.txt": {
+    "bytes": 15915,
+    "sha256": "ddf98fc4e3bdda61d769ef2d9ba76fc4a8267088f97a1dfc5aa79b9321d3d211"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_FINITE_RAMSEY_HOSTILE_001.txt": {
+    "bytes": 2621,
+    "sha256": "c6e41b1907aaa88303e7c2317ee6a57e84a8c4f5bb519098ddb67d3cec807759"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_FINITE_RAMSEY_REPLAY_001.json": {
+    "bytes": 4018,
+    "sha256": "e88bd6c789e5800e6f81cede0287c0132ff147f72910f6ff8b12515c62c4ef31"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_FINITE_RAMSEY_STDOUT_001.txt": {
+    "bytes": 2263,
+    "sha256": "18c18af8d6cdb6265a69da2e98fefe38e8820f420c86454b79fc5efeccf7fe29"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_FIRST_MOMENT_CHECKPOINT_001.json": {
+    "bytes": 1264,
+    "sha256": "a98edddd05b72d22e4770ba277aa71f5dee5259d4434c8af269c84ffd36eda34"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_FIRST_MOMENT_CHECKPOINT_001.md": {
+    "bytes": 3987,
+    "sha256": "2282828798ca80aa736ff76ba702afc4b4dabb109e436150dc05e06d8b23fb23"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_FIRST_MOMENT_FIXTURES_001.py": {
+    "bytes": 1039,
+    "sha256": "3471c82e6d8e18eb3d13769703362d836f72fe68f045719cd89a61bc898a3b72"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_FIRST_MOMENT_FIXTURES_STDOUT_001.txt": {
+    "bytes": 83,
+    "sha256": "cabd87c3a1dfb4da26a7e3fd146b3d5593431d80a37c5b7cae3b82a8f34423d1"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_FIRST_MOMENT_MASKS_001.lean.txt": {
+    "bytes": 4981,
+    "sha256": "3e13f5c6288c47d350df1aa0c61ba72e0c62f742da16de244d7a9f38f45c7b42"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_FIRST_MOMENT_MASKS_STDOUT_001.txt": {
+    "bytes": 703,
+    "sha256": "9016383298d71ed4dcae25e33889a0f22067404cde68e61d1da38f157da7927d"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 3696,
+    "sha256": "3acbd56b02300da03183951d070cff3810700d9b92b54dc0409a6fbda964d29e"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_RETURN_BINDING_001.json": {
+    "bytes": 684,
+    "sha256": "8cafed1f5415b7b9d4f481b6ee8be3e0ae269d8b0f20b42f74b76ebc72856b09"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/B_SEMANTIC_EQUIVALENCE_001.md": {
+    "bytes": 3273,
+    "sha256": "ef6d6c76e03e24afd778d4d007944370210eb70f759c2077e6cecaf808a794f3"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_CLAIM_RELEASE_001.json": {
+    "bytes": 726,
+    "sha256": "eba5ef56aca56f5a7d85ea6aa52c6bfc4024800e054a559ececbd6e060c89aa4"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_COMPLETE_RAMSEY_HOSTILE_001.txt": {
+    "bytes": 3817,
+    "sha256": "817e8cebc3d389a6869c6baa357b924dd94053b4d17782f367c5113edbbeb9ab"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_COMPLETE_RAMSEY_REPLAY_001.json": {
+    "bytes": 5729,
+    "sha256": "2e386459934927d5fc64e549828344d964050ffa54e941c027a5f921a5d8c6d7"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_COMPLETE_RAMSEY_REVIEW_001.md": {
+    "bytes": 3425,
+    "sha256": "8461ea5b3b992c0feb1045a132dbb092012f4afd4d2d3410bb755552dfe6c947"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_COMPLETE_RAMSEY_STDOUT_001.txt": {
+    "bytes": 3616,
+    "sha256": "59da27cd73c41dc71c7d069b62059384b171243bd4d3040a6b7218592e6044bd"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_NATIVE_LANE_RESULT_001.json": {
+    "bytes": 1026,
+    "sha256": "362c3fe9e1d891c4d59708c58b7d7e58bd35d8c2cd8a7931f89a8d730c543ac4"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_NATIVE_PASS_001.json": {
+    "bytes": 3217,
+    "sha256": "d24fa9502874c1fd8df3cf5c0b2a97f6afc62517487792d1437d4e30d7b4cbe5"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2958,
+    "sha256": "aa40bc5687ac7fa9ef56db5d06271363df8c01066791c290ea98943656852eb0"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_PROVIDER_BRIDGE_001.lean.txt": {
+    "bytes": 19061,
+    "sha256": "db6606d112c825e23240451141bcea9ed5c5c2303af556254dd6a2bac019e4f1"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_PROVIDER_BRIDGE_STDOUT_001.txt": {
+    "bytes": 2644,
+    "sha256": "12ed18caf03ba03f9dcd30058e1b055de42aa7ce287d10a5532b017034ffa32f"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_PROVIDER_FLOOR_CHECKPOINT_001.json": {
+    "bytes": 5342,
+    "sha256": "0b6316f3bcada9b128ee2b6bcf63156f3d9a7496fc7a941a46a72ce581c13ff2"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_PROVIDER_FLOOR_CHECKPOINT_001.md": {
+    "bytes": 3596,
+    "sha256": "aec0f867c1032a2b836a920cbe3e12c4646bf8eaf4baace614e9a6b7ab61f1f8"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_PROVIDER_RAMSEY_ORIGINAL_001.lean.txt": {
+    "bytes": 2549,
+    "sha256": "e0dd00c6849d434f87bea2204443f3dec2e2f3e74133098be9385e35b12e5c0c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_PROVIDER_RAMSEY_PORT_001.lean.txt": {
+    "bytes": 2550,
+    "sha256": "20d31726a74ec29a1dbbf1885edc7ebb5c8434023a9e357f945712a283a566f0"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_REAL_FLOOR_001.lean.txt": {
+    "bytes": 1150,
+    "sha256": "9941cbbb7e63e068bf3a9d9e7981a58929f7e66493c0cc36d70fbb823ba5fb20"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/C_REAL_FLOOR_STDOUT_001.txt": {
+    "bytes": 231,
+    "sha256": "2c7562de89639eed6c98b1f4629f22f3352926b61a470744ec5948910b4f8496"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/D_CLAIM_RELEASE_001.json": {
+    "bytes": 728,
+    "sha256": "6fcf087ffea8f6c3647c0c9224317184bf3d8d637b67a3c3703f31dd2382939e"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/D_DOCUMENTARY_ADMISSION_001.md": {
+    "bytes": 1491,
+    "sha256": "990fce4ccec652282ac317a60e36d8759d74c3be13e6408a19cf6b6c4b042ddb"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/D_DOCUMENTARY_REVIEW_001.json": {
+    "bytes": 2714,
+    "sha256": "6d70f0d161d68eecab4fccda9fa667098d95f2d3d6b1b3cb92d8a9f4b108b311"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/D_EDITORIAL_ADVERSARIAL_REVIEW_001.md": {
+    "bytes": 1297,
+    "sha256": "4590c0a12c7376f10dfefc77d1e787e8c9d6095235e3cda6db0af48f49fc051b"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/D_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 2504,
+    "sha256": "fc36e545e94e39e9602eb37c791f5967507659cc4436f2467359a6746b827ad9"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0562/D_RETURN_BINDING_001.json": {
+    "bytes": 760,
+    "sha256": "73b86ed73335e053cc31d4929a960dd52531318e574182929b40c93369fc36e5"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0579/A_CLAIM_RELEASE_001.json": {
+    "bytes": 816,
+    "sha256": "3210c6ef08fb33c9cfca65ac5c7ef158e1325af012897fe81d8887060e2234d1"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0579/A_EXISTING_CERTIFICATE_RECONCILIATION_001.json": {
+    "bytes": 3545,
+    "sha256": "de3c205a81c8814d1238ecf794bbc4d706a6c62ca2fd0dfd65fe117e46f34474"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0579/A_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 1483,
+    "sha256": "baa7bb0653bb14fb74a73a72e04604948d5f2e0af205b7fb21982f3a7fdb23c4"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0579/D_CLAIM_RELEASE_001.json": {
+    "bytes": 984,
+    "sha256": "ac631e428bc7ab60d1032c8b290005418f2f6e261d1f2a51fa4ef1de9751cf04"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0579/D_EXISTING_DOCUMENTARY_CLOSURE_001.json": {
+    "bytes": 2730,
+    "sha256": "45f16d82cb5e9d1b1cf30065d68aa204aa90884160c576ebd499dfff48a8661c"
+  },
+  "protected/governance/erdos_proof_verification/evidence/0579/D_PROTECTED_CUSTODY_BINDING_001.json": {
+    "bytes": 1514,
+    "sha256": "2dfafcf3dcc7fea14f56b9a08386f42b467b5db2c568b59bd207a00a0f78beed"
+  },
+  "protected/governance/erdos_proof_verification/manifests/0246.json": {
+    "bytes": 2804,
+    "sha256": "a19cb057ce33b4a46105bbd06aca48130cab09a1fbaa2a404da8d31bf4cc0b7d"
+  },
+  "protected/governance/erdos_proof_verification/manifests/0247.json": {
+    "bytes": 2804,
+    "sha256": "5bbf20782d1a73f36da0f4fa2367d83f60eb201c3cebf6db61333f58502ffef0"
+  },
+  "protected/governance/erdos_proof_verification/manifests/0248.json": {
+    "bytes": 8222,
+    "sha256": "615f958b4ef74aa6b4a9b52aa868e08cb58b84d4d5c04b7beabc372a1a931d73"
+  },
+  "protected/governance/erdos_proof_verification/manifests/0249.json": {
+    "bytes": 6846,
+    "sha256": "c584ad6e1a10c7279cd03922be8f8d393bc2344cff11a2756b583065c56fa601"
+  },
+  "protected/governance/erdos_proof_verification/manifests/0250.json": {
+    "bytes": 2905,
+    "sha256": "438d69086bd002ba4b220be7f8a22c9b88dff8010e3fd2f39483fc6650e7e8c6"
+  },
+  "protected/governance/erdos_proof_verification/registry.json": {
+    "bytes": 2700,
+    "sha256": "059fede7ed501806d8318098dafb5ac5ecea274c21843e2e0382f09d15d3e835"
+  },
+  "protected/governance/erdos_proof_verification/reviews/0248_SOURCE_CRITICAL_REVIEW_001.json": {
+    "bytes": 5123,
+    "sha256": "bc69a58fdc61b4c6219cb1f620c00f51f9d2afe0c10cdb759f7b0c97d72d677c"
+  },
+  "protected/governance/erdos_proof_verification/reviews/0248_SOURCE_CRITICAL_REVIEW_001.md": {
+    "bytes": 14845,
+    "sha256": "dc58e9dd9b2f069426ecfd3cfbb5c6a20094010bf4a0afa344e6aa7c1c323520"
+  },
+  "protected/governance/erdos_proof_verification/reviews/0249_SOURCE_CRITICAL_REVIEW_001.json": {
+    "bytes": 2572,
+    "sha256": "0356652b9d08c3a7e6ba2a741ba931a4acbf86beccd2e872672d911f2d227365"
+  },
+  "protected/governance/erdos_proof_verification/reviews/0249_SOURCE_CRITICAL_REVIEW_001.md": {
+    "bytes": 6700,
+    "sha256": "8ff6b75a2d4458c9e7bea14203f332f382409a89ae56452cada970d6205b6943"
+  },
+  "protected/governance/erdos_proof_verification/triage/0006.json": {
+    "bytes": 7475,
+    "sha256": "c8a0a7429559482b5ffac791dc960c362cab85faea4f3274172d5cb280946cd5"
+  },
+  "protected/governance/erdos_proof_verification/triage/0007.json": {
+    "bytes": 8038,
+    "sha256": "aa3ea39e952edae8cbfdde897ebd854a51c58997bc1d18e1c9f7caf11108e473"
+  },
+  "protected/governance/erdos_proof_verification/triage/0560-0564.json": {
+    "bytes": 9590,
+    "sha256": "459653c50e8ad41c696a5afbb14dc1ad3234a4227077927ccc80c3005d425065"
+  },
+  "protected/governance/erdos_proof_verification/triage/PRIOR_WORK_0027_RECOVERY_003.json": {
+    "bytes": 2267,
+    "sha256": "2ff95b887d8ba667ffd3bae7a77aa0f24b46a39f86660ecf6a1e6da5f2993924"
+  },
+  "protected/governance/erdos_proof_verification/triage/PRIOR_WORK_BRANCH_RECONCILIATION_004.json": {
+    "bytes": 7729,
+    "sha256": "df14f813a5b7c5bf1a3ff14a4144c033a476631a21ef0e5a918ee193a1cdcea4"
+  },
+  "protected/governance/erdos_proof_verification/triage/PRIOR_WORK_INVENTORY_001.json": {
+    "bytes": 3716,
+    "sha256": "b57b3b68ab6eec927a3591d6c7d994abd651d66dc57d24d93abcf2acdb4ce45a"
+  },
+  "protected/governance/erdos_proof_verification/triage/PRIOR_WORK_SOURCE_RECONCILIATION_002.json": {
+    "bytes": 6760,
+    "sha256": "e5537d4fd35e16e1939cdd52de658bc203d42755abe504d8d5ef806b03bf8865"
+  },
+  "protected/governance/erdos_proof_verification/triage/PRIOR_WORK_SOURCE_RECONCILIATION_005.json": {
+    "bytes": 5831,
+    "sha256": "76020e0a13fa972bfeb28e55f4e65a858a55469cd9a1cfa1863699539b66df8f"
+  },
+  "protected/governance/erdos_proof_verification/triage/PRIOR_WORK_SOURCE_RECONCILIATION_006.json": {
+    "bytes": 3568,
+    "sha256": "f459c3df683615d4d1b5ffb5f0105e6da445fc82939f4d9a3e8c35ff86c4a607"
+  },
+  "protected/tests/test_erdos0006_extraction.py": {
+    "bytes": 714,
+    "sha256": "1f3c7930935421e7acb3b52db674e95b35534632bc278657b2e600dd0b9bfea4"
+  },
+  "protected/tests/test_erdos0007_capacity.py": {
+    "bytes": 654,
+    "sha256": "e37e08a36880002d64df3d2e90af39ecabd546a7fa4a7a9c073fa61e4585efe9"
+  },
+  "registry.json": {
+    "bytes": 327613,
+    "sha256": "9e3e8c8f22a1ef59c5c9fefb7d409d5404d018cb64ff13f4b8cb5baf28920609"
+  },
+  "stage-comment-refs.json": {
+    "bytes": 819,
+    "sha256": "8579c926fc2e56c1f380c124191a78b34df18e9b223a802db32335acfbd2b5a3"
+  },
+  "stage-comments.json": {
+    "bytes": 115606,
+    "sha256": "583ee0b6d6c42dc072ddc67b4878a3cfd713386b91efb3189bf9c5c0603b4007"
+  },
+  "stage.log": {
+    "bytes": 29,
+    "sha256": "caa708415082252a96a9a238745e6193ca0b473bd3755453656231d1c039d2f8"
+  },
+  "stage.py": {
+    "bytes": 632,
+    "sha256": "31a078079ef6c8edf82a05b68260b3b165d6e8ad66b2a24c2284db2d7f6d46ff"
+  }
+}
