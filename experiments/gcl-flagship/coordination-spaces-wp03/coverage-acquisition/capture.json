@@ -1,0 +1,16 @@
+{
+  "source_commit": "c92a111c574e62e4ba94ca075d24a58e21489165",
+  "start": "2026-12-17T08:18:59.472948+00:00",
+  "end": "2026-12-17T08:19:16.773170+00:00",
+  "pages": 13,
+  "targeted_fallback": 0,
+  "records": 1221,
+  "closed": 488,
+  "open": 733,
+  "comment_count": 2417,
+  "issues_with_comments": 1221,
+  "body_sha256_matches": 1221,
+  "body_sha256_method": "UTF-8 exact body bytes, check registry normalization separately",
+  "issues_sha256": "0710b3fbc59b8582bfef4ca1282a6ca6893dd4522a4f359d6c47cced046a0b67",
+  "snapshot_atomic": false
+}
