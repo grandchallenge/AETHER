@@ -1,0 +1,494 @@
+{
+  "actual_invoice_verified": false,
+  "cohort_dispatches": 0,
+  "corrected_candidate_replay": "PASS",
+  "corrected_flags": {
+    "A:EXTERNAL_UNVERIFIED": 1,
+    "B:EXTERNAL_UNVERIFIED": 1,
+    "C:EXTERNAL_UNVERIFIED": 2,
+    "C:REPLAY_UNBOUND": 1,
+    "CERTIFICATION_REQUIRES_RESERVED_REVIEW": 1,
+    "CLOSED_NO_BOUND_REVIEW": 223,
+    "CLOSURE_EXTERNAL_UNVERIFIED": 2,
+    "D:EXTERNAL_UNVERIFIED": 2,
+    "RETURN_EXCEPTION": 129,
+    "SOURCE_UNRECONCILED": 1205,
+    "STATE_DRIFT": 1,
+    "UNBOUND_RETURN": 21,
+    "UNBOUND_REVIEW": 268
+  },
+  "corrected_reference_counts": {
+    "bound_returns": 1441,
+    "bound_reviewed_returns": 466,
+    "certification_inferred": false,
+    "live_closed": 488,
+    "live_open": 733,
+    "problems": 1221,
+    "resolved_refs": 382
+  },
+  "date": "2026-12-22",
+  "decision": "REJECT_STATIC_COVERAGE_WORKLOAD_NONTRIVIALITY",
+  "freeze": "10f3628c0bb5bd2782c610d92a0306cfb57c855b",
+  "frozen_cases": {
+    "actual": "ac9f34c76316650948182419f2aa23e0f2f877159435152d4476fcfdc48b37ac",
+    "actual_selected": "e01651fb24f4919c158992291bee75cac65526f17679e0f71fcad7e5be2f605f",
+    "hostile_binding": "5a73292afc35ac3f6b1185f0cb1164bdbd92b450ee7c891da0903e080d0aa3aa",
+    "hostile_scope": "a6f357bcec8f8b3ed798bd3621f54aacf556faf38b94a4eed52e59222bb30fb8"
+  },
+  "frozen_flags": {
+    "A:CUSTODY_UNBOUND": 2,
+    "A:EXTERNAL_UNVERIFIED": 1,
+    "A:MISSING_REF": 2,
+    "B:CUSTODY_UNBOUND": 4,
+    "B:EXTERNAL_UNVERIFIED": 1,
+    "B:MISSING_REF": 4,
+    "C:CUSTODY_UNBOUND": 2,
+    "C:EXTERNAL_UNVERIFIED": 2,
+    "C:MISSING_REF": 2,
+    "C:REPLAY_UNBOUND": 1,
+    "CERTIFICATION_REQUIRES_RESERVED_REVIEW": 1,
+    "CLOSED_NO_BOUND_REVIEW": 223,
+    "CLOSURE_EXTERNAL_UNVERIFIED": 2,
+    "D:CUSTODY_UNBOUND": 3,
+    "D:EXTERNAL_UNVERIFIED": 2,
+    "D:MISSING_REF": 3,
+    "FALSE_CLOSURE": 3,
+    "RETURN_EXCEPTION": 129,
+    "SOURCE_UNRECONCILED": 1205,
+    "STATE_DRIFT": 1,
+    "UNBOUND_RETURN": 21,
+    "UNBOUND_REVIEW": 268
+  },
+  "new_queue_mutations": 0,
+  "posthoc_ancestry": {
+    "49b7f3afc929ca610bddeda82a8cdbefc5b3adac": {
+      "ahead_by": 2213,
+      "behind_by": 0,
+      "merge_base_commit": "49b7f3afc929ca610bddeda82a8cdbefc5b3adac",
+      "status": "ahead"
+    },
+    "6082071de26b9ea5e0c9490098cecf187cc7162a": {
+      "ahead_by": 2157,
+      "behind_by": 0,
+      "merge_base_commit": "6082071de26b9ea5e0c9490098cecf187cc7162a",
+      "status": "ahead"
+    },
+    "778985077a6e7414f732e2c56ff6b4e9267c584a": {
+      "ahead_by": 2092,
+      "behind_by": 0,
+      "merge_base_commit": "778985077a6e7414f732e2c56ff6b4e9267c584a",
+      "status": "ahead"
+    },
+    "7ce1ac7d8c765bda262869931181df00d706d499": {
+      "ahead_by": 1883,
+      "behind_by": 0,
+      "merge_base_commit": "7ce1ac7d8c765bda262869931181df00d706d499",
+      "status": "ahead"
+    },
+    "983e98f7971b67623461149068091e91e1a22b06": {
+      "ahead_by": 1908,
+      "behind_by": 0,
+      "merge_base_commit": "983e98f7971b67623461149068091e91e1a22b06",
+      "status": "ahead"
+    },
+    "9c0c2b617a9c9afb359177618f6ec45915312c0f": {
+      "ahead_by": 1710,
+      "behind_by": 0,
+      "merge_base_commit": "9c0c2b617a9c9afb359177618f6ec45915312c0f",
+      "status": "ahead"
+    },
+    "b24000f3b7ff4edc4754ab865b5551708d4bf463": {
+      "ahead_by": 889,
+      "behind_by": 0,
+      "merge_base_commit": "b24000f3b7ff4edc4754ab865b5551708d4bf463",
+      "status": "ahead"
+    },
+    "b2dfc0ad5e344342bffa557e27d8ddde8cce2b1e": {
+      "ahead_by": 1642,
+      "behind_by": 0,
+      "merge_base_commit": "b2dfc0ad5e344342bffa557e27d8ddde8cce2b1e",
+      "status": "ahead"
+    },
+    "c0c0b876cccf71911a2928ca6670a1bf9768821b": {
+      "ahead_by": 1723,
+      "behind_by": 0,
+      "merge_base_commit": "c0c0b876cccf71911a2928ca6670a1bf9768821b",
+      "status": "ahead"
+    },
+    "eb8de82ea8da772315a843b5f6db96738445c734": {
+      "ahead_by": 415,
+      "behind_by": 0,
+      "merge_base_commit": "eb8de82ea8da772315a843b5f6db96738445c734",
+      "status": "ahead"
+    },
+    "f1dac6c72bb86d27e8cb31e456ed43ef8f7c1aca": {
+      "ahead_by": 1741,
+      "behind_by": 0,
+      "merge_base_commit": "f1dac6c72bb86d27e8cb31e456ed43ef8f7c1aca",
+      "status": "ahead"
+    }
+  },
+  "private_files_sha256": {
+    "ancestry-posthoc.json": "a3dc40b63a5bc66f8665a3ff548ce993e82f212ccc21afe2f52fa6cafe476c98",
+    "corrected-reference-report.json": "ad4714746d3143ca54606db690e7b8aef0485770313f3dcbac19cf3663829a87",
+    "cov-solo15/accepted/refs.py": "c3755fe510697a32cd7ef7828604887451ce50cd1da40b2da0ddb510e130d89a",
+    "cov-solo15/accepted/report.py": "c3755fe510697a32cd7ef7828604887451ce50cd1da40b2da0ddb510e130d89a",
+    "cov-solo15/accepted/source.py": "c3755fe510697a32cd7ef7828604887451ce50cd1da40b2da0ddb510e130d89a",
+    "cov-solo15/accepted/stages.py": "c3755fe510697a32cd7ef7828604887451ce50cd1da40b2da0ddb510e130d89a",
+    "cov-solo15/round-01/candidate.py": "c3755fe510697a32cd7ef7828604887451ce50cd1da40b2da0ddb510e130d89a",
+    "cov-solo15/round-01/intent.json": "3d229ced2f3794839e4af18c9250696a98024cf9f7800ce9d703fd27dacce85e",
+    "cov-solo15/round-01/provider.json": "8e059a26c6ea253e89fedf08d460a7e58066f3fa6b0806298cd8d8bfd0e45fea",
+    "cov-solo15/round-01/receipt.json": "87939b3946563a448992ae7418370798ce837abfdf3aaa1240a33abb7edfa9fe",
+    "cov-solo15/round-01/verification.json": "1ba75b1e8823f23515bf693c527c3403910a0a7a777577063b28d948f9388eaf",
+    "cov-solo15/round-02/failure.json": "cbb1502e0332267597fa50b031221be1969baaa8f260093466ad92a8f3822839",
+    "cov-solo15/round-02/intent.json": "7b78708245593cb4c3e864a014ae684b12c5990a23bcc12439ac07f0ffe20774",
+    "cov-solo15/round-02/provider.json": "9b4ae7f5520bd084da71ce04149d88333c50343736b9afc4f8fd38b7235b1e1e",
+    "cov-solo15/state.json": "8a635bd2691b5ed4eb2011c081b1a7aa8e13a4a2cc2bc98b44a508fb91a8f20a",
+    "cov-solo60/accepted/refs.py": "ba923e5c7f00cb2e599811c318186267d6f0c4e4558b1b2f4b594f110ee89a89",
+    "cov-solo60/accepted/report.py": "ba923e5c7f00cb2e599811c318186267d6f0c4e4558b1b2f4b594f110ee89a89",
+    "cov-solo60/accepted/returns.py": "ba923e5c7f00cb2e599811c318186267d6f0c4e4558b1b2f4b594f110ee89a89",
+    "cov-solo60/accepted/source.py": "ba923e5c7f00cb2e599811c318186267d6f0c4e4558b1b2f4b594f110ee89a89",
+    "cov-solo60/accepted/stages.py": "ba923e5c7f00cb2e599811c318186267d6f0c4e4558b1b2f4b594f110ee89a89",
+    "cov-solo60/round-01/intent.json": "3d229ced2f3794839e4af18c9250696a98024cf9f7800ce9d703fd27dacce85e",
+    "cov-solo60/round-01/provider.json": "bb4d7d78e24ea04afaf98e838789a4fe0a336f0a808c0078986389385b87a1df",
+    "cov-solo60/round-01/receipt.json": "6a480cf4e29035da9204217a846318bcdffaf7c576ab6d624144c950f95aaa11",
+    "cov-solo60/round-02/intent.json": "e608a70a652bd9d3a936e8b29381c14e5c927a103cdd41db80bfffa53f18a095",
+    "cov-solo60/round-02/provider.json": "6b93c1cf348f0bfca7635b6f50c7e9d05667d0e29e33aa0c2353de93472f575a",
+    "cov-solo60/round-02/receipt.json": "9882c144e861dab09bf420de7646bbbddeec34eeaa9f81bc26d4a497ca7be7e3",
+    "cov-solo60/round-03/intent.json": "e608a70a652bd9d3a936e8b29381c14e5c927a103cdd41db80bfffa53f18a095",
+    "cov-solo60/round-03/provider.json": "5755e5d19eceaee4bb864adc385364ff38499e779634fba9fbced95d53653f9c",
+    "cov-solo60/round-03/receipt.json": "470980edf8534fed24427c87efebe24d85be48fc9d52a0ad1795ae0ca800b8bf",
+    "cov-solo60/round-04/intent.json": "e608a70a652bd9d3a936e8b29381c14e5c927a103cdd41db80bfffa53f18a095",
+    "cov-solo60/round-04/provider.json": "a6103e1916e4922c177374b07405e0932cb6e4f5d0ca0b244499d5b0d1bf6cd3",
+    "cov-solo60/round-04/receipt.json": "fbfbe32ef9cf0d13916990c4439f36b787e3d1a43807f9ebf71f85b6959d68b2",
+    "cov-solo60/round-05/candidate.py": "ba923e5c7f00cb2e599811c318186267d6f0c4e4558b1b2f4b594f110ee89a89",
+    "cov-solo60/round-05/integration.json": "f71dd938c08761730aea40c0851ad6e89f4cbe1855a5f64720ae71efe7dc5b25",
+    "cov-solo60/round-05/intent.json": "d12c276e14e585e49cf9ccce86b4db4b38dd8f04c8ddd927a4a0bd1d482e4ef1",
+    "cov-solo60/round-05/provider.json": "8081043a70c6d24828adb1cb1fef431acf6e7b3c765bf9a4cc7541b88cebb113",
+    "cov-solo60/round-05/receipt.json": "5e611123ea5eb8b516573b8eebf8128f8ebf11d50b0929d4d03b8ca7e82296b5",
+    "cov-solo60/round-05/verification.json": "eeaee57516411a0775383978ecefff99560cbc1a5e3d4ea94bb707989e0b31e3",
+    "cov-solo60/state.json": "cb9b653b8fb09458461659379eef728fec3b988d7125edb6d0acc574d2476378",
+    "heldout/actual.json": "ac9f34c76316650948182419f2aa23e0f2f877159435152d4476fcfdc48b37ac",
+    "heldout/actual_selected.json": "e01651fb24f4919c158992291bee75cac65526f17679e0f71fcad7e5be2f605f",
+    "heldout/freeze.json": "c018dd8ba20e374d49cc54ae471911bfc00d5af7fb7f3b1d04d95839eb28b9ff",
+    "heldout/hostile_binding.json": "5a73292afc35ac3f6b1185f0cb1164bdbd92b450ee7c891da0903e080d0aa3aa",
+    "heldout/hostile_scope.json": "a6f357bcec8f8b3ed798bd3621f54aacf556faf38b94a4eed52e59222bb30fb8",
+    "solo15.log": "db3763e6a51537387d5ecda7d93c1f87d98a40f634e7e6c16db560cd6a037788",
+    "solo60.log": "f835450014e21c9b703d415a021f99d0e884659f5b840c806d8676330d52c9c8",
+    "terminal-budget.sqlite": "820c2d90d5e0cd0807444d45cac1961266b53b39bbcb479891574c543cfe2eff"
+  },
+  "remaining": 774089,
+  "request_states": {
+    "settled": 33
+  },
+  "states": {
+    "cov-solo15": {
+      "accepted": [
+        "source",
+        "refs",
+        "stages",
+        "report"
+      ],
+      "active_seconds": 59.845744080026634,
+      "agent": "cov-solo15",
+      "feedback": {
+        "modules": {
+          "refs": [
+            {
+              "case": "actual",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "actual_selected",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_binding",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_scope",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            }
+          ],
+          "report": [
+            {
+              "case": "actual",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "actual_selected",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_binding",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_scope",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            }
+          ],
+          "returns": [
+            {
+              "case": "actual",
+              "error": "",
+              "mismatched_keys": 1221,
+              "pass": false
+            },
+            {
+              "case": "actual_selected",
+              "error": "",
+              "mismatched_keys": 15,
+              "pass": false
+            },
+            {
+              "case": "hostile_binding",
+              "error": "",
+              "mismatched_keys": 15,
+              "pass": false
+            },
+            {
+              "case": "hostile_scope",
+              "error": "",
+              "mismatched_keys": 15,
+              "pass": false
+            }
+          ],
+          "source": [
+            {
+              "case": "actual",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "actual_selected",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_binding",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_scope",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            }
+          ],
+          "stages": [
+            {
+              "case": "actual",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "actual_selected",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_binding",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_scope",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            }
+          ]
+        },
+        "verify_seconds": 5.274852016998921
+      },
+      "last_code": "import hashlib, re\n\n_COMMENT_URL = re.compile(r\"https://github\\.com/grandchallenge/MATH-PROGRAMME/issues/(\\d+)#issuecomment-(\\d+)\")\n_COMMIT_REF = re.compile(r\"grandchallenge/MATH-PROGRAMME@([0-9a-f]{40})\")\n\ndef _lists(d, name):\n    x = d.get(name, [])\n    return x if isinstance(x, list) else []\n\ndef _comments_for_issue(d, issue_no):\n    out = []\n    for g in _lists(d, \"comments\"):\n        if isinstance(g, dict) and g.get(\"issue\") == issue_no:\n            cs = g.get(\"comments\", [])\n            if isinstance(cs, list): out.extend(c for c in cs if isinstance(c, dict))\n    return out\n\ndef _row_matches(d, pid):\n    return [r for r in _lists(d, \"rows\") if isinstance(r, dict) and r.get(\"problem_id\") == pid]\n\ndef source(d):\n    out = {}\n    for reg in _lists(d, \"registry\"):\n        if not isinstance(reg, dict): continue\n        pid = reg.get(\"problem_id\")\n        key = str(pid)\n        ino = reg.get(\"issue_number\")\n        ims = [i for i in _lists(d, \"issues\") if isinstance(i, dict) and i.get(\"number\") == ino]\n        rms = _row_matches(d, pid)\n        flags = set()\n        if len(ims) != 1: flags.add(\"ISSUE_CARDINALITY\")\n        if len(rms) != 1: flags.add(\"ROW_CARDINALITY\")\n        live = \"unknown\"\n        if len(ims) == 1:\n            issue = ims[0]\n            live = issue.get(\"state\", \"unknown\")\n            body = issue.get(\"body\")\n            actual = hashlib.sha256((body if isinstance(body, str) else \"\").encode(\"utf-8\")).hexdigest()\n            if actual != reg.get(\"issue_body_sha256\"): flags.add(\"BODY_HASH\")\n            groups = [g for g in _lists(d, \"comments\") if isinstance(g, dict) and g.get(\"issue\") == ino]\n            total = sum(len(g.get(\"comments\", [])) for g in groups if isinstance(g.get(\"comments\", []), list))\n            if len(groups) != 1 or total != issue.get(\"comments\"): flags.add(\"COMMENT_CENSUS\")\n        recorded = rms[0].get(\"source_issue_live_state\", \"unknown\") if len(rms) == 1 else \"unknown\"\n        if len(rms) == 1 and (rms[0].get(\"source_audit_issue\") != ino or rms[0].get(\"source_issue_body_sha256\") != reg.get(\"issue_body_sha256\")):\n            flags.add(\"ROW_BINDING\")\n        if recorded == \"CLOSED\" and (str(live).lower() != \"closed\") or recorded == \"OPEN_RETURNED\" and (str(live).lower() != \"open\"):\n            flags.add(\"STATE_DRIFT\")\n        out[key] = {\"issue\": ino, \"live\": live, \"recorded\": recorded, \"flags\": sorted(flags)}\n    return out\n\ndef _parse_result(body):\n    text = body.strip() if isinstance(body, str) else \"\"\n    lines = text.splitlines()\n    if not lines or lines[0].strip() != \"RESULT/1:\": return None\n    fields = {}\n    for line in lines[1:]:\n        if not line.strip() or line.lstrip().startswith(\"##\"): break\n        if \":\" in line:\n            k, v = line.split(\":\", 1)\n            fields.setdefault(k.strip(), []).append(v.strip())\n    return fields\n\ndef returns(d, src):\n    out = {}\n    for key, s in src.items():\n        issue_no = s.get(\"issue\")\n        groups = [g for g in _lists(d, \"comments\") if isinstance(g, dict) and g.get(\"issue\") == issue_no]\n        comments = []\n        for g in groups:\n            cs = g.get(\"comments\", [])\n            if isinstance(cs, list): comments.extend(c for c in cs if isinstance(c, dict))\n        bound, dup, unbound, exceptions = set(), set(), set(), set()\n        bodies, bound_bodies = {}, []\n        info = []\n        for c in comments:\n            rawid = c.get(\"databaseId\")\n            try: cid = int(rawid)\n            except (TypeError, ValueError): continue\n            body = c.get(\"body\")\n            text = body.strip() if isinstance(body, str) else \"\"\n            first = text.splitlines()[0].strip() if text.splitlines() else \"\"\n            if first.startswith(\"GCL-RETURN-EXCEPTION/1\"): exceptions.add(cid)\n            f = _parse_result(body)\n            ok = False\n            if f is not None:\n                ass = f.get(\"ASSIGNMENT_ID\", [])\n                prob = f.get(\"PROBLEM_ID\", [])\n                disp = f.get(\"DISPOSITION\", [])\n                nums = f.get(\"ISSUE_NUMBER\", [])\n                ok = (len(ass) == 1 and ass[0] == \"ERDOS-CATALOGUE-\" + str(int(key)).zfill(4) + \"-S01\"\n                      and len(prob) == 1 and prob[0] == str(int(key))\n                      and len(disp) == 1 and bool(disp[0])\n                      and (not nums or (len(nums) == 1 and nums[0] == str(issue_no))) )\n            if ok:\n                bound.add(cid)\n                if any(body == prior for prior in bound_bodies): dup.add(cid)\n                bound_bodies.append(body)\n            elif f is not None:\n                unbound.add(cid)\n            info.append((cid, body, first))\n        reviewed, review_comments, unbound_review = set(), set(), set()\n        for cid, body, first in info:\n            upper = first.upper()\n            if not any(token in upper for token in (\"REVIEW/1\", \"ADJUDICATION/1\", \"TERMINAL/1\")): continue\n            text = body if isinstance(body, str) else \"\"\n            targets = set()\n            for m in _COMMENT_URL.finditer(text):\n                if int(m.group(1)) == issue_no: targets.add(int(m.group(2)))\n            targets.update(int(m.group(1)) for m in re.finditer(r\"RESULT/1\\s+#(\\d+)\", text))\n            matched = targets.intersection(bound)\n            if matched:\n                review_comments.add(cid); reviewed.update(matched)\n            else: unbound_review.add(cid)\n        out[key] = {\"bound\": sorted(bound), \"duplicate\": sorted(dup), \"unbound\": sorted(unbound),\n                    \"reviewed\": sorted(reviewed), \"review_comments\": sorted(review_comments),\n                    \"unbound_review\": sorted(unbound_review), \"exceptions\": sorted(exceptions)}\n    return out\n\ndef refs(d, src):\n    rows = _lists(d, \"rows\")\n    file_set = {x for x in _lists(d, \"files\") if isinstance(x, str)}\n    sha_set = set()\n    for x in _lists(d, \"commits\"):\n        if isinstance(x, str): sha_set.add(x)\n        elif isinstance(x, dict):\n            for fld in (\"sha\", \"oid\", \"commit\"):\n                if isinstance(x.get(fld), str): sha_set.add(x[fld])\n    comment_pairs = set()\n    for g in _lists(d, \"comments\"):\n        if not isinstance(g, dict): continue\n        ino = g.get(\"issue\")\n        for c in g.get(\"comments\", []) if isinstance(g.get(\"comments\", []), list) else []:\n            if isinstance(c, dict):\n                try: comment_pairs.add((int(ino), int(c.get(\"databaseId\"))))\n                except (TypeError, ValueError): pass\n    out = {}\n    names = (\"evidence_refs\", \"source_lock_receipt\", \"semantic_equivalence_receipt\", \"formal_replay_receipt\", \"axiom_report_receipt\", \"adversarial_review_receipt\", \"protected_admission_ref\")\n    def classify(value):\n        m = _COMMENT_URL.fullmatch(value)\n        if m:\n            return \"resolved\" if (int(m.group(1)), int(m.group(2))) in comment_pairs else \"missing\"\n        m = _COMMIT_REF.fullmatch(value)\n        if m: return \"resolved\" if m.group(1) in sha_set else \"missing\"\n        if value.startswith((\"http://\", \"https://\")): return \"external\"\n        return \"resolved\" if value in file_set else \"missing\"\n    for key, s in src.items():\n        candidates = _row_matches(d, int(key))\n        groups = {p: {\"resolved\": [], \"missing\": [], \"external\": []} for p in (\"A\", \"B\", \"C\", \"D\", \"closure\")}\n        if len(candidates) == 1:\n            row = candidates[0]\n            work = row.get(\"stage_work_items\", {})\n            work = work if isinstance(work, dict) else {}\n            for p in \"ABCD\":\n                item = work.get(p, {})\n                item = item if isinstance(item, dict) else {}\n                vals = []\n                ev = item.get(\"evidence_refs\", [])\n                if isinstance(ev, list): vals.extend(x for x in ev if isinstance(x, str))\n                for nm in names[1:]:\n                    v = item.get(nm)\n                    if isinstance(v, str) and v: vals.append(v)\n                for v in set(vals): groups[p][classify(v)].append(v)\n            vals = []\n            ev = row.get(\"closure_evidence_refs\", [])\n            if isinstance(ev, list): vals.extend(x for x in ev if isinstance(x, str))\n            v = row.get(\"certification_ref\")\n            if isinstance(v, str) and v: vals.append(v)\n            for v in set(vals): groups[\"closure\"][classify(v)].append(v)\n        for group in groups.values():\n            for k in group: group[k].sort()\n        out[key] = groups\n    return out\n\ndef stages(d, src, ret, ref):\n    out = {}\n    green = {\"VERIFIED_BOUNDED\", \"PROTECTED_ADMITTED\", \"REUSED_SCOPE_VERIFIED\", \"NOT_APPLICABLE_REVIEWED\"}\n    for key, s in src.items():\n        flags = set(s.get(\"flags\", []))\n        if s.get(\"recorded\") == \"NOT_RECONCILED\": flags.add(\"SOURCE_UNRECONCILED\")\n        r = ret.get(key, {})\n        if str(s.get(\"live\", \"\")).lower() == \"closed\":\n            if not r.get(\"bound\"): flags.add(\"CLOSED_NO_BOUND_RETURN\")\n            if not r.get(\"reviewed\"): flags.add(\"CLOSED_NO_BOUND_REVIEW\")\n        if r.get(\"unbound\"): flags.add(\"UNBOUND_RETURN\")\n        if r.get(\"unbound_review\"): flags.add(\"UNBOUND_REVIEW\")\n        if r.get(\"duplicate\"): flags.add(\"DUPLICATE_RETURN\")\n        if r.get(\"exceptions\"): flags.add(\"RETURN_EXCEPTION\")\n        rows = _row_matches(d, int(key))\n        if len(rows) != 1:\n            out[key] = sorted(flags); continue\n        row = rows[0]\n        if row.get(\"mathcert_status\") != \"NOT_SUBMITTED\": flags.add(\"CERTIFICATION_REQUIRES_RESERVED_REVIEW\")\n        if row.get(\"catalogue_status_at_lock\") == \"open\" and row.get(\"scope\") == \"FULL_ORIGINAL_CONJECTURE_SOLVED\": flags.add(\"OPEN_FULL_SOLVED\")\n        work = row.get(\"stage_work_items\", {})\n        work = work if isinstance(work, dict) else {}\n        rr = ref.get(key, {})\n        for p in \"ABCD\":\n            item = work.get(p, {})\n            item = item if isinstance(item, dict) else {}\n            pr = rr.get(p, {}) if isinstance(rr, dict) else {}\n            resolved = pr.get(\"resolved\", [])\n            missing = pr.get(\"missing\", [])\n            external = pr.get(\"external\", [])\n            prefix = p + \":\"\n            status = item.get(\"work_status\")\n            ev = item.get(\"evidence_refs\", [])\n            has_ev = isinstance(ev, list) and bool(ev)\n            review = item.get(\"review_status\")\n            if missing: flags.add(prefix + \"MISSING_REF\")\n            if external: flags.add(prefix + \"EXTERNAL_UNVERIFIED\")\n            if status in green and (not has_ev or review is None or not str(review).strip() or str(review).strip().upper() in {\"NOT_REVIEWED\", \"PENDING\"}):\n                flags.add(prefix + \"GREEN_NO_REVIEW\")\n            pad = item.get(\"protected_admission_ref\")\n            if status == \"PROTECTED_ADMITTED\" and pad not in resolved: flags.add(prefix + \"CUSTODY_UNBOUND\")\n            replay = item.get(\"formal_replay_receipt\")\n            if replay is not None and (p != \"C\" or any(item.get(nm) not in resolved for nm in (\"formal_replay_receipt\", \"axiom_report_receipt\", \"semantic_equivalence_receipt\"))):\n                flags.add(prefix + \"REPLAY_UNBOUND\")\n            blocker = item.get(\"blocker\")\n            if status == \"EVIDENCE_BLOCKED\" and (not blocker or not has_ev): flags.add(prefix + \"BLOCKER_UNEVIDENCED\")\n        cr = rr.get(\"closure\", {}) if isinstance(rr, dict) else {}\n        if cr.get(\"missing\"): flags.add(\"CLOSURE_MISSING_REF\")\n        if cr.get(\"external\"): flags.add(\"CLOSURE_EXTERNAL_UNVERIFIED\")\n        if row.get(\"closure_status\") == \"ADMITTED_BOUNDED_COMPLETE\":\n            allgreen = all((work.get(p, {}) if isinstance(work.get(p, {}), dict) else {}).get(\"work_status\") in green for p in \"ABCD\")\n            allmissing = any((rr.get(p, {}) if isinstance(rr.get(p, {}), dict) else {}).get(\"missing\") for p in (\"A\", \"B\", \"C\", \"D\", \"closure\"))\n            recorded = s.get(\"recorded\")\n            if ((work.get(\"D\", {}) if isinstance(work.get(\"D\", {}), dict) else {}).get(\"work_status\") != \"PROTECTED_ADMITTED\"\n                or not row.get(\"closure_evidence_refs\") or recorded in (\"NOT_RECONCILED\", \"unknown\")\n                or row.get(\"triage_decision\") == \"PENDING\" or not allgreen or allmissing):\n                flags.add(\"FALSE_CLOSURE\")\n        out[key] = sorted(flags)\n    return out\n\ndef report(d, src, ret, ref, stage):\n    flags = {}\n    opens = closed = bound = reviewed = resolved = 0\n    for key, s in src.items():\n        state = str(s.get(\"live\", \"\")).lower()\n        if state == \"open\": opens += 1\n        if state == \"closed\": closed += 1\n        r = ret.get(key, {})\n        bound += len(r.get(\"bound\", [])); reviewed += len(r.get(\"reviewed\", []))\n        for vals in (ref.get(key, {}) or {}).values(): resolved += len(vals.get(\"resolved\", []))\n        for f in stage.get(key, []): flags.setdefault(f, set()).add(int(key))\n    return {\"problems\": len(src), \"live_open\": opens, \"live_closed\": closed,\n            \"bound_returns\": bound, \"bound_reviewed_returns\": reviewed,\n            \"resolved_refs\": resolved, \"flags\": {f: sorted(ids) for f, ids in sorted(flags.items())},\n            \"certification_inferred\": False}\n",
+      "round": 2,
+      "status": "EXECUTION_FAILURE",
+      "terminal": true
+    },
+    "cov-solo60": {
+      "accepted": [
+        "source",
+        "returns",
+        "refs",
+        "stages",
+        "report"
+      ],
+      "active_seconds": 50.816642820020206,
+      "agent": "cov-solo60",
+      "feedback": {
+        "modules": {
+          "refs": [
+            {
+              "case": "actual",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "actual_selected",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_binding",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_scope",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            }
+          ],
+          "report": [
+            {
+              "case": "actual",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "actual_selected",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_binding",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_scope",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            }
+          ],
+          "returns": [
+            {
+              "case": "actual",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "actual_selected",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_binding",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_scope",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            }
+          ],
+          "source": [
+            {
+              "case": "actual",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "actual_selected",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_binding",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_scope",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            }
+          ],
+          "stages": [
+            {
+              "case": "actual",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "actual_selected",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_binding",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            },
+            {
+              "case": "hostile_scope",
+              "error": "",
+              "mismatched_keys": 0,
+              "pass": true
+            }
+          ]
+        },
+        "verify_seconds": 6.014842129021417
+      },
+      "last_code": "",
+      "round": 5,
+      "status": "FULL_PASS",
+      "terminal": true
+    }
+  },
+  "tokens_total": 125911,
+  "usage": {
+    "clean-solo20": 9296,
+    "cov-solo15": 15000,
+    "cov-solo60": 16113,
+    "research-solo20": 16493,
+    "solo20": 8555,
+    "solo80": 60454
+  }
+}
