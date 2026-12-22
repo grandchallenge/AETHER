@@ -39,7 +39,7 @@ def execute(form,paths,tmp):
             p.wait();return None,"sandbox timeout"
     if rc:
         # Return only exception class/line, not candidate stdout or hidden inputs.
-        last=err.read_text(errors="replace").splitlines()[-1:] 
+        last=err.read_text(errors="replace").splitlines()[-1:]
         kind=(last[0].split(":",1)[0][:100] if last else "")
         return None,"sandbox exit "+str(rc)+" "+kind
     try:return json.loads(out.read_text()),""
